@@ -265,7 +265,7 @@ def main() -> None:
     data.mkdir(exist_ok=True)
     (data / "models.json").write_text(json.dumps(models, indent=2, ensure_ascii=False) + "\n")
     with (data / "models.csv").open("w", newline="") as fh:
-        w = csv.writer(fh)
+        w = csv.writer(fh, lineterminator="\n")
         w.writerow(["id", "name", "developer", "summary", "licence", "commercial_use", "runs_online", "tasks", "url"])
         for m in models:
             w.writerow([m["id"], m["name"], m["developer"] or "", m["summary"], m["licence"] or "", m["commercial_use"], "yes" if m["runs_online"] else "no", "; ".join(m["tasks"]), m["url"]])
