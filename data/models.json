@@ -1,0 +1,5047 @@
+[
+  {
+    "id": "esmfold2",
+    "name": "ESMFold",
+    "url": "https://corollary-labs.com/models/esmfold2",
+    "summary": "Predicts all-atom 3D protein structures directly from single amino acid sequences without alignments in seconds.",
+    "developer": "Meta AI (FAIR)",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "boltz-2",
+    "name": "Boltz-2",
+    "url": "https://corollary-labs.com/models/boltz-2",
+    "summary": "Predicts 3D complex structures and binding affinities for protein-ligand pairs in a single forward pass.",
+    "developer": "MIT × Recursion",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction",
+      "Molecular docking and binding affinity"
+    ]
+  },
+  {
+    "id": "alphafold2",
+    "name": "AlphaFold2",
+    "url": "https://corollary-labs.com/models/alphafold2",
+    "summary": "Predicts all-atom 3D protein structures from sequence data using multiple sequence alignments.",
+    "developer": "DeepMind",
+    "licence": "Apache-2.0 (code), CC BY 4.0 (parameters)",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "alphafold-db",
+    "name": "AlphaFold DB Lookup",
+    "url": "https://corollary-labs.com/models/alphafold-db",
+    "summary": "Retrieve pre-computed AlphaFold protein structures and confidence scores across 247 million UniProt entries.",
+    "developer": "DeepMind / EMBL-EBI",
+    "licence": "CC BY 4.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "pdb-fetch",
+    "name": "PDB Structure Fetch",
+    "url": "https://corollary-labs.com/models/pdb-fetch",
+    "summary": "Retrieves experimentally determined protein coordinates and metadata for any PDB entry.",
+    "developer": "RCSB Protein Data Bank",
+    "licence": "CC0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "esm2-3b",
+    "name": "ESM2-3B",
+    "url": "https://corollary-labs.com/models/esm2-3b",
+    "summary": "A 3-billion-parameter protein language model generating 1,280-dimensional sequence embeddings.",
+    "developer": "Meta FAIR",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "esm2-650m",
+    "name": "ESM2-650M",
+    "url": "https://corollary-labs.com/models/esm2-650m",
+    "summary": "Generates 1,280-dimensional embeddings and masked residue predictions from protein sequences.",
+    "developer": "Meta FAIR",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "colabfold",
+    "name": "ColabFold",
+    "url": "https://corollary-labs.com/models/colabfold",
+    "summary": "MMseqs2-accelerated AlphaFold2 protein monomer and complex structure prediction pipeline.",
+    "developer": "Steinegger Lab",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "openfold",
+    "name": "OpenFold",
+    "url": "https://corollary-labs.com/models/openfold",
+    "summary": "Predicts three-dimensional protein structures from amino acid sequences using a retrained PyTorch implementation.",
+    "developer": "AlQuraishi Lab / Columbia",
+    "licence": "Apache-2.0 (code), CC BY 4.0 (weights)",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "chai-1",
+    "name": "Chai-1",
+    "url": "https://corollary-labs.com/models/chai-1",
+    "summary": "Predicts 3D structures of multimodal biochemical complexes, including proteins, nucleic acids, and small molecules.",
+    "developer": "Chai Discovery",
+    "licence": "Chai Discovery Community License",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "rosettafold-aa",
+    "name": "RoseTTAFold All-Atom",
+    "url": "https://corollary-labs.com/models/rosettafold-aa",
+    "summary": "Full-atom structure prediction for proteins, non-canonical residues, glycans, metals, and small-molecule cofactors.",
+    "developer": "Baker Lab / UW",
+    "licence": "BSD (code and weights)",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "omegafold",
+    "name": "OmegaFold",
+    "url": "https://corollary-labs.com/models/omegafold",
+    "summary": "Predicts protein structures from single sequences without multiple sequence alignments, suited for orphan proteins.",
+    "developer": "HeliXon",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "alphaflow",
+    "name": "AlphaFlow / BioEmu",
+    "url": "https://corollary-labs.com/models/alphaflow",
+    "summary": "Generates protein conformational ensembles directly from sequence for dynamic and disordered structures.",
+    "developer": "MIT / Microsoft Research",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "rfdiffusion",
+    "name": "RFDiffusion",
+    "url": "https://corollary-labs.com/models/rfdiffusion",
+    "summary": "Generates de novo protein backbones and targeted binders using SE(3) denoising diffusion.",
+    "developer": "Baker Lab / Institute for Protein Design",
+    "licence": "Non-commercial (BSD-derived)",
+    "commercial_use": "non-commercial",
+    "runs_online": true,
+    "tasks": [
+      "Protein design"
+    ]
+  },
+  {
+    "id": "proteinmpnn",
+    "name": "ProteinMPNN",
+    "url": "https://corollary-labs.com/models/proteinmpnn",
+    "summary": "Generates amino acid sequences predicted to fold into specified target protein backbone structures.",
+    "developer": "Baker Lab",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein design"
+    ]
+  },
+  {
+    "id": "bindcraft",
+    "name": "BindCraft",
+    "url": "https://corollary-labs.com/models/bindcraft",
+    "summary": "An automated pipeline designing target-specific protein binders via AlphaFold2 co-folding hallucination and MPNN.",
+    "developer": "Ovchinnikov Lab / Baker Lab",
+    "licence": "MIT (code); PyRosetta and the AF2 parameters under their own terms",
+    "commercial_use": "check",
+    "runs_online": false,
+    "tasks": [
+      "Protein design"
+    ]
+  },
+  {
+    "id": "esm-if1",
+    "name": "ESM-IF1",
+    "url": "https://corollary-labs.com/models/esm-if1",
+    "summary": "Generates protein sequences for specified backbone structures using ESM2 language model representations.",
+    "developer": "Meta FAIR",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein design"
+    ]
+  },
+  {
+    "id": "progen2",
+    "name": "ProGen2",
+    "url": "https://corollary-labs.com/models/progen2",
+    "summary": "Generates protein and antibody sequences conditionally using autoregressive language modelling.",
+    "developer": "Salesforce Research",
+    "licence": "BSD-3-Clause",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein design",
+      "Protein language models",
+      "Antibody design and analysis"
+    ]
+  },
+  {
+    "id": "dplm-2",
+    "name": "DPLM-2",
+    "url": "https://corollary-labs.com/models/dplm-2",
+    "summary": "Generates protein sequences and structures simultaneously using a unified diffusion process.",
+    "developer": "Nanjing University / ByteDance",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Protein design",
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "saprot",
+    "name": "SaProt",
+    "url": "https://corollary-labs.com/models/saprot",
+    "summary": "A structure-aware protein language model predicting variant effects and generating embeddings using 3Di tokens.",
+    "developer": "Su et al., Westlake University",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein design",
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "evolvepro",
+    "name": "EVOLVEpro",
+    "url": "https://corollary-labs.com/models/evolvepro",
+    "summary": "Active learning model for directed evolution that proposes mutant sequences from small experimental batches.",
+    "developer": "Harvard / Broad Institute",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Protein design"
+    ]
+  },
+  {
+    "id": "diffdock",
+    "name": "DiffDock",
+    "url": "https://corollary-labs.com/models/diffdock",
+    "summary": "Diffusion-based generative model predicting 3D poses of small-molecule ligands bound to proteins.",
+    "developer": "MIT / Barzilay Lab",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Molecular docking and binding affinity"
+    ]
+  },
+  {
+    "id": "autodock-vina",
+    "name": "AutoDock Vina",
+    "url": "https://corollary-labs.com/models/autodock-vina",
+    "summary": "Predicts small-molecule binding poses and affinity scores against protein structures.",
+    "developer": "Scripps Research",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Molecular docking and binding affinity"
+    ]
+  },
+  {
+    "id": "diffdock-pp",
+    "name": "DiffDock-PP",
+    "url": "https://corollary-labs.com/models/diffdock-pp",
+    "summary": "A diffusion-based model for docking protein–protein interfaces.",
+    "developer": "MIT",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Molecular docking and binding affinity"
+    ]
+  },
+  {
+    "id": "gnina",
+    "name": "Gnina",
+    "url": "https://corollary-labs.com/models/gnina",
+    "summary": "Rescores protein–ligand docked poses using convolutional neural networks to improve virtual screening enrichment.",
+    "developer": "Koes Lab / University of Pittsburgh",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Molecular docking and binding affinity"
+    ]
+  },
+  {
+    "id": "smina",
+    "name": "SMINA",
+    "url": "https://corollary-labs.com/models/smina",
+    "summary": "A molecular docking tool optimised for fragment-sized ligands and custom scoring functions.",
+    "developer": "Koes Lab",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Molecular docking and binding affinity"
+    ]
+  },
+  {
+    "id": "mmgbsa",
+    "name": "MM/GBSA",
+    "url": "https://corollary-labs.com/models/mmgbsa",
+    "summary": "Estimates binding free energies to rank congeneric small-molecule series against protein targets.",
+    "developer": "Amber consortium",
+    "licence": "GPL-3.0",
+    "commercial_use": "check",
+    "runs_online": false,
+    "tasks": [
+      "Molecular docking and binding affinity"
+    ]
+  },
+  {
+    "id": "openfe",
+    "name": "OpenFE / Lomap",
+    "url": "https://corollary-labs.com/models/openfe",
+    "summary": "Plans and executes alchemical free energy perturbation networks to calculate relative ligand binding affinities.",
+    "developer": "Open Free Energy consortium",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Molecular docking and binding affinity"
+    ]
+  },
+  {
+    "id": "ablang2",
+    "name": "AbLang2",
+    "url": "https://corollary-labs.com/models/ablang2",
+    "summary": "An antibody language model for generating paired-chain sequence embeddings and guiding CDR design.",
+    "developer": "Oxford Protein Informatics Group",
+    "licence": "BSD-3-Clause",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Antibody design and analysis"
+    ]
+  },
+  {
+    "id": "antifold",
+    "name": "AntiFold",
+    "url": "https://corollary-labs.com/models/antifold",
+    "summary": "An antibody inverse folding model that designs CDR sequences tailored to antibody backbone frameworks.",
+    "developer": "Hummer et al., DTU",
+    "licence": "BSD-3-Clause",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein design",
+      "Antibody design and analysis"
+    ]
+  },
+  {
+    "id": "igfold",
+    "name": "IgFold",
+    "url": "https://corollary-labs.com/models/igfold",
+    "summary": "Predicts antibody 3D structures from heavy and light chains in seconds.",
+    "developer": "Ruffolo et al., Johns Hopkins",
+    "licence": "JHU Academic Software License (non-commercial)",
+    "commercial_use": "non-commercial",
+    "runs_online": false,
+    "tasks": [
+      "Protein structure prediction",
+      "Antibody design and analysis"
+    ]
+  },
+  {
+    "id": "immunebuilder",
+    "name": "ImmuneBuilder",
+    "url": "https://corollary-labs.com/models/immunebuilder",
+    "summary": "Fast structure prediction for antibodies, nanobodies, and T-cell receptors across full repertoires.",
+    "developer": "Oxford Protein Informatics Group",
+    "licence": "BSD-3-Clause",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction",
+      "Antibody design and analysis"
+    ]
+  },
+  {
+    "id": "anarci",
+    "name": "ANARCI",
+    "url": "https://corollary-labs.com/models/anarci",
+    "summary": "Numbers antibody sequences and annotates framework and CDR regions across multiple numbering schemes.",
+    "developer": "Oxford Protein Informatics Group",
+    "licence": "BSD-3-Clause",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Antibody design and analysis"
+    ]
+  },
+  {
+    "id": "paragraph",
+    "name": "Paragraph",
+    "url": "https://corollary-labs.com/models/paragraph",
+    "summary": "Predicts antibody binding interface residues from structure to support humanisation and immunogenicity studies.",
+    "developer": "Deane Lab / Oxford",
+    "licence": "BSD-3-Clause",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Antibody design and analysis"
+    ]
+  },
+  {
+    "id": "sapiens",
+    "name": "Sapiens",
+    "url": "https://corollary-labs.com/models/sapiens",
+    "summary": "Germline-guided antibody humanisation tool proposing mutations that increase humanness while preserving affinity.",
+    "developer": "AstraZeneca / Prihoda et al.",
+    "licence": "BSD-3-Clause",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Antibody design and analysis"
+    ]
+  },
+  {
+    "id": "proteinsol",
+    "name": "MAMMAL solubility",
+    "url": "https://corollary-labs.com/models/proteinsol",
+    "summary": "Binary protein solubility classification directly from amino-acid sequences.",
+    "developer": "IBM Research",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Antibody design and analysis"
+    ]
+  },
+  {
+    "id": "evo2",
+    "name": "Evo 2",
+    "url": "https://corollary-labs.com/models/evo2",
+    "summary": "A genome-scale foundation model for nucleotide sequence generation, variant effect scoring, and genome modelling.",
+    "developer": "Arc Institute / Stanford",
+    "licence": "Apache-2.0",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "carbon-x",
+    "name": "Carbon-X",
+    "url": "https://corollary-labs.com/models/carbon-x",
+    "summary": "A 14.8B language model that answers natural-language questions about DNA sequences and predicts variant effects.",
+    "developer": "Hugging Face, Zhongguancun Academy and TIGEM",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "nucleotide-transformer",
+    "name": "Nucleotide Transformer v2",
+    "url": "https://corollary-labs.com/models/nucleotide-transformer",
+    "summary": "A DNA foundation model that generates nucleotide sequence representations for regulatory element and variant analysis.",
+    "developer": "InstaDeep / Wellcome Sanger",
+    "licence": "CC-BY-NC-SA-4.0",
+    "commercial_use": "non-commercial",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "scgpt",
+    "name": "scGPT",
+    "url": "https://corollary-labs.com/models/scgpt",
+    "summary": "A foundation model trained on 33 million human cells for single-cell annotation and perturbation prediction.",
+    "developer": "University of Toronto",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "geneformer",
+    "name": "Geneformer",
+    "url": "https://corollary-labs.com/models/geneformer",
+    "summary": "A transformer model for gene network inference and target prioritisation from single-cell transcriptomes.",
+    "developer": "Theodoris et al., Gladstone Institutes",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "cellfm",
+    "name": "CellFM",
+    "url": "https://corollary-labs.com/models/cellfm",
+    "summary": "A 100-million-cell foundation model for pan-tissue single-cell annotation and cross-dataset integration.",
+    "developer": "Multi-institution consortium",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "timesfm",
+    "name": "TimesFM 2.5",
+    "url": "https://corollary-labs.com/models/timesfm",
+    "summary": "A decoder-only foundation model for zero-shot numerical time-series forecasting without task-specific training.",
+    "developer": "Google Research",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "enformer",
+    "name": "Enformer",
+    "url": "https://corollary-labs.com/models/enformer",
+    "summary": "Predicts gene expression and regulatory tracks across long genomic windows to assess variant effects.",
+    "developer": "DeepMind",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "dnabert-2",
+    "name": "DNABERT-2",
+    "url": "https://corollary-labs.com/models/dnabert-2",
+    "summary": "A byte-pair encoded transformer model generating nucleotide embeddings for genomic sequence classification.",
+    "developer": "Zhou et al., Northwestern",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "pyscenic",
+    "name": "SCENIC+ / pySCENIC",
+    "url": "https://corollary-labs.com/models/pyscenic",
+    "summary": "Infers enhancer-driven gene regulatory networks from paired single-cell ATAC-seq and RNA-seq data.",
+    "developer": "VIB-KU Leuven",
+    "licence": "GPL-3.0",
+    "commercial_use": "check",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "molecule-properties",
+    "name": "Molecular Property Calculator",
+    "url": "https://corollary-labs.com/models/molecule-properties",
+    "summary": "Computes physicochemical descriptors and druglikeness rule compliance for small molecules from SMILES strings.",
+    "developer": "Corollary Labs",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "molformer",
+    "name": "MolFormer",
+    "url": "https://corollary-labs.com/models/molformer",
+    "summary": "A chemical language transformer that extracts molecular embeddings from SMILES strings for property prediction.",
+    "developer": "IBM Research",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "grover",
+    "name": "GROVER",
+    "url": "https://corollary-labs.com/models/grover",
+    "summary": "A molecular graph transformer predicting ADMET endpoints from small-molecule SMILES strings.",
+    "developer": "Tsinghua University",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "admetlab3",
+    "name": "ADMET-AI",
+    "url": "https://corollary-labs.com/models/admetlab3",
+    "summary": "Predicts 52 small-molecule ADMET endpoints simultaneously using Chemprop D-MPNN ensembles.",
+    "developer": "Swanson et al., Stanford",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "dmpnn",
+    "name": "Chemprop D-MPNN — toxicity panel",
+    "url": "https://corollary-labs.com/models/dmpnn",
+    "summary": "Predicts small-molecule toxicity endpoints and structural alerts from chemical structures.",
+    "developer": "Swanson et al., Stanford · Chemprop, MIT",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "reinvent4",
+    "name": "REINVENT 4",
+    "url": "https://corollary-labs.com/models/reinvent4",
+    "summary": "Generates and optimises small molecules against multi-objective property profiles using reinforcement learning.",
+    "developer": "AstraZeneca",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "molmim",
+    "name": "MolMIM",
+    "url": "https://corollary-labs.com/models/molmim",
+    "summary": "MolMIM generates and optimises small molecules toward target properties using a smooth latent space.",
+    "developer": "NVIDIA BioNeMo",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "megamolbart",
+    "name": "MegaMolBART",
+    "url": "https://corollary-labs.com/models/megamolbart",
+    "summary": "Generates SMILES strings and predicts forward reaction products for chemical design and synthesis planning.",
+    "developer": "NVIDIA / BioNeMo",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "rxnfp",
+    "name": "Reaction prediction and fingerprints",
+    "url": "https://corollary-labs.com/models/rxnfp",
+    "summary": "Predicts forward reactions and retrosynthetic routes for small molecules, and generates reaction fingerprints.",
+    "developer": "Sagawa & Kaneko · IBM RXN",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "mammal",
+    "name": "MAMMAL",
+    "url": "https://corollary-labs.com/models/mammal",
+    "summary": "A biomedical foundation model predicting binding affinity, blood–brain barrier permeability, and solubility.",
+    "developer": "IBM Research",
+    "licence": "Apache-2.0",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Molecular docking and binding affinity",
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "bioverse",
+    "name": "BioVERSE",
+    "url": "https://corollary-labs.com/models/bioverse",
+    "summary": "A multimodal model answering natural-language questions about proteins and small molecules from their embeddings.",
+    "developer": "IBM Research",
+    "licence": "Apache-2.0",
+    "commercial_use": "check",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "biomedgpt-r1",
+    "name": "BioMedGPT-R1",
+    "url": "https://corollary-labs.com/models/biomedgpt-r1",
+    "summary": "A biomedical language model providing chain-of-thought reasoning over text, small molecules, and protein sequences.",
+    "developer": "PharMolix / OpenBioMed",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "galactica",
+    "name": "Galactica",
+    "url": "https://corollary-labs.com/models/galactica",
+    "summary": "A scientific language model designed to study scientific tasks and serve as a baseline for domain knowledge.",
+    "developer": "Meta AI",
+    "licence": "CC-BY-NC-4.0",
+    "commercial_use": "non-commercial",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "qamas",
+    "name": "QAMAS",
+    "url": "https://corollary-labs.com/models/qamas",
+    "summary": "Simulates mitochondrial ATP synthesis, oxygen consumption, and membrane potential for bioenergetic research.",
+    "developer": "Beard Lab / Randall et al.",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "openmm",
+    "name": "OpenMM",
+    "url": "https://corollary-labs.com/models/openmm",
+    "summary": "GPU-native molecular dynamics simulation engine with a scriptable Python API for biomolecular systems.",
+    "developer": "Chodera Lab / Stanford",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "gromacs",
+    "name": "GROMACS",
+    "url": "https://corollary-labs.com/models/gromacs",
+    "summary": "Performs molecular dynamics simulations of large biomolecular systems and membrane proteins.",
+    "developer": "GROMACS consortium",
+    "licence": "LGPL-2.1",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "amber",
+    "name": "AmberTools",
+    "url": "https://corollary-labs.com/models/amber",
+    "summary": "A molecular simulation suite providing parameterisation, solvation, and free-energy evaluation for molecular systems.",
+    "developer": "Amber consortium",
+    "licence": "GPL-3.0",
+    "commercial_use": "check",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "autodock-gpu",
+    "name": "AutoDock-GPU",
+    "url": "https://corollary-labs.com/models/autodock-gpu",
+    "summary": "GPU-accelerated molecular docking tool for high-throughput virtual screening of compound libraries.",
+    "developer": "Scripps Research",
+    "licence": "LGPL-2.1",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Molecular docking and binding affinity"
+    ]
+  },
+  {
+    "id": "paperqa2",
+    "name": "PaperQA2 (Crow)",
+    "url": "https://corollary-labs.com/models/paperqa2",
+    "summary": "Grounded retrieval-augmented generation agent that answers scientific queries using cited literature.",
+    "developer": "FutureHouse",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "sequence-analysis",
+    "name": "Sequence Analytics",
+    "url": "https://corollary-labs.com/models/sequence-analysis",
+    "summary": "Calculates standard physicochemical properties and amino acid composition deterministically from protein sequences.",
+    "developer": "Corollary Labs",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "ecmwf-aifs-single-2-0",
+    "name": "AIFS Single 2.0",
+    "url": "https://corollary-labs.com/models/ecmwf-aifs-single-2-0",
+    "summary": "A data-driven medium-range weather model by ECMWF providing deterministic 15-day global atmospheric and wave forecasts.",
+    "developer": "ECMWF",
+    "licence": "CC BY 4.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "ecmwf-aifs-ens-2-0",
+    "name": "AIFS ENS 2.0",
+    "url": "https://corollary-labs.com/models/ecmwf-aifs-ens-2-0",
+    "summary": "A data-driven medium-range probabilistic weather forecasting model generating global ensemble forecasts.",
+    "developer": "ECMWF",
+    "licence": "CC BY 4.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "ecmwf-aifs-single-1-0",
+    "name": "AIFS Single 1.0",
+    "url": "https://corollary-labs.com/models/ecmwf-aifs-single-1-0",
+    "summary": "A data-driven weather forecasting model by ECMWF for deterministic global predictions.",
+    "developer": "ECMWF",
+    "licence": "CC BY 4.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "ecmwf-aifs-single-1-1",
+    "name": "AIFS Single 1.1",
+    "url": "https://corollary-labs.com/models/ecmwf-aifs-single-1-1",
+    "summary": "A data-driven medium-range weather forecasting model producing 6-hour interval atmospheric and surface predictions.",
+    "developer": "ECMWF",
+    "licence": "CC BY 4.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "ecmwf-aifs-ens-1-0",
+    "name": "AIFS ENS 1.0",
+    "url": "https://corollary-labs.com/models/ecmwf-aifs-ens-1-0",
+    "summary": "A probabilistic data-driven weather forecasting model for upper-air, surface variables and cyclone tracks.",
+    "developer": "ECMWF",
+    "licence": "CC BY 4.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "ecmwf-aifs-single-0-2-1",
+    "name": "AIFS Single 0.2.1",
+    "url": "https://corollary-labs.com/models/ecmwf-aifs-single-0-2-1",
+    "summary": "A data-driven medium-range global weather forecasting model developed by ECMWF.",
+    "developer": "ECMWF",
+    "licence": "CC BY 4.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "wanglab-medsam-vit-base",
+    "name": "MedSAM",
+    "url": "https://corollary-labs.com/models/wanglab-medsam-vit-base",
+    "summary": "A promptable medical image segmentation model fine-tuned on CT, MRI, X-ray, ultrasound, and histology data.",
+    "developer": "Wang Lab, University of Toronto",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "shepherd-2",
+    "name": "ShEPhERD-2",
+    "url": "https://corollary-labs.com/models/shepherd-2",
+    "summary": "A 3D diffusion model that designs bioisosteric small molecules from surface interaction profiles.",
+    "developer": "Coley Research Group, MIT",
+    "licence": "MIT code / MIT weights",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "zatom-2",
+    "name": "Zatom-2",
+    "url": "https://corollary-labs.com/models/zatom-2",
+    "summary": "Unified atomistic model generating 3D molecules, materials, and proteins with energy and force predictions.",
+    "developer": "Berkeley Lab, Cambridge and collaborators",
+    "licence": "BSD-3-Clause code / MIT weights",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "retrochimera",
+    "name": "RetroChimera",
+    "url": "https://corollary-labs.com/models/retrochimera",
+    "summary": "Proposes ranked one-step retrosynthetic disconnections for target molecules using an ensemble of two distinct models.",
+    "developer": "Microsoft Research AI for Science",
+    "licence": "MIT code / MIT weights",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "carbon-a",
+    "name": "Carbon-A",
+    "url": "https://corollary-labs.com/models/carbon-a",
+    "summary": "Predicts eukaryotic protein-coding gene structures and per-gene confidence scores directly from genomic DNA.",
+    "developer": "Hugging Face, from GENERanno (Gener Team)",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "la-ribo",
+    "name": "La-Ribo",
+    "url": "https://corollary-labs.com/models/la-ribo",
+    "summary": "Generates de novo RNA sequences and heavy-atom 3D structures jointly from a specified sequence length.",
+    "developer": "GENTEL Lab, Shanghai Jiao Tong University",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "cellgemma",
+    "name": "CellGemma (E4B)",
+    "url": "https://corollary-labs.com/models/cellgemma",
+    "summary": "Predict which genes go up or down, and by how much, when a cell is treated with a drug or has a gene knocked down.",
+    "developer": "Google DeepMind, with the University of Pennsylvania",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "opendde",
+    "name": "OpenDDE (v1)",
+    "url": "https://corollary-labs.com/models/opendde",
+    "summary": "An all-atom biomolecular foundation model using co-folding for structure prediction and drug discovery.",
+    "developer": "Aureka",
+    "licence": "Apache-2.0 (v1 weights and code)",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "olmoearth",
+    "name": "OlmoEarth",
+    "url": "https://corollary-labs.com/models/olmoearth",
+    "summary": "A lightweight vision transformer for remote sensing analysis across Sentinel and Landsat satellite imagery.",
+    "developer": "Allen Institute for AI (Ai2)",
+    "licence": "OlmoEarth Artifact License",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "rfd4-proteina",
+    "name": "RFD4-Proteína",
+    "url": "https://corollary-labs.com/models/rfd4-proteina",
+    "summary": "Designs a protein's sequence and all-atom structure together, conditioned on a target, motif, ligand or length.",
+    "developer": "Baker Lab / UW IPD × NVIDIA",
+    "licence": "BSD-3-Clause",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein design"
+    ]
+  },
+  {
+    "id": "intellifold",
+    "name": "IntelliFold",
+    "url": "https://corollary-labs.com/models/intellifold",
+    "summary": "Predicts all-atom 3D structures of biomolecular assemblies containing proteins, nucleic acids, and ligands.",
+    "developer": "IntelliGen AI",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "ligandmpnn",
+    "name": "LigandMPNN",
+    "url": "https://corollary-labs.com/models/ligandmpnn",
+    "summary": "Inverse folding model that designs protein sequences conditioned on non-protein atoms such as ligands.",
+    "developer": "Baker Lab / UW IPD",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Protein design"
+    ]
+  },
+  {
+    "id": "diffsbdd",
+    "name": "DiffSBDD",
+    "url": "https://corollary-labs.com/models/diffsbdd",
+    "summary": "Generates 3D small molecules directly within target protein binding pockets using equivariant diffusion models.",
+    "developer": "Correia Lab / EPFL",
+    "licence": "MIT code / CC BY 4.0 weights",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "difflinker",
+    "name": "DiffLinker",
+    "url": "https://corollary-labs.com/models/difflinker",
+    "summary": "Generates 3D molecular linkers directly between disconnected fragments with or without protein context.",
+    "developer": "Correia Lab / EPFL",
+    "licence": "MIT code / CC BY 4.0 weights",
+    "commercial_use": "permitted",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "adskailab-zero-to-cad-qwen3-vl-2b",
+    "name": "Zero-To-CAD Qwen3-VL 2B",
+    "url": "https://corollary-labs.com/models/adskailab-zero-to-cad-qwen3-vl-2b",
+    "summary": "Vision-language model generating executable CadQuery CAD programs from multi-view rendered images.",
+    "developer": "ADSKAILab",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "ai-mo-kimina-prover-distill-1-7b",
+    "name": "Kimina-Prover Distill 1.7B",
+    "url": "https://corollary-labs.com/models/ai-mo-kimina-prover-distill-1-7b",
+    "summary": "A 1.7-billion-parameter language model that generates Lean 4 proofs for competition-level mathematical theorems.",
+    "developer": "AI-MO",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "ai-mo-kimina-prover-distill-8b",
+    "name": "Kimina-Prover Distill 8B",
+    "url": "https://corollary-labs.com/models/ai-mo-kimina-prover-distill-8b",
+    "summary": "A distilled 8-billion-parameter language model for automated Lean 4 theorem proving in mathematics.",
+    "developer": "AI-MO",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "ai-mo-kimina-prover-preview-distill-7b",
+    "name": "Kimina-Prover Preview Distill 7B",
+    "url": "https://corollary-labs.com/models/ai-mo-kimina-prover-preview-distill-7b",
+    "summary": "A distilled 7B language model that generates formal mathematical proofs in Lean 4.",
+    "developer": "AI-MO",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "airi-institute-gena-lm-bert-base-t2t",
+    "name": "GENA-LM BERT base (T2T)",
+    "url": "https://corollary-labs.com/models/airi-institute-gena-lm-bert-base-t2t",
+    "summary": "A BERT-base genomic foundation model trained on T2T human assemblies for masked DNA sequence understanding.",
+    "developer": "AIRI-Institute",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "airi-institute-gena-lm-bert-large-t2t",
+    "name": "GENA-LM BERT large (T2T)",
+    "url": "https://corollary-labs.com/models/airi-institute-gena-lm-bert-large-t2t",
+    "summary": "Genomic foundation model based on BERT large, trained on the T2T human genome assembly for sequence analysis.",
+    "developer": "AIRI-Institute",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "airi-institute-moderngena-base",
+    "name": "ModernGENA base",
+    "url": "https://corollary-labs.com/models/airi-institute-moderngena-base",
+    "summary": "A 377M-parameter ModernBERT DNA foundation model for genomic sequence modelling and downstream analysis tasks.",
+    "developer": "AIRI-Institute",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "airi-institute-moderngena-large",
+    "name": "ModernGENA large",
+    "url": "https://corollary-labs.com/models/airi-institute-moderngena-large",
+    "summary": "A 377M-parameter ModernBERT foundation model for vertebrate DNA sequence modelling and masked sequence prediction.",
+    "developer": "AIRI-Institute",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "biohub-esmc-300m",
+    "name": "ESMC 300M",
+    "url": "https://corollary-labs.com/models/biohub-esmc-300m",
+    "summary": "A 300M-parameter protein language model for sequence embedding, masked language modelling, and classification.",
+    "developer": "biohub",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "biohub-esmc-600m",
+    "name": "ESMC 600M",
+    "url": "https://corollary-labs.com/models/biohub-esmc-600m",
+    "summary": "A 600M-parameter protein language model providing sequence embeddings and masked language modelling.",
+    "developer": "biohub",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "biohub-esmc-6b",
+    "name": "ESMC 6B",
+    "url": "https://corollary-labs.com/models/biohub-esmc-6b",
+    "summary": "A 6-billion-parameter protein language model producing sequence representations and masked residue predictions.",
+    "developer": "biohub",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "biohub-esmfold2",
+    "name": "ESMFold2",
+    "url": "https://corollary-labs.com/models/biohub-esmfold2",
+    "summary": "Predicts all-atom 3D structures for proteins, nucleic acids, and ligands from sequence or sequence alignments.",
+    "developer": "biohub",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "biohub-esmfold2-experimental",
+    "name": "ESMFold2-Experimental",
+    "url": "https://corollary-labs.com/models/biohub-esmfold2-experimental",
+    "summary": "Predicts all-atom protein structures and confidence metrics from sequences for experimental evaluation.",
+    "developer": "biohub",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "biohub-esmfold2-experimental-fast",
+    "name": "ESMFold2-Experimental-Fast",
+    "url": "https://corollary-labs.com/models/biohub-esmfold2-experimental-fast",
+    "summary": "A fast, experimental protein structure prediction model generating all-atom coordinates from amino acid sequences.",
+    "developer": "biohub",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "biohub-esmfold2-fast",
+    "name": "ESMFold2-Fast",
+    "url": "https://corollary-labs.com/models/biohub-esmfold2-fast",
+    "summary": "Predicts all-atom 3D protein structures rapidly from single amino acid sequences for high-throughput screening.",
+    "developer": "biohub",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "doctolib-lab-doctobert-fr-base",
+    "name": "DoctoBERT-fr-base",
+    "url": "https://corollary-labs.com/models/doctolib-lab-doctobert-fr-base",
+    "summary": "A 111M-parameter French RoBERTa encoder pretrained for biomedical and clinical text processing.",
+    "developer": "doctolib-lab",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "doctolib-lab-doctomodernbert-fr-base",
+    "name": "DoctoModernBERT-fr-base",
+    "url": "https://corollary-labs.com/models/doctolib-lab-doctomodernbert-fr-base",
+    "summary": "A 149M-parameter French biomedical encoder with an 8,192-token context window for clinical NLP and token classification.",
+    "developer": "doctolib-lab",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "freedomintelligence-huatuogpt-vision-7b",
+    "name": "HuatuoGPT-Vision 7B",
+    "url": "https://corollary-labs.com/models/freedomintelligence-huatuogpt-vision-7b",
+    "summary": "A multimodal medical model that answers clinical questions across radiology, pathology, and dermatology imagery.",
+    "developer": "FreedomIntelligence",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "futurehouse-ether0",
+    "name": "ether0",
+    "url": "https://corollary-labs.com/models/futurehouse-ether0",
+    "summary": "A 24-billion parameter language model that reasons in English to design and modify molecular structures as SMILES.",
+    "developer": "futurehouse",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "huggingfacebio-carbon-3b",
+    "name": "Carbon-3B",
+    "url": "https://corollary-labs.com/models/huggingfacebio-carbon-3b",
+    "summary": "A 3-billion-parameter autoregressive DNA foundation model for sequence generation and variant-effect prediction.",
+    "developer": "HuggingFaceBio",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "huggingfacebio-carbon-500m",
+    "name": "Carbon-500M",
+    "url": "https://corollary-labs.com/models/huggingfacebio-carbon-500m",
+    "summary": "A 500M-parameter autoregressive DNA language model designed primarily as a draft model for speculative decoding.",
+    "developer": "HuggingFaceBio",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "huggingfacebio-carbon-8b",
+    "name": "Carbon-8B",
+    "url": "https://corollary-labs.com/models/huggingfacebio-carbon-8b",
+    "summary": "An 8B-parameter autoregressive DNA model for genomic prediction, generation, and long-context sequence retrieval.",
+    "developer": "HuggingFaceBio",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "imageomics-bioclip-2",
+    "name": "BioCLIP 2",
+    "url": "https://corollary-labs.com/models/imageomics-bioclip-2",
+    "summary": "Vision foundation model for zero-shot and few-shot species classification across the tree of life.",
+    "developer": "imageomics",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "instadeepai-chatnt",
+    "name": "ChatNT",
+    "url": "https://corollary-labs.com/models/instadeepai-chatnt",
+    "summary": "Conversational model answering natural-language queries for DNA, RNA, and protein sequence tasks.",
+    "developer": "InstaDeepAI",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models",
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "instadeepai-nucleotide-transformer-2-5b-multi-species",
+    "name": "Nucleotide Transformer 2.5B",
+    "url": "https://corollary-labs.com/models/instadeepai-nucleotide-transformer-2-5b-multi-species",
+    "summary": "A 2.5B-parameter DNA language model trained across 850 species genomes for molecular phenotype prediction.",
+    "developer": "InstaDeepAI",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "isayevlab-aimnet2-2025",
+    "name": "AIMNet2 (B97-3c, 2025)",
+    "url": "https://corollary-labs.com/models/isayevlab-aimnet2-2025",
+    "summary": "A neural network interatomic potential calculating molecular energies, forces, and charges at the B97-3c level.",
+    "developer": "isayevlab",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "isayevlab-aimnet2-nse",
+    "name": "AIMNet2-NSE",
+    "url": "https://corollary-labs.com/models/isayevlab-aimnet2-nse",
+    "summary": "A neural network interatomic potential for open-shell chemistry, radicals and non-singlet molecular states.",
+    "developer": "isayevlab",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "isayevlab-aimnet2-pd",
+    "name": "AIMNet2-Pd",
+    "url": "https://corollary-labs.com/models/isayevlab-aimnet2-pd",
+    "summary": "A neural network interatomic potential predicting energies, forces, and charges for palladium-containing systems.",
+    "developer": "isayevlab",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "isayevlab-aimnet2-rxn",
+    "name": "AIMNet2-rxn",
+    "url": "https://corollary-labs.com/models/isayevlab-aimnet2-rxn",
+    "summary": "A neural-network interatomic potential for predicting energies, forces, and pathways in organic chemical reactions.",
+    "developer": "isayevlab",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "isayevlab-aimnet2-wb97m-d3",
+    "name": "AIMNet2 ωB97M-D3",
+    "url": "https://corollary-labs.com/models/isayevlab-aimnet2-wb97m-d3",
+    "summary": "Neural network interatomic potential trained at the ωB97M-D3 level of theory for fast molecular simulations.",
+    "developer": "isayevlab",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "mace-foundations-mace-mp-0",
+    "name": "MACE-MP-0",
+    "url": "https://corollary-labs.com/models/mace-foundations-mace-mp-0",
+    "summary": "An equivariant message-passing potential trained on the Materials Project for inorganic crystal simulation.",
+    "developer": "mace-foundations",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "mace-foundations-mace-mpa-0",
+    "name": "MACE-MPA-0",
+    "url": "https://corollary-labs.com/models/mace-foundations-mace-mpa-0",
+    "summary": "MACE foundation model predicting energy, forces, and charges for inorganic materials and molecules.",
+    "developer": "mace-foundations",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "marin-dna-marin-dna-exp135-m5-1",
+    "name": "MarinDNA m5.1 1B base model",
+    "url": "https://corollary-labs.com/models/marin-dna-marin-dna-exp135-m5-1",
+    "summary": "A 1.12-billion-parameter causal language model for DNA sequence generation and variant effect prediction.",
+    "developer": "marin-dna",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "mist-models-mist-1-8b-09sntn03-g298",
+    "name": "MIST 1.8B · G298",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-09sntn03-g298",
+    "summary": "Predicts molecular Gibbs free energy at 298.15 K from SMILES strings using a 1.8-billion-parameter transformer.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-1a4puhg2-hiv",
+    "name": "MIST 1.8B · HIV",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-1a4puhg2-hiv",
+    "summary": "A 1.8-billion-parameter molecular foundation model predicting HIV-1 replication inhibition from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-3fbbz4is-h298",
+    "name": "MIST 1.8B · H298",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-3fbbz4is-h298",
+    "summary": "A 1.8-billion parameter transformer predicting molecular enthalpy at 298.15 K from Kekulized SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-6nmcwyrp-zpve",
+    "name": "MIST 1.8B · ZPVE",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-6nmcwyrp-zpve",
+    "summary": "A 1.8-billion-parameter molecular transformer predicting zero-point vibrational energy from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-85f24xkj-u298",
+    "name": "MIST 1.8B · U298",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-85f24xkj-u298",
+    "summary": "Predicts molecular internal energy at 298.15 K from SMILES representations using a 1.8-billion-parameter transformer.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-8nd1ot5j-qm8",
+    "name": "MIST 1.8B · QM8",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-8nd1ot5j-qm8",
+    "summary": "A 1.8-billion-parameter molecular foundation model fine-tuned to predict electronic spectra properties from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-a7akimjj-u0",
+    "name": "MIST 1.8B · U0",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-a7akimjj-u0",
+    "summary": "A 1.8-billion-parameter transformer predicting molecular internal energy at 0 K from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-dh61satt",
+    "name": "MIST 1.8B base",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-dh61satt",
+    "summary": "A 1.8-billion-parameter foundation model using masked language modelling on molecular SMILES for chemistry prediction.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "mist-models-mist-1-8b-ez05expv-mu",
+    "name": "MIST 1.8B · μ (dipole)",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-ez05expv-mu",
+    "summary": "A 1.8-billion-parameter foundation model predicting molecular dipole moments directly from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-fbdn8e35-bbbp",
+    "name": "MIST 1.8B · BBBP",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-fbdn8e35-bbbp",
+    "summary": "A molecular foundation model predicting blood-brain barrier penetration from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-hxiygjsm-esol",
+    "name": "MIST 1.8B · ESOL",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-hxiygjsm-esol",
+    "summary": "A molecular foundation model fine-tuned to predict aqueous solubility from chemical SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-iwqj2cld-freesolv",
+    "name": "MIST 1.8B · FreeSolv",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-iwqj2cld-freesolv",
+    "summary": "A molecular foundation model predicting hydration free energy for neutral molecules from SMILES representations.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-j356b3nf-cv",
+    "name": "MIST 1.8B · Cv",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-j356b3nf-cv",
+    "summary": "Predicts constant-volume heat capacity from molecular SMILES strings for thermodynamic and chemical screening.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-jmjosq12-homo",
+    "name": "MIST 1.8B · HOMO",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-jmjosq12-homo",
+    "summary": "A molecular foundation model predicting highest occupied molecular orbital energy directly from chemical SMILES.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-jvt4azpz-lipo",
+    "name": "MIST 1.8B · Lipo",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-jvt4azpz-lipo",
+    "summary": "Predicts octanol-water distribution coefficients (logD) from molecular SMILES strings using a 1.8B transformer.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-kayun6v3-gap",
+    "name": "MIST 1.8B · HOMO-LUMO gap",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-kayun6v3-gap",
+    "summary": "A 1.8-billion-parameter molecular transformer predicting the HOMO-LUMO gap from Kekulized SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-l1wfo7oa-sider",
+    "name": "MIST 1.8B · SIDER",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-l1wfo7oa-sider",
+    "summary": "Predicts 27 MedDRA adverse drug reactions from molecular SMILES strings using a 1.8-billion-parameter encoder.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-lu1l5ieh-clintox",
+    "name": "MIST 1.8B · ClinTox",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-lu1l5ieh-clintox",
+    "summary": "Predicts clinical trial toxicity and FDA approval status of chemical compounds from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-m50jgolp-bace",
+    "name": "MIST 1.8B · BACE",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-m50jgolp-bace",
+    "summary": "A 1.8-billion-parameter model predicting small-molecule inhibition of Alzheimer's target BACE-1 from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-n14wshc9-lumo",
+    "name": "MIST 1.8B · LUMO",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-n14wshc9-lumo",
+    "summary": "A 1.8-billion-parameter model predicting molecular LUMO energy from SMILES strings for chemical property discovery.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-rcwary93-alpha",
+    "name": "MIST 1.8B · α (polarizability)",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-rcwary93-alpha",
+    "summary": "A 1.8-billion parameter molecular transformer predicting isotropic polarizability directly from chemical SMILES.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-uop1z0dc-tox21",
+    "name": "MIST 1.8B · Tox21",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-uop1z0dc-tox21",
+    "summary": "A 1.8-billion-parameter model predicting 12 toxicity endpoints for small molecules from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-1-8b-xxe7t35e-r2",
+    "name": "MIST 1.8B · ⟨R²⟩",
+    "url": "https://corollary-labs.com/models/mist-models-mist-1-8b-xxe7t35e-r2",
+    "summary": "Predicts molecular electronic spatial extent from SMILES strings using a 1.8-billion-parameter transformer encoder.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-26-9m-48kpooqf-odour",
+    "name": "MIST 26.9M · odour",
+    "url": "https://corollary-labs.com/models/mist-models-mist-26-9m-48kpooqf-odour",
+    "summary": "A molecular transformer predicting 135 scent descriptors from chemical SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-26-9m-6hk5coof-dn",
+    "name": "MIST 26.9M · dn",
+    "url": "https://corollary-labs.com/models/mist-models-mist-26-9m-6hk5coof-dn",
+    "summary": "A molecular language model fine-tuned to predict Lewis basicity and boron trifluoride affinity from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-26-9m-b302p09x-bp",
+    "name": "MIST 26.9M · boiling point",
+    "url": "https://corollary-labs.com/models/mist-models-mist-26-9m-b302p09x-bp",
+    "summary": "Predicts molecular normal boiling points in degrees Celsius directly from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-26-9m-cyuo2xb6-fp",
+    "name": "MIST 26.9M · flash point",
+    "url": "https://corollary-labs.com/models/mist-models-mist-26-9m-cyuo2xb6-fp",
+    "summary": "A molecular transformer predicting flash-point temperature from Kekulized SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-26-9m-y3ge5pf9-mp",
+    "name": "MIST 26.9M · melting point",
+    "url": "https://corollary-labs.com/models/mist-models-mist-26-9m-y3ge5pf9-mp",
+    "summary": "Predicts molecular melting points in degrees Celsius from SMILES representations using a 26.9M-parameter encoder.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-27-1m-1gcxtg8y-etn",
+    "name": "MIST 27.1M · ETN",
+    "url": "https://corollary-labs.com/models/mist-models-mist-27-1m-1gcxtg8y-etn",
+    "summary": "A molecular transformer predicting the normalized Dimroth-Reichardt solvent polarity parameter from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-0uiq7o7m-freesolv",
+    "name": "MIST 28M · FreeSolv",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-0uiq7o7m-freesolv",
+    "summary": "A 28-million-parameter transformer predicting hydration free energies of small neutral molecules in water.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-3xpfhv48-bbbp",
+    "name": "MIST 28M · BBBP",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-3xpfhv48-bbbp",
+    "summary": "A molecular transformer predicting blood-brain barrier permeability from SMILES strings for CNS drug screening.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-6zlgl2qn-pka",
+    "name": "MIST 28M · pKa",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-6zlgl2qn-pka",
+    "summary": "Predicts acid dissociation constants (pKa) in DMSO for small molecules from Kekulized SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-8fh43gke-hiv",
+    "name": "MIST 28M · HIV",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-8fh43gke-hiv",
+    "summary": "A molecular transformer predicting HIV-1 replication inhibition in T-cell lines from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-8loj3bab-bace",
+    "name": "MIST 28M · BACE",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-8loj3bab-bace",
+    "summary": "Predicts beta-secretase 1 inhibition from molecular SMILES strings for Alzheimer's disease drug discovery.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-97vfcykk-clintox",
+    "name": "MIST 28M · ClinTox",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-97vfcykk-clintox",
+    "summary": "Predicts clinical toxicity and FDA approval status from molecular SMILES strings for drug candidates.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-ggd8iisr-tmqm",
+    "name": "MIST 28M · tmQM",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-ggd8iisr-tmqm",
+    "summary": "A molecular transformer predicting quantum-mechanical properties of transition-metal complexes from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-gzwqzpcr-qm8",
+    "name": "MIST 28M · QM8",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-gzwqzpcr-qm8",
+    "summary": "Predicts electronic spectra properties for small organic molecules from SMILES strings using a 28M transformer.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-kcwb9le5-esol",
+    "name": "MIST 28M · ESOL",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-kcwb9le5-esol",
+    "summary": "A 28M-parameter transformer predicting aqueous solubility (log S) of small molecules from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-kw4ks27p-tox21",
+    "name": "MIST 28M · Tox21",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-kw4ks27p-tox21",
+    "summary": "A 28-million parameter transformer predicting 12 toxicity endpoints from molecular SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-solvent-properties",
+    "name": "MIST 28M · solvent properties",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-solvent-properties",
+    "summary": "A 28-million-parameter transformer predicting physical and solvatochromic descriptors of organic solvents from SMILES.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-ti624ev1",
+    "name": "MIST 28M base",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-ti624ev1",
+    "summary": "A 28M-parameter molecular language model pretrained on SMILES strings for molecular property prediction.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "mist-models-mist-28m-ttqcvt6fs-toxcast",
+    "name": "MIST 28M · ToxCast",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-ttqcvt6fs-toxcast",
+    "summary": "A 28-million parameter transformer predicting 617 toxicity assay endpoints directly from chemical SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-xzr5ulva-lipo",
+    "name": "MIST 28M · Lipo",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-xzr5ulva-lipo",
+    "summary": "Predicts the octanol-water distribution coefficient (logD at pH 7.4) of small molecules from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-yr1urd2c-muv",
+    "name": "MIST 28M · MUV",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-yr1urd2c-muv",
+    "summary": "Predicts 17 bioassay activity endpoints from SMILES strings for unbiased virtual screening.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-28m-z8qo16uy-sider",
+    "name": "MIST 28M · SIDER",
+    "url": "https://corollary-labs.com/models/mist-models-mist-28m-z8qo16uy-sider",
+    "summary": "A molecular transformer predicting 27 adverse drug reaction classes from SMILES strings.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-conductivity-27-0m-2mpg8dcd",
+    "name": "MIST 27.0M · conductivity",
+    "url": "https://corollary-labs.com/models/mist-models-mist-conductivity-27-0m-2mpg8dcd",
+    "summary": "A molecular transformer that predicts ionic conductivity and thermodynamic parameters for liquid electrolyte mixtures.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "mist-models-mist-mixtures-zffffbex",
+    "name": "MIST mixtures",
+    "url": "https://corollary-labs.com/models/mist-models-mist-mixtures-zffffbex",
+    "summary": "Predicts thermodynamic excess properties and mixing behaviour of binary chemical mixtures from molecular SMILES.",
+    "developer": "mist-models",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "nasa-impact-indus-sde-v0-2",
+    "name": "Indus SDE v0.2",
+    "url": "https://corollary-labs.com/models/nasa-impact-indus-sde-v0-2",
+    "summary": "A 125M-parameter masked language model for extracting scientific concepts from Earth and atmospheric science texts.",
+    "developer": "nasa-impact",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "nasa-impact-nasa-smd-ibm-v0-1",
+    "name": "NASA-SMD-IBM",
+    "url": "https://corollary-labs.com/models/nasa-impact-nasa-smd-ibm-v0-1",
+    "summary": "RoBERTa-based encoder model domain-adapted for NASA Science Mission Directorate earth and space science literature.",
+    "developer": "nasa-impact",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "openmed-openmed-ner-anatomydetect-electramed-109m",
+    "name": "OpenMed AnatomyDetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-anatomydetect-electramed-109m",
+    "summary": "A 109M-parameter transformer for detecting anatomical structures, body parts, and tissues in biomedical text.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-ner-bloodcancerdetect-tinymed-65m",
+    "name": "OpenMed BloodCancerDetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-bloodcancerdetect-tinymed-65m",
+    "summary": "A compact 65M-parameter model that tags cell-line names in biomedical text.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-ner-chemicaldetect-modernmed-149m",
+    "name": "OpenMed ChemicalDetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-chemicaldetect-modernmed-149m",
+    "summary": "A 149M-parameter transformer for detecting chemical compounds and drug names in biomedical and clinical text.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-ner-diseasedetect-biomed-335m",
+    "name": "OpenMed DiseaseDetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-diseasedetect-biomed-335m",
+    "summary": "A biomedical transformer for detecting disease names and medical conditions in scientific and clinical text.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-ner-dnadetect-supermedical-125m",
+    "name": "OpenMed DNADetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-dnadetect-supermedical-125m",
+    "summary": "A 125M-parameter RoBERTa model for extracting DNA, RNA, protein, cell line, and cell type entities from biomedical text.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-ner-genomedetect-modernmed-149m",
+    "name": "OpenMed GenomeDetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-genomedetect-modernmed-149m",
+    "summary": "A 149M-parameter ModernBERT model for extracting gene and protein entity mentions from English biomedical text.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-ner-genomicdetect-pubmed-335m",
+    "name": "OpenMed GenomicDetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-genomicdetect-pubmed-335m",
+    "summary": "Identifies and extracts genomic and cell-line entity mentions from biomedical literature and clinical texts.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-ner-oncologydetect-multimed-568m",
+    "name": "OpenMed OncologyDetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-oncologydetect-multimed-568m",
+    "summary": "A biomedical transformer for named entity recognition of cancer genetics and anatomical entities in text.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-ner-organismdetect-tinymed-82m",
+    "name": "OpenMed OrganismDetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-organismdetect-tinymed-82m",
+    "summary": "A compact biomedical transformer model for detecting species and organism mentions in scientific literature.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-ner-pathologydetect-tinymed-135m",
+    "name": "OpenMed PathologyDetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-pathologydetect-tinymed-135m",
+    "summary": "A DistilBERT model for extracting disease entities from clinical text and biomedical literature.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "openmed-openmed-ner-pharmadetect-superclinical-434m",
+    "name": "OpenMed PharmaDetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-pharmadetect-superclinical-434m",
+    "summary": "A transformer model for identifying and extracting chemical and drug entities from biomedical and clinical text.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-ner-proteindetect-superclinical-141m",
+    "name": "OpenMed ProteinDetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-proteindetect-superclinical-141m",
+    "summary": "A 141M-parameter DeBERTa model that identifies proteins, complexes, and variants in biomedical literature and clinical text.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-ner-speciesdetect-electramed-109m",
+    "name": "OpenMed SpeciesDetect",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-speciesdetect-electramed-109m",
+    "summary": "A 109M-parameter transformer for detecting species and organism names in biomedical literature and clinical texts.",
+    "developer": "OpenMed",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "opig-p-iggen",
+    "name": "p-IgGen",
+    "url": "https://corollary-labs.com/models/opig-p-iggen",
+    "summary": "An autoregressive protein language model for designing diverse paired antibody heavy and light chain sequences.",
+    "developer": "opig",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Antibody design and analysis"
+    ]
+  },
+  {
+    "id": "recursionpharma-openphenom",
+    "name": "OpenPhenom",
+    "url": "https://corollary-labs.com/models/recursionpharma-openphenom",
+    "summary": "Generates phenomic embeddings from multichannel cell microscopy images for drug discovery and perturbation analysis.",
+    "developer": "recursionpharma",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "tattabio-flashppi",
+    "name": "FlashPPI",
+    "url": "https://corollary-labs.com/models/tattabio-flashppi",
+    "summary": "A dense retrieval model for rapid, proteome-wide microbial protein-protein interaction screening.",
+    "developer": "tattabio",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "tattabio-glm2-650m",
+    "name": "gLM2 650M",
+    "url": "https://corollary-labs.com/models/tattabio-glm2-650m",
+    "summary": "A 650M-parameter genomic foundation model encoding contigs with both amino acid and nucleotide tokens.",
+    "developer": "tattabio",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "universetbd-astrollama",
+    "name": "AstroLLaMA",
+    "url": "https://corollary-labs.com/models/universetbd-astrollama",
+    "summary": "A specialized 7-billion-parameter language model for astronomy and astrophysics literature text generation.",
+    "developer": "UniverseTBD",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "wanglab-bioreason-pro-rl",
+    "name": "BioReason-Pro RL",
+    "url": "https://corollary-labs.com/models/wanglab-bioreason-pro-rl",
+    "summary": "A reinforcement-learning-tuned language model for biological reasoning and protein function prediction.",
+    "developer": "wanglab",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "wanglab-bioreason-pro-sft",
+    "name": "BioReason-Pro SFT",
+    "url": "https://corollary-labs.com/models/wanglab-bioreason-pro-sft",
+    "summary": "Multimodal reasoning model for protein function prediction with structured chain-of-thought rationales.",
+    "developer": "wanglab",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "zhejianglab-genos-1-2b",
+    "name": "Genos 1.2B",
+    "url": "https://corollary-labs.com/models/zhejianglab-genos-1-2b",
+    "summary": "A 1.2-billion-parameter genomic foundation model for high-efficiency sequence analysis and prediction tasks.",
+    "developer": "ZhejiangLab",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "zhejianglab-onegenome-rice",
+    "name": "OneGenome-Rice",
+    "url": "https://corollary-labs.com/models/zhejianglab-onegenome-rice",
+    "summary": "A genomic foundation model analysing long DNA sequences for rice functional genomics and precision breeding.",
+    "developer": "ZhejiangLab",
+    "licence": "See model card",
+    "commercial_use": "check",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "adibvafa-codontransformer",
+    "name": "CodonTransformer",
+    "url": "https://corollary-labs.com/models/adibvafa-codontransformer",
+    "summary": "A neural network that converts protein sequences into organism-specific optimised DNA sequences.",
+    "developer": "adibvafa",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "adreampen-glucomind-8b-think",
+    "name": "GlucoMind-8B-Think",
+    "url": "https://corollary-labs.com/models/adreampen-glucomind-8b-think",
+    "summary": "A language model for research on analysing summaries of continuous glucose monitoring data, published by ADreamPen.",
+    "developer": "ADreamPen",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "ai4pd-zymctrl",
+    "name": "ZymCTRL",
+    "url": "https://corollary-labs.com/models/ai4pd-zymctrl",
+    "summary": "A conditional language model for generating artificial enzyme sequences from Enzyme Commission numbers.",
+    "developer": "AI4PD",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "amelieschreiber-esm2-t6-8m-general-binding-sites-v2",
+    "name": "esm2 t6 8M general binding sites v2",
+    "url": "https://corollary-labs.com/models/amelieschreiber-esm2-t6-8m-general-binding-sites-v2",
+    "summary": "A fine-tuned ESM-2 model predicting general binding sites in proteins directly from amino acid sequence.",
+    "developer": "AmelieSchreiber",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "amelieschreiber-esm2-t6-8m-ur50d-finetuned-secondary-structu",
+    "name": "esm2 t6 8M UR50D-finetuned-secondary-structure",
+    "url": "https://corollary-labs.com/models/amelieschreiber-esm2-t6-8m-ur50d-finetuned-secondary-structu",
+    "summary": "A fine-tuned ESM-2 protein language model classifying amino acids into secondary structure states.",
+    "developer": "AmelieSchreiber",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "biomistral-biomistral-7b",
+    "name": "BioMistral-7B",
+    "url": "https://corollary-labs.com/models/biomistral-biomistral-7b",
+    "summary": "An open-source language model adapted from Mistral 7B for biomedical text generation and question answering.",
+    "developer": "BioMistral",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "biomistral-biomistral-7b-dare",
+    "name": "BioMistral-7B-DARE",
+    "url": "https://corollary-labs.com/models/biomistral-biomistral-7b-dare",
+    "summary": "A 7B biomedical language model merged using DARE-TIES for medical question answering and text generation research.",
+    "developer": "BioMistral",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "blaze999-medical-ner",
+    "name": "Medical-NER",
+    "url": "https://corollary-labs.com/models/blaze999-medical-ner",
+    "summary": "Token classification model fine-tuned on PubMed text to identify 41 medical entity categories.",
+    "developer": "blaze999",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "chizhikchi-spanish-disease-finder",
+    "name": "Spanish disease finder",
+    "url": "https://corollary-labs.com/models/chizhikchi-spanish-disease-finder",
+    "summary": "A RoBERTa model detecting disease mentions in Spanish clinical texts via sentence-level named entity recognition.",
+    "developer": "chizhikchi",
+    "licence": "CC BY 4.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "climatebert-distilroberta-base-climate-d-s",
+    "name": "distilroberta-base-climate-d-s",
+    "url": "https://corollary-labs.com/models/climatebert-distilroberta-base-climate-d-s",
+    "summary": "A DistilRoBERTa language model adapted to climate-related text using diversity- and similarity-based sample selection.",
+    "developer": "climatebert",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "climatebert-distilroberta-base-climate-f",
+    "name": "distilroberta-base-climate-f",
+    "url": "https://corollary-labs.com/models/climatebert-distilroberta-base-climate-f",
+    "summary": "A DistilRoBERTa language model domain-adapted on climate-related research abstracts, news, and corporate reports.",
+    "developer": "climatebert",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "deepchem-chemberta-100m-mlm",
+    "name": "ChemBERTa-100M-MLM",
+    "url": "https://corollary-labs.com/models/deepchem-chemberta-100m-mlm",
+    "summary": "A RoBERTa-based chemical language model pretrained on 100M ZINC20 molecules for masked language modelling.",
+    "developer": "DeepChem",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "dnagpt-human-gpt2-v1",
+    "name": "human gpt2-v1",
+    "url": "https://corollary-labs.com/models/dnagpt-human-gpt2-v1",
+    "summary": "A GPT-2 DNA language model trained on the human T2T genome assembly for sequence feature extraction.",
+    "developer": "dnagpt",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "entropy-gpt2-zinc-87m",
+    "name": "gpt2 zinc 87m",
+    "url": "https://corollary-labs.com/models/entropy-gpt2-zinc-87m",
+    "summary": "An 87-million-parameter autoregressive language model for generating druglike SMILES strings and molecular embeddings.",
+    "developer": "entropy",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "hitz-medical-mt5-large",
+    "name": "Medical-mT5-large",
+    "url": "https://corollary-labs.com/models/hitz-medical-mt5-large",
+    "summary": "A 738M parameter multilingual medical language model covering English, Spanish, French, and Italian.",
+    "developer": "HiTZ",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "hkqiu-polymergenerationpretrainedmodel",
+    "name": "PolymerGenerationPretrainedModel",
+    "url": "https://corollary-labs.com/models/hkqiu-polymergenerationpretrainedmodel",
+    "summary": "A pretrained language model that generates polymer structures from fifteen specified chemical properties.",
+    "developer": "hkqiu",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "hongzhouyu-finemedlm-o1",
+    "name": "FineMedLM-o1",
+    "url": "https://corollary-labs.com/models/hongzhouyu-finemedlm-o1",
+    "summary": "A medical language model designed for multi-step reasoning and reflective problem-solving.",
+    "developer": "hongzhouyu",
+    "licence": "Llama 3.1 Community License (repository tag: mit)",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "iic-bsc-bio-ehr-es-meddocan",
+    "name": "bsc-bio-ehr-es-meddocan",
+    "url": "https://corollary-labs.com/models/iic-bsc-bio-ehr-es-meddocan",
+    "summary": "Spanish clinical token-classification model fine-tuned on the MEDDOCAN dataset, based on bsc-bio-ehr-es.",
+    "developer": "IIC",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "iic-mdeberta-v3-base-pharmaconer",
+    "name": "mdeberta-v3-base-pharmaconer",
+    "url": "https://corollary-labs.com/models/iic-mdeberta-v3-base-pharmaconer",
+    "summary": "A Spanish clinical language model fine-tuned for pharmaceutical and biomedical named entity recognition.",
+    "developer": "IIC",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "iic-roberta-large-bne-pharmaconer",
+    "name": "roberta-large-bne-pharmaconer",
+    "url": "https://corollary-labs.com/models/iic-roberta-large-bne-pharmaconer",
+    "summary": "A Spanish clinical transformer model fine-tuned for token classification on the PharmaCoNER dataset.",
+    "developer": "IIC",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "iic-xlm-roberta-large-distemist",
+    "name": "xlm-roberta-large-distemist",
+    "url": "https://corollary-labs.com/models/iic-xlm-roberta-large-distemist",
+    "summary": "A multilingual transformer fine-tuned to extract disease and clinical entities from Spanish biomedical text.",
+    "developer": "IIC",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "lgsantini1-qwen3-8b-medical",
+    "name": "qwen3-8b-medical",
+    "url": "https://corollary-labs.com/models/lgsantini1-qwen3-8b-medical",
+    "summary": "A fine-tuned 8-billion-parameter language model for medical and biomedical question answering.",
+    "developer": "lgsantini1",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "little1d-moleditagent-7b",
+    "name": "MolEditAgent-7B",
+    "url": "https://corollary-labs.com/models/little1d-moleditagent-7b",
+    "summary": "A 7-billion-parameter language model for tool-augmented molecular editing within an agentic loop.",
+    "developer": "little1d",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "ngwlh-kbioxlm",
+    "name": "KBioXLM",
+    "url": "https://corollary-labs.com/models/ngwlh-kbioxlm",
+    "summary": "Multilingual biomedical language model for cross-lingual entity recognition, relation extraction, and classification.",
+    "developer": "ngwlh",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-ner-pathologydetect-bigmed-278m",
+    "name": "OpenMed-NER-PathologyDetect-BigMed-278M",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-pathologydetect-bigmed-278m",
+    "summary": "A transformer model fine-tuned for extracting disease entity mentions from biomedical and clinical text.",
+    "developer": "OpenMed",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "openmed-openmed-ner-pathologydetect-modernclinical-395m",
+    "name": "OpenMed-NER-PathologyDetect-ModernClinical-395M",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-pathologydetect-modernclinical-395m",
+    "summary": "A biomedical transformer model for extracting disease entity mentions from clinical text and scientific literature.",
+    "developer": "OpenMed",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "openmed-openmed-ner-pathologydetect-pubmed-109m",
+    "name": "OpenMed-NER-PathologyDetect-PubMed-109M",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-pathologydetect-pubmed-109m",
+    "summary": "A 109M-parameter BERT model for detecting and extracting disease mentions from biomedical literature and clinical texts.",
+    "developer": "OpenMed",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "openmed-openmed-ner-pathologydetect-pubmed-v2-109m",
+    "name": "OpenMed-NER-PathologyDetect-PubMed-v2-109M",
+    "url": "https://corollary-labs.com/models/openmed-openmed-ner-pathologydetect-pubmed-v2-109m",
+    "summary": "A 109M-parameter transformer for extracting disease entity mentions from biomedical literature and clinical text.",
+    "developer": "OpenMed",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "openmed-openmed-pii-biomedelectra-large-335m-v1",
+    "name": "OpenMed-PII-BiomedELECTRA-Large-335M-v1",
+    "url": "https://corollary-labs.com/models/openmed-openmed-pii-biomedelectra-large-335m-v1",
+    "summary": "A 335-million-parameter token classification model for detecting personally identifiable information in English text.",
+    "developer": "OpenMed",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-pii-qwenmed-xlarge-600m-v1",
+    "name": "OpenMed-PII-QwenMed-XLarge-600M-v1",
+    "url": "https://corollary-labs.com/models/openmed-openmed-pii-qwenmed-xlarge-600m-v1",
+    "summary": "A 600M parameter token classification model for detecting personally identifiable information across 54 entity types.",
+    "developer": "OpenMed",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-pii-superclinical-base-184m-v1",
+    "name": "OpenMed-PII-SuperClinical-Base-184M-v1",
+    "url": "https://corollary-labs.com/models/openmed-openmed-pii-superclinical-base-184m-v1",
+    "summary": "A 184M-parameter DeBERTa-v2 model for detecting personally identifiable information in clinical and general text.",
+    "developer": "OpenMed",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-pii-superclinical-large-434m-v1",
+    "name": "OpenMed-PII-SuperClinical-Large-434M-v1",
+    "url": "https://corollary-labs.com/models/openmed-openmed-pii-superclinical-large-434m-v1",
+    "summary": "A 434M DeBERTa model that identifies and classifies 54 personally identifiable information entity types in text.",
+    "developer": "OpenMed",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-pii-superclinical-small-44m-v1",
+    "name": "OpenMed-PII-SuperClinical-Small-44M-v1",
+    "url": "https://corollary-labs.com/models/openmed-openmed-pii-superclinical-small-44m-v1",
+    "summary": "A 44M-parameter DeBERTa-v3 model fine-tuned to detect 54 types of personally identifiable information in English text.",
+    "developer": "OpenMed",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "openmed-openmed-pii-supermedical-large-355m-v1",
+    "name": "OpenMed-PII-SuperMedical-Large-355M-v1",
+    "url": "https://corollary-labs.com/models/openmed-openmed-pii-supermedical-large-355m-v1",
+    "summary": "A 355M-parameter RoBERTa model for detecting personally identifiable information and medical identifiers in text.",
+    "developer": "OpenMed",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "opentargets-clinical-trial-stop-reasons",
+    "name": "clinical trial stop reasons",
+    "url": "https://corollary-labs.com/models/opentargets-clinical-trial-stop-reasons",
+    "summary": "A BERT-based classifier categorising free-text reasons for early clinical trial termination.",
+    "developer": "opentargets",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "patsnap-hiro-pharma",
+    "name": "Hiro-Pharma",
+    "url": "https://corollary-labs.com/models/patsnap-hiro-pharma",
+    "summary": "A 7-billion-parameter language model for biomedical dialogue, text summarisation, and literature exploration.",
+    "developer": "PatSnap",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "pdbeurope-bioformer8l-proteinstructure-ner-v0-1",
+    "name": "Bioformer8L-ProteinStructure-NER-v0.1",
+    "url": "https://corollary-labs.com/models/pdbeurope-bioformer8l-proteinstructure-ner-v0-1",
+    "summary": "Identifies protein structure and biochemical entities in scientific literature using named entity recognition.",
+    "developer": "PDBEurope",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "pdbeurope-biomednlp-pubmedbert-proteinstructure-ner-v1-2",
+    "name": "BiomedNLP-PubMedBERT-ProteinStructure-NER-v1.2",
+    "url": "https://corollary-labs.com/models/pdbeurope-biomednlp-pubmedbert-proteinstructure-ner-v1-2",
+    "summary": "Named entity recognition model identifying protein structure features and residues in biomedical literature.",
+    "developer": "PDBEurope",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "pdbeurope-biomednlp-pubmedbert-proteinstructure-ner-v2-1",
+    "name": "BiomedNLP-PubMedBERT-ProteinStructure-NER-v2.1",
+    "url": "https://corollary-labs.com/models/pdbeurope-biomednlp-pubmedbert-proteinstructure-ner-v2-1",
+    "summary": "Named entity recognition model tagging protein structure and residue entities in biomedical text.",
+    "developer": "PDBEurope",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "pdbeurope-biomednlp-pubmedbert-proteinstructure-ner-v3-1",
+    "name": "BiomedNLP-PubMedBERT-ProteinStructure-NER-v3.1",
+    "url": "https://corollary-labs.com/models/pdbeurope-biomednlp-pubmedbert-proteinstructure-ner-v3-1",
+    "summary": "A biomedical transformer for named entity recognition of protein structure and functional residue terms in text.",
+    "developer": "PDBEurope",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "plantl-gob-es-bsc-bio-ehr-es-cantemist",
+    "name": "bsc-bio-ehr-es-cantemist",
+    "url": "https://corollary-labs.com/models/plantl-gob-es-bsc-bio-ehr-es-cantemist",
+    "summary": "Spanish RoBERTa model fine-tuned to extract tumour morphology entities from biomedical and clinical texts.",
+    "developer": "PlanTL-GOB-ES",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "plantl-gob-es-bsc-bio-ehr-es-pharmaconer",
+    "name": "bsc-bio-ehr-es-pharmaconer",
+    "url": "https://corollary-labs.com/models/plantl-gob-es-bsc-bio-ehr-es-pharmaconer",
+    "summary": "A Spanish biomedical RoBERTa model fine-tuned for extracting substances, compounds, and proteins from clinical text.",
+    "developer": "PlanTL-GOB-ES",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "plantl-gob-es-roberta-base-biomedical-clinical-es",
+    "name": "roberta-base-biomedical-clinical-es",
+    "url": "https://corollary-labs.com/models/plantl-gob-es-roberta-base-biomedical-clinical-es",
+    "summary": "Spanish RoBERTa model pretrained on biomedical literature and clinical notes for masked token prediction.",
+    "developer": "PlanTL-GOB-ES",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "plantl-gob-es-roberta-base-biomedical-es",
+    "name": "roberta-base-biomedical-es",
+    "url": "https://corollary-labs.com/models/plantl-gob-es-roberta-base-biomedical-es",
+    "summary": "A Spanish RoBERTa language model pretrained on biomedical text for masked language modelling and fine-tuning.",
+    "developer": "PlanTL-GOB-ES",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "portuguesenlp-medialbertina-pt-pt-1-5b-ner",
+    "name": "medialbertina pt-pt 1.5b NER",
+    "url": "https://corollary-labs.com/models/portuguesenlp-medialbertina-pt-pt-1-5b-ner",
+    "summary": "A 1.5-billion-parameter European Portuguese DeBERTaV2 model for named entity recognition in electronic medical records.",
+    "developer": "portugueseNLP",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "raphaelmourad-mistral-chem-v1-417m",
+    "name": "Mistral-Chem-v1-417M",
+    "url": "https://corollary-labs.com/models/raphaelmourad-mistral-chem-v1-417m",
+    "summary": "A 417-million-parameter generative language model pretrained on PubChem SMILES strings for molecular chemistry.",
+    "developer": "RaphaelMourad",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "raphaelmourad-mistral-prot-v1-417m",
+    "name": "Mistral-Prot-v1-417M",
+    "url": "https://corollary-labs.com/models/raphaelmourad-mistral-prot-v1-417m",
+    "summary": "A 417M-parameter generative transformer model pretrained on protein sequences for generation and embeddings.",
+    "developer": "RaphaelMourad",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "stanfordmimi-medval-4b",
+    "name": "MedVAL-4B",
+    "url": "https://corollary-labs.com/models/stanfordmimi-medval-4b",
+    "summary": "A language model fine-tuned to validate AI-generated medical text against expert inputs with risk grading.",
+    "developer": "stanfordmimi",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "tmbj-aidd-aptagpt-bcma",
+    "name": "aptagpt-bcma",
+    "url": "https://corollary-labs.com/models/tmbj-aidd-aptagpt-bcma",
+    "summary": "A generative language model for designing aptamer sequences targeting B cell maturation antigen.",
+    "developer": "tmbj-aidd",
+    "licence": "Apache-2.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "tugrulkaya-medner-tr",
+    "name": "medner-tr",
+    "url": "https://corollary-labs.com/models/tugrulkaya-medner-tr",
+    "summary": "A BERT-based named entity recognition model identifying five key medical entity categories in Turkish clinical texts.",
+    "developer": "tugrulkaya",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "vandijklab-c2s-pythia-410m-cell-type-conditioned-cell-genera",
+    "name": "C2S-Pythia-410m-cell-type-conditioned-cell-generation",
+    "url": "https://corollary-labs.com/models/vandijklab-c2s-pythia-410m-cell-type-conditioned-cell-genera",
+    "summary": "Generates synthetic single-cell gene expression profiles conditioned on specified cell types using Cell2Sentence.",
+    "developer": "vandijklab",
+    "licence": "CC BY 4.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "vandijklab-c2s-pythia-410m-cell-type-prediction",
+    "name": "C2S-Pythia-410m-cell-type-prediction",
+    "url": "https://corollary-labs.com/models/vandijklab-c2s-pythia-410m-cell-type-prediction",
+    "summary": "A 410-million-parameter language model for cell type prediction from single-cell RNA sequencing data.",
+    "developer": "vandijklab",
+    "licence": "CC BY 4.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "vandijklab-c2s-pythia-410m-diverse-single-and-multi-cell-tas",
+    "name": "C2S-Pythia-410m-diverse-single-and-multi-cell-tasks",
+    "url": "https://corollary-labs.com/models/vandijklab-c2s-pythia-410m-diverse-single-and-multi-cell-tas",
+    "summary": "A language model trained on single-cell RNA sequencing data for single- and multi-cell biological tasks.",
+    "developer": "vandijklab",
+    "licence": "CC BY 4.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "vandijklab-c2s-scale-pythia-1b-pt",
+    "name": "C2S-Scale-Pythia-1b-pt",
+    "url": "https://corollary-labs.com/models/vandijklab-c2s-scale-pythia-1b-pt",
+    "summary": "A 1-billion-parameter language model for single-cell transcriptomics using Cell2Sentence representations.",
+    "developer": "vandijklab",
+    "licence": "CC BY 4.0",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "waltonfuture-diabetica-7b",
+    "name": "Diabetica-7B",
+    "url": "https://corollary-labs.com/models/waltonfuture-diabetica-7b",
+    "summary": "A language model adapted to medical text, published by WaltonFuture for research.",
+    "developer": "WaltonFuture",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": []
+  },
+  {
+    "id": "AethronPhantom/NexaMass-V3-Struct",
+    "name": "NexaMass V3 Struct",
+    "url": "https://corollary-labs.com/models/AethronPhantom/NexaMass-V3-Struct",
+    "summary": "A compact tandem mass spectrometry encoder that predicts molecular fingerprints to narrow candidate structures.",
+    "developer": "AethronPhantom",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "Aignostics/rudolfv-2",
+    "name": "RudolfV 2",
+    "url": "https://corollary-labs.com/models/Aignostics/rudolfv-2",
+    "summary": "A 1.1-billion-parameter pathology foundation model for image feature extraction in digital histopathology.",
+    "developer": "Aignostics",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "allenai/ACE2-ERA5",
+    "name": "ACE2-ERA5",
+    "url": "https://corollary-labs.com/models/allenai/ACE2-ERA5",
+    "summary": "A global atmospheric emulator for subseasonal to decadal climate variability and multi-year projections.",
+    "developer": "allenai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "allenai/HiRO-ACE",
+    "name": "HiRO-ACE",
+    "url": "https://corollary-labs.com/models/allenai/HiRO-ACE",
+    "summary": "Climate simulation framework generating 3 km precipitation fields from 100 km inputs using diffusion downscaling.",
+    "developer": "allenai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "allenai/OlmoEarth-v1-FT-AWF-Base",
+    "name": "OlmoEarth v1 FT — AWF (Base)",
+    "url": "https://corollary-labs.com/models/allenai/OlmoEarth-v1-FT-AWF-Base",
+    "summary": "A fine-tuned Earth-observation model mapping land use and land cover in southern Kenya for conservation.",
+    "developer": "allenai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "allenai/OlmoEarth-v1-FT-EcosystemTypeMapping-Base",
+    "name": "OlmoEarth v1 FT — Ecosystem Type Mapping (Base)",
+    "url": "https://corollary-labs.com/models/allenai/OlmoEarth-v1-FT-EcosystemTypeMapping-Base",
+    "summary": "Predicts ecosystem categories from satellite imagery across North Africa for biodiversity and conservation workflows.",
+    "developer": "allenai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "allenai/OlmoEarth-v1-FT-ForestLossDriver-Base",
+    "name": "OlmoEarth v1 FT — Forest Loss Driver (Base)",
+    "url": "https://corollary-labs.com/models/allenai/OlmoEarth-v1-FT-ForestLossDriver-Base",
+    "summary": "Identifies causes of satellite-detected forest loss, such as agriculture, logging, and fire, for Earth scientists.",
+    "developer": "allenai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "allenai/OlmoEarth-v1-FT-LFMC-Base",
+    "name": "OlmoEarth v1 FT — LFMC (Base)",
+    "url": "https://corollary-labs.com/models/allenai/OlmoEarth-v1-FT-LFMC-Base",
+    "summary": "Predicts live fuel moisture content in woody vegetation to support wildfire-risk monitoring from satellite imagery.",
+    "developer": "allenai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "allenai/OlmoEarth-v1-FT-Mangrove-Base",
+    "name": "OlmoEarth v1 FT — Mangrove (Base)",
+    "url": "https://corollary-labs.com/models/allenai/OlmoEarth-v1-FT-Mangrove-Base",
+    "summary": "An Earth observation model fine-tuned to map mangrove extent for coastal conservation and habitat monitoring.",
+    "developer": "allenai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "allenai/SamudrACE-E3SMv3",
+    "name": "SamudrACE-E3SMv3",
+    "url": "https://corollary-labs.com/models/allenai/SamudrACE-E3SMv3",
+    "summary": "A stochastic coupled atmosphere–ocean emulator for simulating long-term preindustrial climate variability.",
+    "developer": "allenai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "AMLab-UvA/mosaic",
+    "name": "Mosaic",
+    "url": "https://corollary-labs.com/models/AMLab-UvA/mosaic",
+    "summary": "A 214M-parameter transformer for fast, probabilistic global weather forecasting with preserved spectral fidelity.",
+    "developer": "AMLab-UvA",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "arcinstitute/SE-600M",
+    "name": "SE-600M",
+    "url": "https://corollary-labs.com/models/arcinstitute/SE-600M",
+    "summary": "Generates embeddings from human single-cell RNA profiles to aid cell-state and perturbation analysis.",
+    "developer": "arcinstitute",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "arcinstitute/Stack-Large",
+    "name": "STACK Large",
+    "url": "https://corollary-labs.com/models/arcinstitute/Stack-Large",
+    "summary": "A single-cell transcriptomics model for in-context learning across cell types and biological perturbations.",
+    "developer": "arcinstitute",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "arcinstitute/Stack-Large-Aligned",
+    "name": "Stack-Large Aligned",
+    "url": "https://corollary-labs.com/models/arcinstitute/Stack-Large-Aligned",
+    "summary": "A 217M-parameter single-cell foundation model aligned for cross-batch consistency and perturbation analysis.",
+    "developer": "arcinstitute",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "biohub/esmc-300m-2024-12",
+    "name": "ESMC 300M (Dec 2024)",
+    "url": "https://corollary-labs.com/models/biohub/esmc-300m-2024-12",
+    "summary": "A 300-million-parameter protein language model for generating protein embeddings in biological workflows.",
+    "developer": "biohub",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "biohub/esmc-600m-2024-12",
+    "name": "ESMC 600M (Dec 2024)",
+    "url": "https://corollary-labs.com/models/biohub/esmc-600m-2024-12",
+    "summary": "A 600-million-parameter protein language model checkpoint for protein engineering and variant-effect analysis.",
+    "developer": "biohub",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "bjing-mit/promera",
+    "name": "Promera",
+    "url": "https://corollary-labs.com/models/bjing-mit/promera",
+    "summary": "Generative model for biomolecular co-folding, binder filtering, and miniprotein and nanobody design.",
+    "developer": "bjing-mit",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Protein structure prediction",
+      "Antibody design and analysis"
+    ]
+  },
+  {
+    "id": "ChatterjeeLab/PeptiVerse",
+    "name": "PeptiVerse",
+    "url": "https://corollary-labs.com/models/ChatterjeeLab/PeptiVerse",
+    "summary": "A suite of machine learning models predicting biophysical and therapeutic properties of natural and modified peptides.",
+    "developer": "ChatterjeeLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Protein design"
+    ]
+  },
+  {
+    "id": "EarthSpeciesProject/esp-aves2-sl-beats-all",
+    "name": "AVES2-BEATs",
+    "url": "https://corollary-labs.com/models/EarthSpeciesProject/esp-aves2-sl-beats-all",
+    "summary": "A bioacoustic audio encoder that produces transferable representations for wildlife monitoring and vocal analysis.",
+    "developer": "EarthSpeciesProject",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "EarthSpeciesProject/NatureLM-audio",
+    "name": "NatureLM-audio",
+    "url": "https://corollary-labs.com/models/EarthSpeciesProject/NatureLM-audio",
+    "summary": "Audio-language foundation model for species identification, vocalisation detection, and bioacoustic captioning.",
+    "developer": "EarthSpeciesProject",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "facebook/OC25",
+    "name": "OC25",
+    "url": "https://corollary-labs.com/models/facebook/OC25",
+    "summary": "Catalysis model simulating explicit-solvent and catalyst systems for electrochemistry and energy applications.",
+    "developer": "facebook",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "facebook/OMAT24",
+    "name": "OMat24",
+    "url": "https://corollary-labs.com/models/facebook/OMAT24",
+    "summary": "Inorganic material property prediction models using EquiformerV2 and eSEN architectures.",
+    "developer": "facebook",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "facebook/OMC25",
+    "name": "OMC25",
+    "url": "https://corollary-labs.com/models/facebook/OMC25",
+    "summary": "Predicts properties of organic molecular crystals for chemistry and materials science researchers.",
+    "developer": "facebook",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "facebook/OMol25",
+    "name": "OMol25",
+    "url": "https://corollary-labs.com/models/facebook/OMol25",
+    "summary": "Predicts molecular properties and energies for chemistry and materials science researchers.",
+    "developer": "facebook",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "facebook/UMA",
+    "name": "UMA",
+    "url": "https://corollary-labs.com/models/facebook/UMA",
+    "summary": "A family of universal atomic graph neural networks for chemistry and materials science simulations.",
+    "developer": "facebook",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "google/alphagenome-all-folds",
+    "name": "AlphaGenome",
+    "url": "https://corollary-labs.com/models/google/alphagenome-all-folds",
+    "summary": "Predicts DNA regulatory features, such as gene expression and TF binding, at single-nucleotide resolution.",
+    "developer": "google",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "google/medasr",
+    "name": "MedASR",
+    "url": "https://corollary-labs.com/models/google/medasr",
+    "summary": "A 105-million-parameter speech recognition model fine-tuned on clinical dictation for medical transcription.",
+    "developer": "google",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "google/medgemma-1.5-4b-it",
+    "name": "MedGemma 1.5 4B",
+    "url": "https://corollary-labs.com/models/google/medgemma-1.5-4b-it",
+    "summary": "A 4-billion-parameter multimodal model interpreting medical imaging and clinical text for biomedical researchers.",
+    "developer": "google",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging",
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "google/medgemma-27b-it",
+    "name": "MedGemma 27B",
+    "url": "https://corollary-labs.com/models/google/medgemma-27b-it",
+    "summary": "An instruction-tuned 27B medical AI for clinical question answering, health records, and medical image interpretation.",
+    "developer": "google",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "google/medsiglip-448",
+    "name": "MedSigLIP",
+    "url": "https://corollary-labs.com/models/google/medsiglip-448",
+    "summary": "A dual-encoder vision-language model mapping medical images and text into a shared embedding space for healthcare AI.",
+    "developer": "google",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "google/path-foundation",
+    "name": "Path Foundation",
+    "url": "https://corollary-labs.com/models/google/path-foundation",
+    "summary": "Vision transformer developed by Google to extract feature embeddings from histopathology image patches.",
+    "developer": "google",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "google/txgemma-27b-chat",
+    "name": "TxGemma 27B Chat",
+    "url": "https://corollary-labs.com/models/google/txgemma-27b-chat",
+    "summary": "A 27-billion-parameter conversational language model for therapeutic discovery and drug property prediction.",
+    "developer": "google",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "google/txgemma-27b-predict",
+    "name": "TxGemma 27B Predict",
+    "url": "https://corollary-labs.com/models/google/txgemma-27b-predict",
+    "summary": "A 27B language model predicting drug, target, and molecular properties across diverse therapeutic modalities.",
+    "developer": "google",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "google/txgemma-2b-predict",
+    "name": "TxGemma 2B",
+    "url": "https://corollary-labs.com/models/google/txgemma-2b-predict",
+    "summary": "A 2-billion-parameter language model fine-tuned for therapeutic property prediction across drug discovery tasks.",
+    "developer": "google",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "google/txgemma-9b-chat",
+    "name": "TxGemma 9B Chat",
+    "url": "https://corollary-labs.com/models/google/txgemma-9b-chat",
+    "summary": "A conversational 9B-parameter language model for drug discovery and therapeutic property prediction with reasoning.",
+    "developer": "google",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "google/txgemma-9b-predict",
+    "name": "TxGemma 9B Predict",
+    "url": "https://corollary-labs.com/models/google/txgemma-9b-predict",
+    "summary": "A 9B-parameter language model fine-tuned on Therapeutics Data Commons for therapeutic property prediction.",
+    "developer": "google",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "InstaDeepAI/NTv3_650M_post",
+    "name": "NTv3 650M",
+    "url": "https://corollary-labs.com/models/InstaDeepAI/NTv3_650M_post",
+    "summary": "A multi-species genomics foundation model predicting functional tracks and genomic elements across 1 Mb contexts.",
+    "developer": "InstaDeepAI",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "isp-uv-es/ml4floods",
+    "name": "ML4Floods",
+    "url": "https://corollary-labs.com/models/isp-uv-es/ml4floods",
+    "summary": "Optical satellite image segmentation model for global flood extent mapping from Sentinel-2 and Landsat data.",
+    "developer": "isp-uv-es",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "isp-uv-es/starcop",
+    "name": "StarCOP",
+    "url": "https://corollary-labs.com/models/isp-uv-es/starcop",
+    "summary": "A segmentation model for detecting methane plumes in airborne and satellite hyperspectral remote sensing imagery.",
+    "developer": "isp-uv-es",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "isp-uv-es/superIX",
+    "name": "SuperIX",
+    "url": "https://corollary-labs.com/models/isp-uv-es/superIX",
+    "summary": "Enhances Sentinel-2 satellite imagery to finer resolutions and evaluates super-resolution algorithms for researchers.",
+    "developer": "isp-uv-es",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "LiteFold/protenix-rna",
+    "name": "Protenix-RNA",
+    "url": "https://corollary-labs.com/models/LiteFold/protenix-rna",
+    "summary": "A Protenix-lineage PyTorch model fine-tuned for RNA three-dimensional structure prediction.",
+    "developer": "LiteFold",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "living-models/Botanic0-L",
+    "name": "Botanic0-L",
+    "url": "https://corollary-labs.com/models/living-models/Botanic0-L",
+    "summary": "Plant genomic foundation model for regulatory annotation, expression analysis, and variant effect prediction.",
+    "developer": "living-models",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "living-models/Botanic0-M",
+    "name": "Botanic0-M",
+    "url": "https://corollary-labs.com/models/living-models/Botanic0-M",
+    "summary": "A mid-sized plant genomic foundation model for regulatory annotation, expression inference, and variant effect analysis.",
+    "developer": "living-models",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "living-models/Botanic0-S",
+    "name": "Botanic0-S",
+    "url": "https://corollary-labs.com/models/living-models/Botanic0-S",
+    "summary": "A compact 4-layer plant genomic foundation model pre-trained on nuclear DNA across 43 diverse plant genomes.",
+    "developer": "living-models",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "living-models/Botanic1-L",
+    "name": "Botanic1-L",
+    "url": "https://corollary-labs.com/models/living-models/Botanic1-L",
+    "summary": "Plant genomic foundation model for sequence embedding, zero-shot variant effect scoring, and downstream fine-tuning.",
+    "developer": "living-models",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "living-models/Botanic1-M",
+    "name": "Botanic1-M",
+    "url": "https://corollary-labs.com/models/living-models/Botanic1-M",
+    "summary": "A 688M-parameter bidirectional state-space plant genomic foundation model for sequence modelling.",
+    "developer": "living-models",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "living-models/Botanic1-M-sae-k64-codebook8192",
+    "name": "Botanic1-M SAE (k=64, codebook 8192)",
+    "url": "https://corollary-labs.com/models/living-models/Botanic1-M-sae-k64-codebook8192",
+    "summary": "Sparse autoencoders decomposing Botanic1-M activations into 8,192 features for plant genomic interpretability.",
+    "developer": "living-models",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "living-models/Botanic1-S",
+    "name": "Botanic1-S",
+    "url": "https://corollary-labs.com/models/living-models/Botanic1-S",
+    "summary": "A 318M-parameter bidirectional Mamba-2 foundation model for analysing plant genomes at single-nucleotide resolution.",
+    "developer": "living-models",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "MahmoodLab/abmil.base.conch_v15.pc108-24k",
+    "name": "ABMIL (CONCH v1.5 features, pc108-24k)",
+    "url": "https://corollary-labs.com/models/MahmoodLab/abmil.base.conch_v15.pc108-24k",
+    "summary": "Attention-based MIL classifier for slide-level cancer subtyping using CONCH v1.5 features.",
+    "developer": "MahmoodLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "MahmoodLab/abmil.base.uni_v2.pc108-24k",
+    "name": "ABMIL (UNI2 features, pc108-24k)",
+    "url": "https://corollary-labs.com/models/MahmoodLab/abmil.base.uni_v2.pc108-24k",
+    "summary": "Attention-based multiple-instance learning classifier for whole-slide histology inference using UNI2 patch features.",
+    "developer": "MahmoodLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "MahmoodLab/abmil.base.uni.pc108-24k",
+    "name": "ABMIL (UNI features, pc108-24k)",
+    "url": "https://corollary-labs.com/models/MahmoodLab/abmil.base.uni.pc108-24k",
+    "summary": "Slide-level attention-based classifier aggregating UNI patch features across pan-cancer histology images.",
+    "developer": "MahmoodLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "MahmoodLab/CONCH",
+    "name": "CONCH",
+    "url": "https://corollary-labs.com/models/MahmoodLab/CONCH",
+    "summary": "A pathology vision-language model for zero-shot classification, retrieval, and analysis on H&E whole-slide images.",
+    "developer": "MahmoodLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "MahmoodLab/conchv1_5",
+    "name": "CONCH v1.5",
+    "url": "https://corollary-labs.com/models/MahmoodLab/conchv1_5",
+    "summary": "A pathology vision-language model for image feature extraction and zero-shot or few-shot tasks.",
+    "developer": "MahmoodLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "MahmoodLab/hest-tissue-seg",
+    "name": "HEST Tissue Segmentation",
+    "url": "https://corollary-labs.com/models/MahmoodLab/hest-tissue-seg",
+    "summary": "Segments tissue from background in H&E and IHC histology images for spatial transcriptomics and slide processing.",
+    "developer": "MahmoodLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "MahmoodLab/KRONOS",
+    "name": "KRONOS",
+    "url": "https://corollary-labs.com/models/MahmoodLab/KRONOS",
+    "summary": "A self-supervised vision model for feature extraction from multiplexed tissue images in spatial proteomics.",
+    "developer": "MahmoodLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "MahmoodLab/madeleine",
+    "name": "Madeleine",
+    "url": "https://corollary-labs.com/models/MahmoodLab/madeleine",
+    "summary": "A companion pathology model developed by Mahmood Lab for open histology evaluation pipelines.",
+    "developer": "MahmoodLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "MahmoodLab/SEAL",
+    "name": "SEAL",
+    "url": "https://corollary-labs.com/models/MahmoodLab/SEAL",
+    "summary": "A pathology foundation model for whole-slide image representation, cancer classification, and biomarker tasks.",
+    "developer": "MahmoodLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "MahmoodLab/TITAN",
+    "name": "TITAN",
+    "url": "https://corollary-labs.com/models/MahmoodLab/TITAN",
+    "summary": "Slide-level pathology foundation model generating whole-slide embeddings for oncology and biomarker prediction.",
+    "developer": "MahmoodLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "MahmoodLab/UNI",
+    "name": "UNI",
+    "url": "https://corollary-labs.com/models/MahmoodLab/UNI",
+    "summary": "A self-supervised Vision Transformer patch encoder for computational pathology and histology workflows.",
+    "developer": "MahmoodLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "MahmoodLab/UNI2-h",
+    "name": "UNI2-h",
+    "url": "https://corollary-labs.com/models/MahmoodLab/UNI2-h",
+    "summary": "Vision transformer generating 1,536-dimensional embeddings from histology patches for pathology analysis.",
+    "developer": "MahmoodLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "Merck/MMPT-FM",
+    "name": "MMPT-FM",
+    "url": "https://corollary-labs.com/models/Merck/MMPT-FM",
+    "summary": "Generates matched molecular pair transformations and chemical analogues for medicinal chemistry design.",
+    "developer": "Merck",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "Merck/TEDDY",
+    "name": "TEDDY",
+    "url": "https://corollary-labs.com/models/Merck/TEDDY",
+    "summary": "Single-cell foundation models trained on 116 million cells for cross-donor and cross-disease representations.",
+    "developer": "Merck",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "microsoft/aurora",
+    "name": "Aurora",
+    "url": "https://corollary-labs.com/models/microsoft/aurora",
+    "summary": "An Earth system foundation model for global weather forecasting, atmospheric chemistry, and cyclone tracking.",
+    "developer": "microsoft",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "microsoft/bioemu",
+    "name": "BioEmu",
+    "url": "https://corollary-labs.com/models/microsoft/bioemu",
+    "summary": "Generative model predicting protein equilibrium structural ensembles and thermodynamic stabilities from sequence.",
+    "developer": "microsoft",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "microsoft/colipri",
+    "name": "CoLiPRI",
+    "url": "https://corollary-labs.com/models/microsoft/colipri",
+    "summary": "A 3D vision–language encoder that jointly represents chest CT scans and radiology reports for medical imaging research.",
+    "developer": "microsoft",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular docking and binding affinity"
+    ]
+  },
+  {
+    "id": "microsoft/mattergen",
+    "name": "MatterGen",
+    "url": "https://corollary-labs.com/models/microsoft/mattergen",
+    "summary": "A diffusion model that generates novel, stable inorganic crystal structures with user-defined target properties.",
+    "developer": "microsoft",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "microsoft/skala-1.0",
+    "name": "Skala 1.0",
+    "url": "https://corollary-labs.com/models/microsoft/skala-1.0",
+    "summary": "A neural exchange-correlation functional for DFT delivering hybrid accuracy at semi-local computational cost.",
+    "developer": "microsoft",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "microsoft/skala-1.1",
+    "name": "Skala 1.1",
+    "url": "https://corollary-labs.com/models/microsoft/skala-1.1",
+    "summary": "A deep-learning exchange-correlation functional for DFT combining semi-local speed with hybrid accuracy.",
+    "developer": "microsoft",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "mirror-physics/equiformer_v3",
+    "name": "Equiformer v3",
+    "url": "https://corollary-labs.com/models/mirror-physics/equiformer_v3",
+    "summary": "An SE(3)-equivariant graph transformer predicting energies and forces for molecules and crystalline materials.",
+    "developer": "mirror-physics",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "nasa-ibm-ai4science/solar_flares_surya",
+    "name": "Surya Solar Flares",
+    "url": "https://corollary-labs.com/models/nasa-ibm-ai4science/solar_flares_surya",
+    "summary": "A solar physics model that predicts solar flares from full-disk magnetogram and EUV time series.",
+    "developer": "nasa-ibm-ai4science",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "nasa-ibm-ai4science/solar_wind_surya",
+    "name": "Surya Solar Wind",
+    "url": "https://corollary-labs.com/models/nasa-ibm-ai4science/solar_wind_surya",
+    "summary": "Forecasts solar wind plasma and interplanetary magnetic fields at the L1 point for solar physicists.",
+    "developer": "nasa-ibm-ai4science",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "nasa-ibm-ai4science/Surya-1.0",
+    "name": "Surya 1.0",
+    "url": "https://corollary-labs.com/models/nasa-ibm-ai4science/Surya-1.0",
+    "summary": "A 366M-parameter foundation model trained on solar observatory data for space weather forecasting.",
+    "developer": "nasa-ibm-ai4science",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "nvidia/cbottle",
+    "name": "cBottle",
+    "url": "https://corollary-labs.com/models/nvidia/cbottle",
+    "summary": "A cascaded diffusion model for generating kilometer-scale Earth atmospheric states on HEALPix geometry.",
+    "developer": "nvidia",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "nvidia/fourcastnet3",
+    "name": "FourCastNet 3",
+    "url": "https://corollary-labs.com/models/nvidia/fourcastnet3",
+    "summary": "A geometric deep learning model for rapid global probabilistic weather and subseasonal-to-seasonal forecasting.",
+    "developer": "nvidia",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "nvidia/stormcast-v1-era5-hrrr",
+    "name": "StormCast V1",
+    "url": "https://corollary-labs.com/models/nvidia/stormcast-v1-era5-hrrr",
+    "summary": "A mesoscale neural model forecasting 99 atmospheric state variables at kilometre scale using generative diffusion.",
+    "developer": "nvidia",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "omtx/lula-1.1",
+    "name": "LULA-1.1",
+    "url": "https://corollary-labs.com/models/omtx/lula-1.1",
+    "summary": "A sequence-only model predicting protein-ligand binding scores from amino-acid sequences and SMILES strings.",
+    "developer": "omtx",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular docking and binding affinity",
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "openadmet/cyp1a2-cyp2d6-cyp3a4-cyp3c9-chemeleon-baseline",
+    "name": "CYP Inhibition Model",
+    "url": "https://corollary-labs.com/models/openadmet/cyp1a2-cyp2d6-cyp3a4-cyp3c9-chemeleon-baseline",
+    "summary": "A multi-task baseline model predicting pIC50 inhibition values across four cytochrome P450 isoforms.",
+    "developer": "openadmet",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "openadmet/pxr-chemeleon-baseline",
+    "name": "PXR Activation Model",
+    "url": "https://corollary-labs.com/models/openadmet/pxr-chemeleon-baseline",
+    "summary": "A baseline CheMeleon model predicting pregnane X receptor activation potency to assess drug-drug interaction risks.",
+    "developer": "openadmet",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "OpenFold/OpenFold3",
+    "name": "OpenFold3",
+    "url": "https://corollary-labs.com/models/OpenFold/OpenFold3",
+    "summary": "Predicts 3D structures of proteins, nucleic acids, ligands, and complexes for structural biology and drug discovery.",
+    "developer": "OpenFold",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "Orbital-Materials/OrbMol",
+    "name": "OrbMol",
+    "url": "https://corollary-labs.com/models/Orbital-Materials/OrbMol",
+    "summary": "A molecular foundation-model interatomic potential predicting energies, forces, and properties across chemical systems.",
+    "developer": "Orbital-Materials",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "polymathic-ai/aion-base",
+    "name": "Aion Base",
+    "url": "https://corollary-labs.com/models/polymathic-ai/aion-base",
+    "summary": "An omnimodal foundation model predicting across 39 astronomical survey data types using masked modelling.",
+    "developer": "polymathic-ai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "polymathic-ai/astroclip",
+    "name": "AstroCLIP",
+    "url": "https://corollary-labs.com/models/polymathic-ai/astroclip",
+    "summary": "A multimodal astronomy model aligning galaxy spectra and images into a shared embedding space.",
+    "developer": "polymathic-ai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "polymathic-ai/walrus",
+    "name": "WALRUS",
+    "url": "https://corollary-labs.com/models/polymathic-ai/walrus",
+    "summary": "A 1.3-billion-parameter space–time Transformer surrogate for multi-domain continuum dynamics simulations.",
+    "developer": "polymathic-ai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "ratschlab/DeepSpotM",
+    "name": "DeepSpot-M",
+    "url": "https://corollary-labs.com/models/ratschlab/DeepSpotM",
+    "summary": "Multimodal deep-learning model that predicts spatially resolved gene expression directly from H&E whole-slide images — a LoRA adapter over the Midnight pathology foundation model, covering 19k+ genes. Used to generate the TCGA and HEST virtual spatial transcriptomics atlases for computational pathology and oncology research.",
+    "developer": "ratschlab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Pathology and medical imaging"
+    ]
+  },
+  {
+    "id": "recursionpharma/nesso",
+    "name": "Nesso",
+    "url": "https://corollary-labs.com/models/recursionpharma/nesso",
+    "summary": "Predicts protein–ligand binding affinities and binder status from protein sequences and small molecules.",
+    "developer": "recursionpharma",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular docking and binding affinity",
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "SandboxAQ/AQAffinity",
+    "name": "AQAffinity",
+    "url": "https://corollary-labs.com/models/SandboxAQ/AQAffinity",
+    "summary": "An open-source protein–ligand binding affinity prediction head built on OpenFold3 for drug discovery.",
+    "developer": "SandboxAQ",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular docking and binding affinity",
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "sciai-lab/boa",
+    "name": "BOA — Basis Overlap Architecture",
+    "url": "https://corollary-labs.com/models/sciai-lab/boa",
+    "summary": "An equivariant graph neural network predicting molecular ground-state electron densities using basis overlap matrices.",
+    "developer": "sciai-lab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "ScientaLab/eva-rna",
+    "name": "eva-rna",
+    "url": "https://corollary-labs.com/models/ScientaLab/eva-rna",
+    "summary": "A transformer foundation model generating sample- and gene-level embeddings from human and mouse transcriptomic profiles.",
+    "developer": "ScientaLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "Sentinal4D/PhenoSeq",
+    "name": "PhenoSeq",
+    "url": "https://corollary-labs.com/models/Sentinal4D/PhenoSeq",
+    "summary": "Predicts single-cell scGPT RNA-seq embeddings from multi-channel fluorescence microscopy imaging features.",
+    "developer": "Sentinal4D",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "tahoebio/Rhaister",
+    "name": "Rhaister",
+    "url": "https://corollary-labs.com/models/tahoebio/Rhaister",
+    "summary": "A statistical model predicting cellular perturbation responses across drugs, knockdowns, and cytokines.",
+    "developer": "tahoebio",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "tahoebio/Tahoe-100M-SCVI-v1",
+    "name": "Tahoe-100M-SCVI",
+    "url": "https://corollary-labs.com/models/tahoebio/Tahoe-100M-SCVI-v1",
+    "summary": "A single-cell variational autoencoder mapping drug perturbations across cancer cell lines into a latent space.",
+    "developer": "tahoebio",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "tahoebio/Tahoe-x1",
+    "name": "Tahoe-x1",
+    "url": "https://corollary-labs.com/models/tahoebio/Tahoe-x1",
+    "summary": "Perturbation-trained transformer foundation models for single-cell cancer research and drug discovery.",
+    "developer": "tahoebio",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "wanglab/ClinicalCamel-70B",
+    "name": "Clinical Camel 70B",
+    "url": "https://corollary-labs.com/models/wanglab/ClinicalCamel-70B",
+    "summary": "A model for medical text, published by wanglab, here for research.",
+    "developer": "wanglab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "wanglab/gogpt",
+    "name": "GO-GPT",
+    "url": "https://corollary-labs.com/models/wanglab/gogpt",
+    "summary": "Generative model predicting Gene Ontology terms across all three ontology aspects directly from protein sequences.",
+    "developer": "wanglab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "Xaira-Therapeutics/X-Cell",
+    "name": "X-Cell",
+    "url": "https://corollary-labs.com/models/Xaira-Therapeutics/X-Cell",
+    "summary": "A diffusion model predicting single-cell transcriptomic responses to CRISPRi perturbations across cellular contexts.",
+    "developer": "Xaira-Therapeutics",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "allenai/HiRO-ACEv2",
+    "name": "HiRO-ACEv2",
+    "url": "https://corollary-labs.com/models/allenai/HiRO-ACEv2",
+    "summary": "Generates 3 km precipitation, wind and sea level pressure fields over decades of simulated climate across the globe.",
+    "developer": "allenai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Weather, climate and Earth observation"
+    ]
+  },
+  {
+    "id": "altoslabs/scRM",
+    "name": "scRM",
+    "url": "https://corollary-labs.com/models/altoslabs/scRM",
+    "summary": "A single-cell foundation model that generates cell embeddings directly from raw, unaligned sequencing reads.",
+    "developer": "altoslabs",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "AmelieSchreiber/esm2_t12_35M_UR50D_rna_binding_site_predictor",
+    "name": "esm2 t12 35M UR50D rna binding site predictor",
+    "url": "https://corollary-labs.com/models/AmelieSchreiber/esm2_t12_35M_UR50D_rna_binding_site_predictor",
+    "summary": "A protein language model fine-tuned to identify RNA-binding amino acid residues along protein sequences.",
+    "developer": "AmelieSchreiber",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "AmelieSchreiber/esm2_t6_8M_UR50D_rna_binding_site_predictor",
+    "name": "esm2 t6 8M UR50D rna binding site predictor",
+    "url": "https://corollary-labs.com/models/AmelieSchreiber/esm2_t6_8M_UR50D_rna_binding_site_predictor",
+    "summary": "Per-residue RNA binding site predictor for protein sequences using a fine-tuned 8M-parameter ESM-2 model.",
+    "developer": "AmelieSchreiber",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "arcinstitute/bolero-models",
+    "name": "bolero-models",
+    "url": "https://corollary-labs.com/models/arcinstitute/bolero-models",
+    "summary": "Sequence-to-function models predicting cell-state-specific chromatin accessibility and gene expression from DNA.",
+    "developer": "arcinstitute",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "AstroMLab/astrollama-2-70b-base_aic",
+    "name": "astrollama-2-70b-base aic",
+    "url": "https://corollary-labs.com/models/AstroMLab/astrollama-2-70b-base_aic",
+    "summary": "A 70-billion-parameter base language model fine-tuned on astrophysics literature for astronomy text generation.",
+    "developer": "AstroMLab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "BGI-HangzhouAI/Genos-m",
+    "name": "Genos-m",
+    "url": "https://corollary-labs.com/models/BGI-HangzhouAI/Genos-m",
+    "summary": "A genomic foundation model for human-associated microbial DNA sequences, supporting contexts up to one million tokens.",
+    "developer": "BGI-HangzhouAI",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "BioMistral/BioMistral-7B-SLERP",
+    "name": "BioMistral-7B-SLERP",
+    "url": "https://corollary-labs.com/models/BioMistral/BioMistral-7B-SLERP",
+    "summary": "A medical language model merging BioMistral-7B and Mistral-7B-Instruct using spherical linear interpolation.",
+    "developer": "BioMistral",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "c-bone/CrystaLLM-pi_base",
+    "name": "CrystaLLM-pi base",
+    "url": "https://corollary-labs.com/models/c-bone/CrystaLLM-pi_base",
+    "summary": "An unconditional GPT-2 model that generates valid inorganic crystal structures in CIF format.",
+    "developer": "c-bone",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "chandar-lab/recamplify",
+    "name": "recamplify",
+    "url": "https://corollary-labs.com/models/chandar-lab/recamplify",
+    "summary": "A recursive masked protein language model that refines residue-level representations over variable cycles.",
+    "developer": "chandar-lab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "cmcmaster/il_7b",
+    "name": "il 7b",
+    "url": "https://corollary-labs.com/models/cmcmaster/il_7b",
+    "summary": "A 7-billion-parameter language model specialised for clinical rheumatology and immunology research.",
+    "developer": "cmcmaster",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "CobuildX-AI/cbx-healthcare-speech-to-text-0.6B",
+    "name": "cbx-healthcare-speech-to-text-0.6B",
+    "url": "https://corollary-labs.com/models/CobuildX-AI/cbx-healthcare-speech-to-text-0.6B",
+    "summary": "An English automatic speech recognition adapter for transcribing doctor–patient clinical consultations.",
+    "developer": "CobuildX-AI",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "dmis-lab/llama-3.1-medprm-reward-v1.0",
+    "name": "llama-3.1-medprm-reward-v1.0",
+    "url": "https://corollary-labs.com/models/dmis-lab/llama-3.1-medprm-reward-v1.0",
+    "summary": "A medical process reward model evaluating step-by-step clinical reasoning via retrieval-augmented generation.",
+    "developer": "dmis-lab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "fairydance/molexar-1-10m-it",
+    "name": "molexar-1-10m-it",
+    "url": "https://corollary-labs.com/models/fairydance/molexar-1-10m-it",
+    "summary": "A multi-condition foundation model generating Fragment-SELFIES molecules from properties, targets, and pharmacophores.",
+    "developer": "fairydance",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "fairydance/molexar-1-10m-pt",
+    "name": "molexar-1-10m-pt",
+    "url": "https://corollary-labs.com/models/fairydance/molexar-1-10m-pt",
+    "summary": "A 10M-parameter molecular language model for unconditional drug generation and fragment continuation.",
+    "developer": "fairydance",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "FirstPrinciplesLabs/quark",
+    "name": "quark",
+    "url": "https://corollary-labs.com/models/FirstPrinciplesLabs/quark",
+    "summary": "A 9B reasoning model fine-tuned for graduate-level physics, mathematics and scientific derivations.",
+    "developer": "FirstPrinciplesLabs",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "FreakingPotato/NucEL",
+    "name": "NucEL",
+    "url": "https://corollary-labs.com/models/FreakingPotato/NucEL",
+    "summary": "A 93M-parameter ELECTRA-style genomic foundation model for single-nucleotide DNA representation and sequence analysis.",
+    "developer": "FreakingPotato",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "FreakingPotato/RNAElectra",
+    "name": "RNAElectra",
+    "url": "https://corollary-labs.com/models/FreakingPotato/RNAElectra",
+    "summary": "A nucleotide-resolution RNA language model producing contextual embeddings for transcriptomic and regulatory analysis.",
+    "developer": "FreakingPotato",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "FreedomIntelligence/HuatuoGPT-3-32B",
+    "name": "HuatuoGPT-3-32B",
+    "url": "https://corollary-labs.com/models/FreedomIntelligence/HuatuoGPT-3-32B",
+    "summary": "A 32-billion-parameter medical language model adapted from Qwen3-32B using single-stage reinforcement learning.",
+    "developer": "FreedomIntelligence",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "FreedomIntelligence/HuatuoGPT-3-8B",
+    "name": "HuatuoGPT-3-8B",
+    "url": "https://corollary-labs.com/models/FreedomIntelligence/HuatuoGPT-3-8B",
+    "summary": "An eight-billion-parameter medical language model for clinical question answering and reasoning.",
+    "developer": "FreedomIntelligence",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "gevaertlab/MANTA-27B",
+    "name": "MANTA-27B",
+    "url": "https://corollary-labs.com/models/gevaertlab/MANTA-27B",
+    "summary": "A 27.5-billion-parameter multimodal medical decision model providing calibrated option probabilities in a single pass.",
+    "developer": "gevaertlab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "gevaertlab/MANTA-4B",
+    "name": "MANTA-4B",
+    "url": "https://corollary-labs.com/models/gevaertlab/MANTA-4B",
+    "summary": "A medical decision model providing calibrated answer probabilities for clinical text and images in one forward pass.",
+    "developer": "gevaertlab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "hongzhouyu/FineMedLM",
+    "name": "FineMedLM",
+    "url": "https://corollary-labs.com/models/hongzhouyu/FineMedLM",
+    "summary": "A medical conversational language model fine-tuned on synthetic clinical data for question answering.",
+    "developer": "hongzhouyu",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "ibm-research/materials.selfies-ted",
+    "name": "materials.selfies-ted",
+    "url": "https://corollary-labs.com/models/ibm-research/materials.selfies-ted",
+    "summary": "A transformer encoder-decoder model for generating molecular representations from SELFIES strings.",
+    "developer": "ibm-research",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "ibm-research/materials.selfies-ted2m",
+    "name": "materials.selfies-ted2m",
+    "url": "https://corollary-labs.com/models/ibm-research/materials.selfies-ted2m",
+    "summary": "A 2.2M-parameter BART encoder-decoder model producing molecular embeddings from SELFIES sequences.",
+    "developer": "ibm-research",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "ibm-research/materials.smi-ted",
+    "name": "materials.smi-ted",
+    "url": "https://corollary-labs.com/models/ibm-research/materials.smi-ted",
+    "summary": "A transformer encoder-decoder model generating molecular embeddings and SMILES reconstructions from chemical text.",
+    "developer": "ibm-research",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "ibm-research/materials.smi_ssed",
+    "name": "materials.smi ssed",
+    "url": "https://corollary-labs.com/models/ibm-research/materials.smi_ssed",
+    "summary": "A Mamba-based encoder-decoder chemical foundation model for molecular embedding, property prediction and reconstruction.",
+    "developer": "ibm-research",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "ibm-research/S23D.25m.v1",
+    "name": "S23D.25m.v1",
+    "url": "https://corollary-labs.com/models/ibm-research/S23D.25m.v1",
+    "summary": "A 25-million-parameter diffusion model that generates molecular 3D conformers from SMILES strings.",
+    "developer": "ibm-research",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "ibm-research/S23D.8m.v1",
+    "name": "S23D.8m.v1",
+    "url": "https://corollary-labs.com/models/ibm-research/S23D.8m.v1",
+    "summary": "Diffusion transformer generating 3D molecular conformers from SMILES or RDKit molecules.",
+    "developer": "ibm-research",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "InstaDeepAI/BulkRNABert",
+    "name": "BulkRNABert",
+    "url": "https://corollary-labs.com/models/InstaDeepAI/BulkRNABert",
+    "summary": "A transformer encoder model that extracts bulk RNA-seq embeddings for cancer classification and prognosis.",
+    "developer": "InstaDeepAI",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "InstaDeepAI/MOJO",
+    "name": "MOJO",
+    "url": "https://corollary-labs.com/models/InstaDeepAI/MOJO",
+    "summary": "Learns joint embeddings from bulk RNA-seq and DNA methylation data for cancer classification and survival analysis.",
+    "developer": "InstaDeepAI",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "Jarvis1111/DoctorAgent-RL",
+    "name": "DoctorAgent-RL",
+    "url": "https://corollary-labs.com/models/Jarvis1111/DoctorAgent-RL",
+    "summary": "A reinforcement-learning multi-agent model for research on simulated doctor and patient dialogue.",
+    "developer": "Jarvis1111",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "Joesh1/onca-2.0-12b",
+    "name": "onca-2.0-12b",
+    "url": "https://corollary-labs.com/models/Joesh1/onca-2.0-12b",
+    "summary": "An oncology language model specialised in trial screening, clinical reasoning, and variant evidence interpretation.",
+    "developer": "Joesh1",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "knowledgator/IUPAC2SMILES-canonical-base",
+    "name": "IUPAC2SMILES-canonical-base",
+    "url": "https://corollary-labs.com/models/knowledgator/IUPAC2SMILES-canonical-base",
+    "summary": "Translates IUPAC chemical names into canonical SMILES strings using an encoder-decoder language model.",
+    "developer": "knowledgator",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "knowledgator/IUPAC2SMILES-canonical-small",
+    "name": "IUPAC2SMILES-canonical-small",
+    "url": "https://corollary-labs.com/models/knowledgator/IUPAC2SMILES-canonical-small",
+    "summary": "A compact sequence-to-sequence model translating IUPAC chemical names into canonical SMILES strings.",
+    "developer": "knowledgator",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "knowledgator/SMILES-DeBERTa-base",
+    "name": "SMILES-DeBERTa-base",
+    "url": "https://corollary-labs.com/models/knowledgator/SMILES-DeBERTa-base",
+    "summary": "A DeBERTa-V2 masked language model for encoding SMILES sequences in organic chemistry.",
+    "developer": "knowledgator",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "knowledgator/SMILES-DeBERTa-large",
+    "name": "SMILES-DeBERTa-large",
+    "url": "https://corollary-labs.com/models/knowledgator/SMILES-DeBERTa-large",
+    "summary": "A DeBERTa-V2 encoder model for SMILES chemical strings in organic chemistry, biology, and medicine.",
+    "developer": "knowledgator",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "knowledgator/SMILES-DeBERTa-small",
+    "name": "SMILES-DeBERTa-small",
+    "url": "https://corollary-labs.com/models/knowledgator/SMILES-DeBERTa-small",
+    "summary": "A masked language model encoding SMILES strings for general organic chemistry applications.",
+    "developer": "knowledgator",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "knowledgator/SMILES2IUPAC-canonical-base",
+    "name": "SMILES2IUPAC-canonical-base",
+    "url": "https://corollary-labs.com/models/knowledgator/SMILES2IUPAC-canonical-base",
+    "summary": "Translates SMILES chemical strings into standardised IUPAC nomenclature for chemistry and biology workflows.",
+    "developer": "knowledgator",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "knowledgator/SMILES2IUPAC-canonical-small",
+    "name": "SMILES2IUPAC-canonical-small",
+    "url": "https://corollary-labs.com/models/knowledgator/SMILES2IUPAC-canonical-small",
+    "summary": "A compact sequence-to-sequence model translating SMILES chemical representations into IUPAC names.",
+    "developer": "knowledgator",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
+    ]
+  },
+  {
+    "id": "lukasdrews/Gemma-4-E2B-IT-SFT-RLVR-Medical",
+    "name": "Gemma-4-E2B-IT-SFT-RLVR-Medical",
+    "url": "https://corollary-labs.com/models/lukasdrews/Gemma-4-E2B-IT-SFT-RLVR-Medical",
+    "summary": "A medical language model fine-tuned for biomedical and clinical question answering.",
+    "developer": "lukasdrews",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "microsoft/BioGPT-Large-PubMedQA",
+    "name": "BioGPT-Large-PubMedQA",
+    "url": "https://corollary-labs.com/models/microsoft/BioGPT-Large-PubMedQA",
+    "summary": "A biomedical generative Transformer language model fine-tuned on PubMedQA for question answering and text generation.",
+    "developer": "microsoft",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "microsoft/scFM-dataselection",
+    "name": "scFM-dataselection",
+    "url": "https://corollary-labs.com/models/microsoft/scFM-dataselection",
+    "summary": "A collection of 535 single-cell checkpoints and PCA matrices evaluating pretraining size and diversity.",
+    "developer": "microsoft",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
+    "id": "officialmobai/Rostam-S1-4B",
+    "name": "Rostam-S1-4B",
+    "url": "https://corollary-labs.com/models/officialmobai/Rostam-S1-4B",
+    "summary": "A 4-billion parameter reasoning model for theoretical physics, mathematics, scientific coding, and Persian STEM tasks.",
+    "developer": "officialmobai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "OpenMed/GLiFormer-BioNER-Disease-Base-v1",
+    "name": "GLiFormer-BioNER-Disease-Base-v1",
+    "url": "https://corollary-labs.com/models/OpenMed/GLiFormer-BioNER-Disease-Base-v1",
+    "summary": "A 264-million parameter sequence tagger extracting disease mentions from English biomedical text.",
+    "developer": "OpenMed",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "OpenMed/GLiNER2.5-BioNER-Disease-Base-v1",
+    "name": "GLiNER2.5-BioNER-Disease-Base-v1",
+    "url": "https://corollary-labs.com/models/OpenMed/GLiNER2.5-BioNER-Disease-Base-v1",
+    "summary": "A 194M parameter sequence tagger that identifies disease mentions and character offsets in English medical text.",
+    "developer": "OpenMed",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "OpenMed/GLiNER2.5-PII-Multilingual-v1",
+    "name": "GLiNER2.5-PII-Multilingual-v1",
+    "url": "https://corollary-labs.com/models/OpenMed/GLiNER2.5-PII-Multilingual-v1",
+    "summary": "A multilingual sequence tagger for detecting and masking personally identifying information in clinical and general text.",
+    "developer": "OpenMed",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "OpenMed/OpenMed-NER-PathologyDetect-BigMed-560M",
+    "name": "OpenMed-NER-PathologyDetect-BigMed-560M",
+    "url": "https://corollary-labs.com/models/OpenMed/OpenMed-NER-PathologyDetect-BigMed-560M",
+    "summary": "A 560M-parameter transformer for detecting disease mentions in clinical and biomedical text.",
+    "developer": "OpenMed",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "PlanTL-GOB-ES/bsc-bio-es",
+    "name": "bsc-bio-es",
+    "url": "https://corollary-labs.com/models/PlanTL-GOB-ES/bsc-bio-es",
+    "summary": "A Spanish biomedical masked language model for masked word prediction and clinical text mining fine-tuning.",
+    "developer": "PlanTL-GOB-ES",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "RaphaelMourad/Mistral-DNA-v1-138M-bacteria",
+    "name": "Mistral-DNA-v1-138M-bacteria",
+    "url": "https://corollary-labs.com/models/RaphaelMourad/Mistral-DNA-v1-138M-bacteria",
+    "summary": "A pretrained mixture-of-experts generative DNA language model trained on bacterial genomes.",
+    "developer": "RaphaelMourad",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "RaphaelMourad/Mistral-DNA-v1-138M-yeast",
+    "name": "Mistral-DNA-v1-138M-yeast",
+    "url": "https://corollary-labs.com/models/RaphaelMourad/Mistral-DNA-v1-138M-yeast",
+    "summary": "A pretrained mixture-of-experts DNA language model trained on approximately 1,000 yeast genomes.",
+    "developer": "RaphaelMourad",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "DNA and genomics models"
+    ]
+  },
+  {
+    "id": "RaphaelMourad/Mistral-Prot-v1-134M",
+    "name": "Mistral-Prot-v1-134M",
+    "url": "https://corollary-labs.com/models/RaphaelMourad/Mistral-Prot-v1-134M",
+    "summary": "A 133.8M-parameter generative transformer model pretrained on protein sequences for biological research.",
+    "developer": "RaphaelMourad",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "RaphaelMourad/Mistral-Prot-v1-15M",
+    "name": "Mistral-Prot-v1-15M",
+    "url": "https://corollary-labs.com/models/RaphaelMourad/Mistral-Prot-v1-15M",
+    "summary": "A 15.2-million-parameter generative protein language model based on the Mixtral architecture.",
+    "developer": "RaphaelMourad",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Protein language models"
+    ]
+  },
+  {
+    "id": "Rumiii/Trion_8B-FHIR_R4",
+    "name": "Trion 8B-FHIR R4",
+    "url": "https://corollary-labs.com/models/Rumiii/Trion_8B-FHIR_R4",
+    "summary": "A fine-tuned 8-billion-parameter language model for multi-turn FHIR R4 clinical tool calling.",
+    "developer": "Rumiii",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "sciai-lab/structures25",
+    "name": "structures25",
+    "url": "https://corollary-labs.com/models/sciai-lab/structures25",
+    "summary": "Optimises molecular electron densities and energies for small organic molecules using orbital-free DFT.",
+    "developer": "sciai-lab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
+    "id": "sczzz/RaDaR-32B",
+    "name": "RaDaR-32B",
+    "url": "https://corollary-labs.com/models/sczzz/RaDaR-32B",
+    "summary": "A language model adapted to medical text, published by sczzz for research.",
+    "developer": "sczzz",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "TachyHealth/Gazal-R1-32B-GRPO-preview",
+    "name": "Gazal-R1-32B-GRPO-preview",
+    "url": "https://corollary-labs.com/models/TachyHealth/Gazal-R1-32B-GRPO-preview",
+    "summary": "A language model adapted to medical text, published by TachyHealth for research.",
+    "developer": "TachyHealth",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "turkmedstt/whisper-large-v3-turkish-medical",
+    "name": "whisper-large-v3-turkish-medical",
+    "url": "https://corollary-labs.com/models/turkmedstt/whisper-large-v3-turkish-medical",
+    "summary": "A Turkish medical speech recognition model adapted from Whisper Large V3 for clinical dictation terminology.",
+    "developer": "turkmedstt",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "ValiantLabs/gpt-oss-120b-Guardpoint",
+    "name": "gpt-oss-120b-Guardpoint",
+    "url": "https://corollary-labs.com/models/ValiantLabs/gpt-oss-120b-Guardpoint",
+    "summary": "A language model adapted to medical text, published by ValiantLabs for research.",
+    "developer": "ValiantLabs",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "ValiantLabs/gpt-oss-20b-Guardpoint",
+    "name": "gpt-oss-20b-Guardpoint",
+    "url": "https://corollary-labs.com/models/ValiantLabs/gpt-oss-20b-Guardpoint",
+    "summary": "A 20-billion parameter language model fine-tuned for structured clinical and medical reasoning.",
+    "developer": "ValiantLabs",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Biomedical language models"
+    ]
+  },
+  {
+    "id": "ValiantLabs/Qwen3-14B-Guardpoint",
+    "name": "Qwen3-14B-Guardpoint",
+    "url": "https://corollary-labs.com/models/ValiantLabs/Qwen3-14B-Guardpoint",
+    "summary": "A language model adapted to medical text, published by ValiantLabs for research.",
+    "developer": "ValiantLabs",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "ValiantLabs/Qwen3-32B-Guardpoint",
+    "name": "Qwen3-32B-Guardpoint",
+    "url": "https://corollary-labs.com/models/ValiantLabs/Qwen3-32B-Guardpoint",
+    "summary": "A language model adapted to medical text, published by ValiantLabs for research.",
+    "developer": "ValiantLabs",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "vmal/med-advisor-4b",
+    "name": "med-advisor-4b",
+    "url": "https://corollary-labs.com/models/vmal/med-advisor-4b",
+    "summary": "A 4-billion-parameter chat model for general medical and scientific education across diverse audiences.",
+    "developer": "vmal",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "xiaohang07/MatterGPT",
+    "name": "MatterGPT",
+    "url": "https://corollary-labs.com/models/xiaohang07/MatterGPT",
+    "summary": "Generative transformer for inverse design of inorganic crystal structures conditioned on target material properties.",
+    "developer": "xiaohang07",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  }
+]

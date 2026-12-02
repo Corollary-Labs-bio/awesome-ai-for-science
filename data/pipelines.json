@@ -1,0 +1,860 @@
+[
+  {
+    "id": "abotyper",
+    "name": "nf-core/abotyper",
+    "url": "https://corollary-labs.com/pipelines/abotyper",
+    "summary": "A bioinformatics pipeline to determine ABO blood group phenotypes from long-read sequencing data."
+  },
+  {
+    "id": "airrflow",
+    "name": "nf-core/airrflow",
+    "url": "https://corollary-labs.com/pipelines/airrflow",
+    "summary": "Analyse bulk and single-cell BCR and TCR sequencing data using the Immcantation framework."
+  },
+  {
+    "id": "alleleexpression",
+    "name": "nf-core/alleleexpression",
+    "url": "https://corollary-labs.com/pipelines/alleleexpression",
+    "summary": "A Nextflow pipeline for allele-specific expression analysis using STAR-WASP, UMI deduplication, and phASER."
+  },
+  {
+    "id": "ampliseq",
+    "name": "nf-core/ampliseq",
+    "url": "https://corollary-labs.com/pipelines/ampliseq",
+    "summary": "A bioinformatics analysis pipeline for amplicon sequencing denoising, taxonomic assignment and diversity profiling."
+  },
+  {
+    "id": "atacseq",
+    "name": "nf-core/atacseq",
+    "url": "https://corollary-labs.com/pipelines/atacseq",
+    "summary": "A Nextflow pipeline for quality control, peak calling, and differential accessibility analysis of ATAC-seq data."
+  },
+  {
+    "id": "bacass",
+    "name": "nf-core/bacass",
+    "url": "https://corollary-labs.com/pipelines/bacass",
+    "summary": "Assembles and annotates bacterial genomes from short, long, or hybrid sequencing reads."
+  },
+  {
+    "id": "bacmodel",
+    "name": "nf-core/bacmodel",
+    "url": "https://corollary-labs.com/pipelines/bacmodel",
+    "summary": "A bioinformatics pipeline for functional annotation and metabolic reconstruction of bacterial genomes."
+  },
+  {
+    "id": "bactmap",
+    "name": "nf-core/bactmap",
+    "url": "https://corollary-labs.com/pipelines/bactmap",
+    "summary": "A reference-mapping pipeline that calls variants and builds pseudogenome alignments from bacterial genome reads."
+  },
+  {
+    "id": "bamtofastq",
+    "name": "nf-core/bamtofastq",
+    "url": "https://corollary-labs.com/pipelines/bamtofastq",
+    "summary": "Converts mapped and unmapped BAM or CRAM files into FASTQ reads with integrated quality control."
+  },
+  {
+    "id": "cageseq",
+    "name": "nf-core/cageseq",
+    "url": "https://corollary-labs.com/pipelines/cageseq",
+    "summary": "Processes CAGE-seq data through adapter trimming, alignment, and tag clustering for gene expression analysis."
+  },
+  {
+    "id": "callingcards",
+    "name": "nf-core/callingcards",
+    "url": "https://corollary-labs.com/pipelines/callingcards",
+    "summary": "Processes calling cards sequencing data from yeast and mammalian models to identify and quantify genomic insertions."
+  },
+  {
+    "id": "cellpainting",
+    "name": "nf-core/cellpainting",
+    "url": "https://corollary-labs.com/pipelines/cellpainting",
+    "summary": "Processes Cell Painting microscopy assays through illumination correction, feature extraction, and quality control."
+  },
+  {
+    "id": "chipseq",
+    "name": "nf-core/chipseq",
+    "url": "https://corollary-labs.com/pipelines/chipseq",
+    "summary": "A Nextflow pipeline for ChIP-seq quality control, alignment, peak calling, and differential binding analysis."
+  },
+  {
+    "id": "circdna",
+    "name": "nf-core/circdna",
+    "url": "https://corollary-labs.com/pipelines/circdna",
+    "summary": "A Nextflow pipeline identifying extrachromosomal circular DNA from Circle-seq, WGS, and ATAC-seq data."
+  },
+  {
+    "id": "circrna",
+    "name": "nf-core/circrna",
+    "url": "https://corollary-labs.com/pipelines/circrna",
+    "summary": "Analyses total RNA sequencing data to identify, quantify, and predict miRNA targets for circular RNAs."
+  },
+  {
+    "id": "clipseq",
+    "name": "nf-core/clipseq",
+    "url": "https://corollary-labs.com/pipelines/clipseq",
+    "summary": "A Nextflow pipeline for quality control, mapping, deduplication and peak calling on CLIP sequencing data."
+  },
+  {
+    "id": "coproid",
+    "name": "nf-core/coproid",
+    "url": "https://corollary-labs.com/pipelines/coproid",
+    "summary": "Identifies the biological host of ancient and modern faeces using endogenous DNA and microbiome machine learning."
+  },
+  {
+    "id": "createpanelrefs",
+    "name": "nf-core/createpanelrefs",
+    "url": "https://corollary-labs.com/pipelines/createpanelrefs",
+    "summary": "Builds panels of normals and reference models for copy number and variant calling tools from multiple samples."
+  },
+  {
+    "id": "createtaxdb",
+    "name": "nf-core/createtaxdb",
+    "url": "https://corollary-labs.com/pipelines/createtaxdb",
+    "summary": "Automated and parallelised generation of reference databases for multiple taxonomic profilers and classifiers."
+  },
+  {
+    "id": "crisprseq",
+    "name": "nf-core/crisprseq",
+    "url": "https://corollary-labs.com/pipelines/crisprseq",
+    "summary": "A Nextflow pipeline for evaluating targeted gene editing quality and identifying hits from pooled CRISPR screens."
+  },
+  {
+    "id": "cutandrun",
+    "name": "nf-core/cutandrun",
+    "url": "https://corollary-labs.com/pipelines/cutandrun",
+    "summary": "Pipeline for processing CUT&RUN, CUT&Tag, and TIPseq data from raw reads to peak calling and quality reports."
+  },
+  {
+    "id": "daamicrobiome",
+    "name": "nf-core/daamicrobiome",
+    "url": "https://corollary-labs.com/pipelines/daamicrobiome",
+    "summary": "Microbiome differential abundance pipeline combining multiple tools via k-intersection or simulation consensus."
+  },
+  {
+    "id": "dartseq",
+    "name": "nf-core/dartseq",
+    "url": "https://corollary-labs.com/pipelines/dartseq",
+    "summary": "A bioinformatics pipeline for m6A RNA modification detection and quality control in DART-seq sequencing data."
+  },
+  {
+    "id": "datasync",
+    "name": "nf-core/datasync",
+    "url": "https://corollary-labs.com/pipelines/datasync",
+    "summary": "A Nextflow pipeline for transferring files and directories across storage systems while validating their integrity."
+  },
+  {
+    "id": "deepmodeloptim",
+    "name": "nf-core/deepmodeloptim",
+    "url": "https://corollary-labs.com/pipelines/deepmodeloptim",
+    "summary": "Augments biological data towards optimal task-specific training sets for PyTorch deep learning models."
+  },
+  {
+    "id": "deepmutscan",
+    "name": "nf-core/deepmutscan",
+    "url": "https://corollary-labs.com/pipelines/deepmutscan",
+    "summary": "A bioinformatics pipeline for analysing deep mutational scanning data generated by shotgun DNA sequencing."
+  },
+  {
+    "id": "demo",
+    "name": "nf-core/demo",
+    "url": "https://corollary-labs.com/pipelines/demo",
+    "summary": "A minimal Nextflow pipeline for bioinformatics workshops, demonstrations, and training sessions."
+  },
+  {
+    "id": "demultiplex",
+    "name": "nf-core/demultiplex",
+    "url": "https://corollary-labs.com/pipelines/demultiplex",
+    "summary": "Nextflow pipeline for demultiplexing raw data from various sequencing platforms into FASTQ files."
+  },
+  {
+    "id": "denovotranscript",
+    "name": "nf-core/denovotranscript",
+    "url": "https://corollary-labs.com/pipelines/denovotranscript",
+    "summary": "A de novo transcriptome assembly pipeline for paired-end bulk RNA-seq data without a reference genome."
+  },
+  {
+    "id": "detaxizer",
+    "name": "nf-core/detaxizer",
+    "url": "https://corollary-labs.com/pipelines/detaxizer",
+    "summary": "Identifies and optionally filters specific taxonomic sequences, such as human DNA, from FASTQ sequencing data."
+  },
+  {
+    "id": "diaproteomics",
+    "name": "nf-core/diaproteomics",
+    "url": "https://corollary-labs.com/pipelines/diaproteomics",
+    "summary": "Automated quantitative analysis of data-independent acquisition (DIA) proteomics mass spectrometry measurements."
+  },
+  {
+    "id": "differentialabundance",
+    "name": "nf-core/differentialabundance",
+    "url": "https://corollary-labs.com/pipelines/differentialabundance",
+    "summary": "Performs differential abundance and gene set analyses on observation matrices from RNA-seq and microarrays."
+  },
+  {
+    "id": "diseasemodulediscovery",
+    "name": "nf-core/diseasemodulediscovery",
+    "url": "https://corollary-labs.com/pipelines/diseasemodulediscovery",
+    "summary": "A Nextflow pipeline for identifying and evaluating network-based disease modules from molecular interaction data."
+  },
+  {
+    "id": "drop",
+    "name": "nf-core/drop",
+    "url": "https://corollary-labs.com/pipelines/drop",
+    "summary": "Detects aberrant expression, splicing, and mono-allelic expression in RNA-seq data for rare disorder diagnosis."
+  },
+  {
+    "id": "drugresponseeval",
+    "name": "nf-core/drugresponseeval",
+    "url": "https://corollary-labs.com/pipelines/drugresponseeval",
+    "summary": "Evaluate and benchmark computational drug response prediction models using standardised cross-validation protocols."
+  },
+  {
+    "id": "dualrnaseq",
+    "name": "nf-core/dualrnaseq",
+    "url": "https://corollary-labs.com/pipelines/dualrnaseq",
+    "summary": "Simultaneous analysis of host and pathogen gene expression from dual RNA-seq sequencing data."
+  },
+  {
+    "id": "eager",
+    "name": "nf-core/eager",
+    "url": "https://corollary-labs.com/pipelines/eager",
+    "summary": "A reproducible Nextflow pipeline for processing, quality-controlling and analysing ancient genomic sequencing data."
+  },
+  {
+    "id": "epigenomesegmentation",
+    "name": "nf-core/epigenomesegmentation",
+    "url": "https://corollary-labs.com/pipelines/epigenomesegmentation",
+    "summary": "A chromatin segmentation pipeline annotating functional genomic states from histone, chromatin, and methylation data."
+  },
+  {
+    "id": "epitopeprediction",
+    "name": "nf-core/epitopeprediction",
+    "url": "https://corollary-labs.com/pipelines/epitopeprediction",
+    "summary": "A Nextflow pipeline that predicts peptide binding to MHC class I and II molecules from variants, proteins, or peptides."
+  },
+  {
+    "id": "evexplorer",
+    "name": "nf-core/evexplorer",
+    "url": "https://corollary-labs.com/pipelines/evexplorer",
+    "summary": "A Nextflow pipeline for quality control, normalisation, and differential expression analysis of extracellular vesicle RNA."
+  },
+  {
+    "id": "fastqrepair",
+    "name": "nf-core/fastqrepair",
+    "url": "https://corollary-labs.com/pipelines/fastqrepair",
+    "summary": "A Nextflow pipeline to recover corrupted FASTQ.gz files, fix uncompliant reads, and restore read pairing."
+  },
+  {
+    "id": "fastquorum",
+    "name": "nf-core/fastquorum",
+    "url": "https://corollary-labs.com/pipelines/fastquorum",
+    "summary": "A Nextflow pipeline to generate consensus reads from sequencing data using unique molecular identifiers."
+  },
+  {
+    "id": "fetchngs",
+    "name": "nf-core/fetchngs",
+    "url": "https://corollary-labs.com/pipelines/fetchngs",
+    "summary": "Pipeline to fetch metadata and raw FastQ files from public repositories for downstream bioinformatics analyses."
+  },
+  {
+    "id": "funcprofiler",
+    "name": "nf-core/funcprofiler",
+    "url": "https://corollary-labs.com/pipelines/funcprofiler",
+    "summary": "Read-based functional profiling of microbiome short-read sequencing data across multiple profiling tools."
+  },
+  {
+    "id": "funcscan",
+    "name": "nf-core/funcscan",
+    "url": "https://corollary-labs.com/pipelines/funcscan",
+    "summary": "Screens assembled nucleotide contigs and metagenomes for antimicrobial peptides, resistance genes, and biosynthetic clusters."
+  },
+  {
+    "id": "genephylomodeler",
+    "name": "nf-core/genephylomodeler",
+    "url": "https://corollary-labs.com/pipelines/genephylomodeler",
+    "summary": "A bioinformatics pipeline that fits evolutionary models and detects natural selection in protein-coding gene alignments."
+  },
+  {
+    "id": "genomeannotator",
+    "name": "nf-core/genomeannotator",
+    "url": "https://corollary-labs.com/pipelines/genomeannotator",
+    "summary": "Identifies coding gene structures in eukaryotic draft genomes using external evidence and ab initio models."
+  },
+  {
+    "id": "genomeassembler",
+    "name": "nf-core/genomeassembler",
+    "url": "https://corollary-labs.com/pipelines/genomeassembler",
+    "summary": "Assembles, polishes, and scaffolds haploid or unphased genomes from Oxford Nanopore or PacBio HiFi sequencing reads."
+  },
+  {
+    "id": "genomeqc",
+    "name": "nf-core/genomeqc",
+    "url": "https://corollary-labs.com/pipelines/genomeqc",
+    "summary": "A bioinformatics pipeline for evaluating and comparing the quality of multiple genome assemblies and annotations."
+  },
+  {
+    "id": "genomeskim",
+    "name": "nf-core/genomeskim",
+    "url": "https://corollary-labs.com/pipelines/genomeskim",
+    "summary": "Performs quality control, filtering, and organelle assembly or genome analysis from genome skimming data."
+  },
+  {
+    "id": "genomicrelatedness",
+    "name": "nf-core/genomicrelatedness",
+    "url": "https://corollary-labs.com/pipelines/genomicrelatedness",
+    "summary": "Infers genetic relatedness from low-coverage whole-genome sequencing data."
+  },
+  {
+    "id": "gwas",
+    "name": "nf-core/gwas",
+    "url": "https://corollary-labs.com/pipelines/gwas",
+    "summary": "A Nextflow pipeline under development for conducting genome-wide association studies."
+  },
+  {
+    "id": "hadge",
+    "name": "nf-core/hadge",
+    "url": "https://corollary-labs.com/pipelines/hadge",
+    "summary": "Demultiplexes single-cell sequencing samples using combined hashing and genotype deconvolution methods."
+  },
+  {
+    "id": "hgtseq",
+    "name": "nf-core/hgtseq",
+    "url": "https://corollary-labs.com/pipelines/hgtseq",
+    "summary": "A Nextflow pipeline to identify horizontal gene transfer and host integration sites from sequencing data."
+  },
+  {
+    "id": "hic",
+    "name": "nf-core/hic",
+    "url": "https://corollary-labs.com/pipelines/hic",
+    "summary": "A Nextflow pipeline for processing, normalising, and analysing chromosome conformation capture (Hi-C) sequencing data."
+  },
+  {
+    "id": "hicar",
+    "name": "nf-core/hicar",
+    "url": "https://corollary-labs.com/pipelines/hicar",
+    "summary": "A Nextflow pipeline for simultaneous profiling of chromatin accessibility and cis-regulatory chromatin interactions."
+  },
+  {
+    "id": "hlatyping",
+    "name": "nf-core/hlatyping",
+    "url": "https://corollary-labs.com/pipelines/hlatyping",
+    "summary": "Precision human leukocyte antigen typing from next-generation sequencing data for DNA and RNA samples."
+  },
+  {
+    "id": "imcyto",
+    "name": "nf-core/imcyto",
+    "url": "https://corollary-labs.com/pipelines/imcyto",
+    "summary": "A Nextflow pipeline for image segmentation and single-cell expression extraction from Imaging Mass Cytometry data."
+  },
+  {
+    "id": "isoseq",
+    "name": "nf-core/isoseq",
+    "url": "https://corollary-labs.com/pipelines/isoseq",
+    "summary": "A Nextflow pipeline for Iso-Seq genome annotation, generating FLNC reads and gene models using uLTRA and TAMA."
+  },
+  {
+    "id": "kmermaid",
+    "name": "nf-core/kmermaid",
+    "url": "https://corollary-labs.com/pipelines/kmermaid",
+    "summary": "A bioinformatics pipeline for comparative analysis of omic sequences using k-mer based similarity methods."
+  },
+  {
+    "id": "lncpipe",
+    "name": "nf-core/lncpipe",
+    "url": "https://corollary-labs.com/pipelines/lncpipe",
+    "summary": "A bioinformatics pipeline for analysing long non-coding RNAs from RNA sequencing datasets."
+  },
+  {
+    "id": "longraredisease",
+    "name": "nf-core/longraredisease",
+    "url": "https://corollary-labs.com/pipelines/longraredisease",
+    "summary": "A long-read sequencing pipeline to detect and interpret structural variants in rare diseases and neurodevelopment."
+  },
+  {
+    "id": "lsmquant",
+    "name": "nf-core/lsmquant",
+    "url": "https://corollary-labs.com/pipelines/lsmquant",
+    "summary": "Preprocesses and analyses light-sheet microscopy images of tissue-cleared samples."
+  },
+  {
+    "id": "mag",
+    "name": "nf-core/mag",
+    "url": "https://corollary-labs.com/pipelines/mag",
+    "summary": "A bioinformatics pipeline for quality control, assembly, binning, and annotation of metagenomic sequencing data."
+  },
+  {
+    "id": "magmap",
+    "name": "nf-core/magmap",
+    "url": "https://corollary-labs.com/pipelines/magmap",
+    "summary": "Maps metagenomic and metatranscriptomic reads to large collections of genomes for gene quantification."
+  },
+  {
+    "id": "marsseq",
+    "name": "nf-core/marsseq",
+    "url": "https://corollary-labs.com/pipelines/marsseq",
+    "summary": "Preprocessing pipeline for MARS-seq v2 single-cell RNA sequencing data with RNA velocity estimation via StarSolo."
+  },
+  {
+    "id": "mcmicro",
+    "name": "nf-core/mcmicro",
+    "url": "https://corollary-labs.com/pipelines/mcmicro",
+    "summary": "An end-to-end pipeline that transforms multi-channel whole-slide microscopy images into single-cell data."
+  },
+  {
+    "id": "meerpipe",
+    "name": "nf-core/meerpipe",
+    "url": "https://corollary-labs.com/pipelines/meerpipe",
+    "summary": "Processes MeerKAT pulsar data to generate calibration products, pulse arrival times and timing residuals."
+  },
+  {
+    "id": "metaboigniter",
+    "name": "nf-core/metaboigniter",
+    "url": "https://corollary-labs.com/pipelines/metaboigniter",
+    "summary": "Pre-processes mass spectrometry metabolomics data with MS1 quantification and MS2 identification."
+  },
+  {
+    "id": "metapep",
+    "name": "nf-core/metapep",
+    "url": "https://corollary-labs.com/pipelines/metapep",
+    "summary": "Predicts peptide MHC and HLA binding affinity directly from metagenomic sequences, taxa, and proteins."
+  },
+  {
+    "id": "metatdenovo",
+    "name": "nf-core/metatdenovo",
+    "url": "https://corollary-labs.com/pipelines/metatdenovo",
+    "summary": "Assemble and annotate metatranscriptomic and metagenomic sequencing data for prokaryotes, eukaryotes and viruses."
+  },
+  {
+    "id": "methylarray",
+    "name": "nf-core/methylarray",
+    "url": "https://corollary-labs.com/pipelines/methylarray",
+    "summary": "An end-to-end Nextflow pipeline for processing, filtering, and analysing Illumina DNA methylation array data."
+  },
+  {
+    "id": "methylong",
+    "name": "nf-core/methylong",
+    "url": "https://corollary-labs.com/pipelines/methylong",
+    "summary": "Extract DNA methylation calls, phase variants, and identify differentially methylated regions from long reads."
+  },
+  {
+    "id": "methylseq",
+    "name": "nf-core/methylseq",
+    "url": "https://corollary-labs.com/pipelines/methylseq",
+    "summary": "A Nextflow pipeline for quality control, alignment and methylation extraction from bisulfite and TAPS sequencing data."
+  },
+  {
+    "id": "mhcquant",
+    "name": "nf-core/mhcquant",
+    "url": "https://corollary-labs.com/pipelines/mhcquant",
+    "summary": "Identifies and quantifies MHC-eluted peptides from data-dependent acquisition mass spectrometry datasets."
+  },
+  {
+    "id": "mitodetect",
+    "name": "nf-core/mitodetect",
+    "url": "https://corollary-labs.com/pipelines/mitodetect",
+    "summary": "A Nextflow pipeline for end-to-end analysis of mitochondrial next-generation sequencing data."
+  },
+  {
+    "id": "mnaseseq",
+    "name": "nf-core/mnaseseq",
+    "url": "https://corollary-labs.com/pipelines/mnaseseq",
+    "summary": "Pipeline for processing micrococcal nuclease sequencing data and mapping genome-wide nucleosome positions."
+  },
+  {
+    "id": "molkart",
+    "name": "nf-core/molkart",
+    "url": "https://corollary-labs.com/pipelines/molkart",
+    "summary": "An automated pipeline for processing Resolve Biosciences Molecular Cartography combinatorial FISH data."
+  },
+  {
+    "id": "mspepid",
+    "name": "nf-core/mspepid",
+    "url": "https://corollary-labs.com/pipelines/mspepid",
+    "summary": "Identifies peptides and rescores spectra from proteomics and peptidomics mass spectrometry data."
+  },
+  {
+    "id": "multiplesequencealign",
+    "name": "nf-core/multiplesequencealign",
+    "url": "https://corollary-labs.com/pipelines/multiplesequencealign",
+    "summary": "A Nextflow pipeline to run and systematically benchmark multiple sequence alignment methods and protein structures."
+  },
+  {
+    "id": "nanoseq",
+    "name": "nf-core/nanoseq",
+    "url": "https://corollary-labs.com/pipelines/nanoseq",
+    "summary": "A Nextflow pipeline for basecalling, demultiplexing, alignment and analysis of Oxford Nanopore DNA and RNA data."
+  },
+  {
+    "id": "nanostring",
+    "name": "nf-core/nanostring",
+    "url": "https://corollary-labs.com/pipelines/nanostring",
+    "summary": "A bioinformatics pipeline for quality control and normalisation of NanoString nCounter gene expression data."
+  },
+  {
+    "id": "nascent",
+    "name": "nf-core/nascent",
+    "url": "https://corollary-labs.com/pipelines/nascent",
+    "summary": "A Nextflow pipeline for processing nascent transcript and transcriptional start site sequencing assays."
+  },
+  {
+    "id": "ncrnannotator",
+    "name": "nf-core/ncrnannotator",
+    "url": "https://corollary-labs.com/pipelines/ncrnannotator",
+    "summary": "Annotates non-coding RNA loci across genome assemblies using Rfam covariance models and Infernal."
+  },
+  {
+    "id": "omicsgenetraitassociation",
+    "name": "nf-core/omicsgenetraitassociation",
+    "url": "https://corollary-labs.com/pipelines/omicsgenetraitassociation",
+    "summary": "Integrates multi-omic datasets to perform correlated meta-analysis and functional enrichment for trait associations."
+  },
+  {
+    "id": "oncoanalyser",
+    "name": "nf-core/oncoanalyser",
+    "url": "https://corollary-labs.com/pipelines/oncoanalyser",
+    "summary": "A Nextflow pipeline for analysing and reporting cancer DNA and RNA sequencing data using the WiGiTS toolkit."
+  },
+  {
+    "id": "pacsomatic",
+    "name": "nf-core/pacsomatic",
+    "url": "https://corollary-labs.com/pipelines/pacsomatic",
+    "summary": "A Nextflow pipeline for somatic variant and methylation analysis using paired PacBio HiFi tumour and normal reads."
+  },
+  {
+    "id": "pacvar",
+    "name": "nf-core/pacvar",
+    "url": "https://corollary-labs.com/pipelines/pacvar",
+    "summary": "Processes PacBio long-read sequencing data for whole-genome variant discovery and tandem repeat characterisation."
+  },
+  {
+    "id": "pairgenomealign",
+    "name": "nf-core/pairgenomealign",
+    "url": "https://corollary-labs.com/pipelines/pairgenomealign",
+    "summary": "Pairwise whole-genome alignment of query genomes against a target genome using the LAST toolchain."
+  },
+  {
+    "id": "pangenome",
+    "name": "nf-core/pangenome",
+    "url": "https://corollary-labs.com/pipelines/pangenome",
+    "summary": "Constructs locally directed, acyclic pangenome graphs from collections of sequences using Nextflow."
+  },
+  {
+    "id": "panoramaseq",
+    "name": "nf-core/panoramaseq",
+    "url": "https://corollary-labs.com/pipelines/panoramaseq",
+    "summary": "A Nextflow pipeline for processing sequencing-based spatial transcriptomics data from in-situ arrays."
+  },
+  {
+    "id": "pathogenepidemiology",
+    "name": "nf-core/pathogenepidemiology",
+    "url": "https://corollary-labs.com/pipelines/pathogenepidemiology",
+    "summary": "A profile-based Nextflow pipeline for genomic epidemiological analysis of predefined pathogens."
+  },
+  {
+    "id": "pathogensurveillance",
+    "name": "nf-core/pathogensurveillance",
+    "url": "https://corollary-labs.com/pipelines/pathogensurveillance",
+    "summary": "A population genomics pipeline for pathogen identification, variant detection, and phylogenetic biosurveillance."
+  },
+  {
+    "id": "phageannotator",
+    "name": "nf-core/phageannotator",
+    "url": "https://corollary-labs.com/pipelines/phageannotator",
+    "summary": "Identifies, annotates, and quantifies bacteriophage sequences from genomic and metagenomic assemblies."
+  },
+  {
+    "id": "phaseimpute",
+    "name": "nf-core/phaseimpute",
+    "url": "https://corollary-labs.com/pipelines/phaseimpute",
+    "summary": "Phases and imputes genetic data across low-pass sequencing and reference panel datasets."
+  },
+  {
+    "id": "phyloplace",
+    "name": "nf-core/phyloplace",
+    "url": "https://corollary-labs.com/pipelines/phyloplace",
+    "summary": "A Nextflow pipeline for phylogenetic placement and taxonomic classification of query sequences using EPA-NG and GAPPA."
+  },
+  {
+    "id": "pixelator",
+    "name": "nf-core/pixelator",
+    "url": "https://corollary-labs.com/pipelines/pixelator",
+    "summary": "Processes Proximity Network Assay sequencing data into single-cell protein abundance and interactomics graphs."
+  },
+  {
+    "id": "plasmodiumdrugres",
+    "name": "nf-core/plasmodiumdrugres",
+    "url": "https://corollary-labs.com/pipelines/plasmodiumdrugres",
+    "summary": "Analyses drug resistance markers from microhaplotype data to estimate allele frequencies and prevalences."
+  },
+  {
+    "id": "proteinannotator",
+    "name": "nf-core/proteinannotator",
+    "url": "https://corollary-labs.com/pipelines/proteinannotator",
+    "summary": "Generates sequence-level functional, domain, and secondary structure annotations for protein FASTA sequences."
+  },
+  {
+    "id": "proteinfamilies",
+    "name": "nf-core/proteinfamilies",
+    "url": "https://corollary-labs.com/pipelines/proteinfamilies",
+    "summary": "Generates de novo protein families and updates existing models from amino acid sequence data."
+  },
+  {
+    "id": "proteinfold",
+    "name": "nf-core/proteinfold",
+    "url": "https://corollary-labs.com/pipelines/proteinfold",
+    "summary": "Predicts three-dimensional structures of proteins, nucleic acids and complexes using multiple folding engines."
+  },
+  {
+    "id": "proteogenomicsdb",
+    "name": "nf-core/proteogenomicsdb",
+    "url": "https://corollary-labs.com/pipelines/proteogenomicsdb",
+    "summary": "Builds customised proteogenomics databases from reference proteomes, non-canonical sequences, and genomic variants."
+  },
+  {
+    "id": "provenancereport",
+    "name": "nf-core/provenancereport",
+    "url": "https://corollary-labs.com/pipelines/provenancereport",
+    "summary": "A Nextflow pipeline that renders reproducible Quarto reports with full data, runtime and environment provenance."
+  },
+  {
+    "id": "radseq",
+    "name": "nf-core/radseq",
+    "url": "https://corollary-labs.com/pipelines/radseq",
+    "summary": "A Nextflow variant-calling pipeline for restriction site-associated DNA sequencing (RADseq) data."
+  },
+  {
+    "id": "rangeland",
+    "name": "nf-core/rangeland",
+    "url": "https://corollary-labs.com/pipelines/rangeland",
+    "summary": "Processes satellite imagery and auxiliary data to analyse land-cover change and vegetation trends."
+  },
+  {
+    "id": "raredisease",
+    "name": "nf-core/raredisease",
+    "url": "https://corollary-labs.com/pipelines/raredisease",
+    "summary": "A bioinformatics pipeline for calling and scoring genetic variants from rare disease WGS and WES data."
+  },
+  {
+    "id": "rarevariantburden",
+    "name": "nf-core/rarevariantburden",
+    "url": "https://corollary-labs.com/pipelines/rarevariantburden",
+    "summary": "Performs summary-count rare variant burden tests comparing sequenced cases against public gnomAD control cohorts."
+  },
+  {
+    "id": "readsimulator",
+    "name": "nf-core/readsimulator",
+    "url": "https://corollary-labs.com/pipelines/readsimulator",
+    "summary": "Nextflow pipeline for simulating amplicon, target capture, metagenome, and whole-genome sequencing reads."
+  },
+  {
+    "id": "references",
+    "name": "nf-core/references",
+    "url": "https://corollary-labs.com/pipelines/references",
+    "summary": "A bioinformatics pipeline for generating genomic indices and reference files for common organisms."
+  },
+  {
+    "id": "reportho",
+    "name": "nf-core/reportho",
+    "url": "https://corollary-labs.com/pipelines/reportho",
+    "summary": "Comparative analysis and consensus aggregation of orthologue predictions for protein queries."
+  },
+  {
+    "id": "ribomsqc",
+    "name": "nf-core/ribomsqc",
+    "url": "https://corollary-labs.com/pipelines/ribomsqc",
+    "summary": "A quality control pipeline that monitors mass spectrometer performance during ribonucleoside analysis."
+  },
+  {
+    "id": "riboseq",
+    "name": "nf-core/riboseq",
+    "url": "https://corollary-labs.com/pipelines/riboseq",
+    "summary": "A Nextflow pipeline for processing ribosome profiling data, predicting translated ORFs, and evaluating translational efficiency."
+  },
+  {
+    "id": "rnadnavar",
+    "name": "nf-core/rnadnavar",
+    "url": "https://corollary-labs.com/pipelines/rnadnavar",
+    "summary": "Somatic mutation detection pipeline integrating RNA and DNA sequencing data using a consensus calling approach."
+  },
+  {
+    "id": "rnafusion",
+    "name": "nf-core/rnafusion",
+    "url": "https://corollary-labs.com/pipelines/rnafusion",
+    "summary": "A Nextflow bioinformatics pipeline for detecting and visualising gene fusions and splicing events from RNA-seq data."
+  },
+  {
+    "id": "rnaseq",
+    "name": "nf-core/rnaseq",
+    "url": "https://corollary-labs.com/pipelines/rnaseq",
+    "summary": "A bioinformatics pipeline for quality control, alignment, and quantification of reference-based RNA sequencing data."
+  },
+  {
+    "id": "rnasplice",
+    "name": "nf-core/rnasplice",
+    "url": "https://corollary-labs.com/pipelines/rnasplice",
+    "summary": "An RNA sequencing pipeline for analysing alternative splicing, differential transcript usage, and exon usage."
+  },
+  {
+    "id": "rnastructurome",
+    "name": "nf-core/rnastructurome",
+    "url": "https://corollary-labs.com/pipelines/rnastructurome",
+    "summary": "Analyses SHAPE and DMS chemical RNA structure-probing data to quantify reactivity and predict secondary structures."
+  },
+  {
+    "id": "rnavar",
+    "name": "nf-core/rnavar",
+    "url": "https://corollary-labs.com/pipelines/rnavar",
+    "summary": "A Nextflow pipeline for RNA-seq variant discovery following GATK4 best practice guidelines."
+  },
+  {
+    "id": "sammyseq",
+    "name": "nf-core/sammyseq",
+    "url": "https://corollary-labs.com/pipelines/sammyseq",
+    "summary": "Processes SAMMY-seq sequencing data to investigate chromatin accessibility states and genome compartmentalisation."
+  },
+  {
+    "id": "sarek",
+    "name": "nf-core/sarek",
+    "url": "https://corollary-labs.com/pipelines/sarek",
+    "summary": "Nextflow pipeline for detecting germline and somatic variants from whole-genome and targeted sequencing data."
+  },
+  {
+    "id": "scdownstream",
+    "name": "nf-core/scdownstream",
+    "url": "https://corollary-labs.com/pipelines/scdownstream",
+    "summary": "A Nextflow pipeline for quality control, batch integration, clustering, and analysis of single-cell RNA-seq data."
+  },
+  {
+    "id": "scnanoseq",
+    "name": "nf-core/scnanoseq",
+    "url": "https://corollary-labs.com/pipelines/scnanoseq",
+    "summary": "A Nextflow pipeline for processing 10X Genomics single-cell and single-nuclei Oxford Nanopore RNA sequencing data."
+  },
+  {
+    "id": "scrnaseq",
+    "name": "nf-core/scrnaseq",
+    "url": "https://corollary-labs.com/pipelines/scrnaseq",
+    "summary": "Processes single-cell RNA sequencing data across multiple aligners into count matrices for transcriptomic research."
+  },
+  {
+    "id": "seqinspector",
+    "name": "nf-core/seqinspector",
+    "url": "https://corollary-labs.com/pipelines/seqinspector",
+    "summary": "A dedicated quality control pipeline for sequencing data, producing sample and group MultiQC reports."
+  },
+  {
+    "id": "seqsubmit",
+    "name": "nf-core/seqsubmit",
+    "url": "https://corollary-labs.com/pipelines/seqsubmit",
+    "summary": "Automates the submission of raw sequencing reads, metagenomic assemblies, MAGs, and bins to the ENA."
+  },
+  {
+    "id": "slamseq",
+    "name": "nf-core/slamseq",
+    "url": "https://corollary-labs.com/pipelines/slamseq",
+    "summary": "A Nextflow pipeline for processing SLAMSeq sequencing data, quantifying conversions, and identifying target genes."
+  },
+  {
+    "id": "smrnaseq",
+    "name": "nf-core/smrnaseq",
+    "url": "https://corollary-labs.com/pipelines/smrnaseq",
+    "summary": "A Nextflow pipeline for quality control, quantification, and discovery in small RNA sequencing data."
+  },
+  {
+    "id": "sopa",
+    "name": "nf-core/sopa",
+    "url": "https://corollary-labs.com/pipelines/sopa",
+    "summary": "Nextflow pipeline for processing and analysing single-cell spatial transcriptomics and multiplex imaging data."
+  },
+  {
+    "id": "spatialaxe",
+    "name": "nf-core/spatialaxe",
+    "url": "https://corollary-labs.com/pipelines/spatialaxe",
+    "summary": "Pipeline for segmentation, transcript assignment and quality control of 10x Genomics Xenium and Atera spatial data."
+  },
+  {
+    "id": "spatialvi",
+    "name": "nf-core/spatialvi",
+    "url": "https://corollary-labs.com/pipelines/spatialvi",
+    "summary": "A Nextflow pipeline for processing and analysing 10x Genomics Visium spatial transcriptomics data."
+  },
+  {
+    "id": "spinningjenny",
+    "name": "nf-core/spinningjenny",
+    "url": "https://corollary-labs.com/pipelines/spinningjenny",
+    "summary": "Simulates the first industrial revolution using agent-based models for economic and historical research."
+  },
+  {
+    "id": "stableexpression",
+    "name": "nf-core/stableexpression",
+    "url": "https://corollary-labs.com/pipelines/stableexpression",
+    "summary": "Identifies stably expressed genes across RNA-seq and microarray datasets to select RT-qPCR reference genes."
+  },
+  {
+    "id": "taxprofiler",
+    "name": "nf-core/taxprofiler",
+    "url": "https://corollary-labs.com/pipelines/taxprofiler",
+    "summary": "Classifies and profiles shotgun metagenomic reads across multiple tools and reference databases simultaneously."
+  },
+  {
+    "id": "tbanalyzer",
+    "name": "nf-core/tbanalyzer",
+    "url": "https://corollary-labs.com/pipelines/tbanalyzer",
+    "summary": "Bioinformatics pipeline for analysing members of the Mycobacterium tuberculosis complex."
+  },
+  {
+    "id": "tfactivity",
+    "name": "nf-core/tfactivity",
+    "url": "https://corollary-labs.com/pipelines/tfactivity",
+    "summary": "Identifies differentially active transcription factors across biological conditions using expression and chromatin data."
+  },
+  {
+    "id": "troughgraph",
+    "name": "nf-core/troughgraph",
+    "url": "https://corollary-labs.com/pipelines/troughgraph",
+    "summary": "Quantitative assessment of permafrost landscapes and regional thaw levels built using Nextflow."
+  },
+  {
+    "id": "tumourevo",
+    "name": "nf-core/tumourevo",
+    "url": "https://corollary-labs.com/pipelines/tumourevo",
+    "summary": "Models tumour clonal evolution and subclonal architecture from matched tumour-normal whole-genome sequencing data."
+  },
+  {
+    "id": "variantbenchmarking",
+    "name": "nf-core/variantbenchmarking",
+    "url": "https://corollary-labs.com/pipelines/variantbenchmarking",
+    "summary": "Benchmarks germline and somatic small variants, structural variants and copy number alterations against truth sets."
+  },
+  {
+    "id": "variantcatalogue",
+    "name": "nf-core/variantcatalogue",
+    "url": "https://corollary-labs.com/pipelines/variantcatalogue",
+    "summary": "Generates population variant catalogues and allele frequencies from whole genome sequence data."
+  },
+  {
+    "id": "variantprioritization",
+    "name": "nf-core/variantprioritization",
+    "url": "https://corollary-labs.com/pipelines/variantprioritization",
+    "summary": "Functional annotation and clinical interpretation of somatic and germline cancer variants using PCGR and CPSR."
+  },
+  {
+    "id": "viralintegration",
+    "name": "nf-core/viralintegration",
+    "url": "https://corollary-labs.com/pipelines/viralintegration",
+    "summary": "Identifies viral integration sites in host genomes from sequencing reads using a chimeric read alignment strategy."
+  },
+  {
+    "id": "viralmetagenome",
+    "name": "nf-core/viralmetagenome",
+    "url": "https://corollary-labs.com/pipelines/viralmetagenome",
+    "summary": "Reconstructs viral consensus genomes and detects intra-host single-nucleotide variants from metagenomic sequencing data."
+  },
+  {
+    "id": "viralrecon",
+    "name": "nf-core/viralrecon",
+    "url": "https://corollary-labs.com/pipelines/viralrecon",
+    "summary": "Assembly and intra-host variant calling for viral sequencing data from Illumina and Oxford Nanopore platforms."
+  }
+]

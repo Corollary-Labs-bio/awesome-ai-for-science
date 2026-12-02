@@ -1,0 +1,296 @@
+[
+  {
+    "id": "busco",
+    "name": "BUSCO",
+    "url": "https://corollary-labs.com/tools/busco",
+    "summary": "Assesses completeness of genome assemblies, gene sets, and transcriptomes using universal single-copy orthologs."
+  },
+  {
+    "id": "masurca",
+    "name": "MaSuRCA",
+    "url": "https://corollary-labs.com/tools/masurca",
+    "summary": "Assembles genomes from short Illumina reads, alone or combined with long reads, using super-reads."
+  },
+  {
+    "id": "metacat",
+    "name": "MetaCAT",
+    "url": "https://corollary-labs.com/tools/metacat",
+    "summary": "Bins metagenome assemblies into genomes using coverage and composition, and links them with host traits."
+  },
+  {
+    "id": "scims",
+    "name": "SCiMS",
+    "url": "https://corollary-labs.com/tools/scims",
+    "summary": "Infers host chromosomal sex from sparse host reads in metagenomic sequencing data for XY and ZW species."
+  },
+  {
+    "id": "mitochondria-simulator",
+    "name": "mitochondria-simulator",
+    "url": "https://corollary-labs.com/tools/mitochondria-simulator",
+    "summary": "Simulates Illumina or PacBio reads from a mitochondrial genome with chloroplast and nuclear contamination, then assembles them, to find the depth and assembler that recover it."
+  },
+  {
+    "id": "genomad",
+    "name": "geNomad",
+    "url": "https://corollary-labs.com/tools/genomad",
+    "summary": "Identifies plasmids and viruses in sequencing data, predicts proviruses, and assigns viral taxonomy."
+  },
+  {
+    "id": "checkv",
+    "name": "CheckV",
+    "url": "https://corollary-labs.com/tools/checkv",
+    "summary": "A command-line pipeline for assessing the completeness, contamination, and quality of viral genomes from metagenomes."
+  },
+  {
+    "id": "pharokka",
+    "name": "Pharokka",
+    "url": "https://corollary-labs.com/tools/pharokka",
+    "summary": "Rapid, standardised genome annotation pipeline for bacteriophage isolates and metaviromes."
+  },
+  {
+    "id": "bacphlip",
+    "name": "BACPHLIP",
+    "url": "https://corollary-labs.com/tools/bacphlip",
+    "summary": "Predicts whether a bacteriophage genome represents a temperate or virulent lifestyle using conserved protein domains."
+  },
+  {
+    "id": "taxmyphage",
+    "name": "taxmyPHAGE",
+    "url": "https://corollary-labs.com/tools/taxmyphage",
+    "summary": "Classifies complete dsDNA bacteriophage genomes to genus and species following official ICTV guidelines."
+  },
+  {
+    "id": "rdrpcatch",
+    "name": "RdRpCATCH",
+    "url": "https://corollary-labs.com/tools/rdrpcatch",
+    "summary": "Identifies RNA virus RNA-dependent RNA polymerase sequences using aggregated profile hidden Markov models."
+  },
+  {
+    "id": "minced",
+    "name": "MinCED",
+    "url": "https://corollary-labs.com/tools/minced",
+    "summary": "Identifies CRISPR arrays in complete genomes and assembled metagenomic contigs."
+  },
+  {
+    "id": "crisprcasfinder",
+    "name": "CRISPRCasFinder",
+    "url": "https://corollary-labs.com/tools/crisprcasfinder",
+    "summary": "Identifies CRISPR arrays and neighbouring Cas genes in genome sequences for researchers."
+  },
+  {
+    "id": "deepcrispr",
+    "name": "DeepCRISPR",
+    "url": "https://corollary-labs.com/tools/deepcrispr",
+    "summary": "Predicts SpCas9 sgRNA on-target knockout efficacy and off-target cleavage profiles in human genomic sequences."
+  },
+  {
+    "id": "nextflow",
+    "name": "Nextflow",
+    "url": "https://corollary-labs.com/tools/nextflow",
+    "summary": "A workflow system for creating scalable, portable, and reproducible scientific data-analysis pipelines."
+  },
+  {
+    "id": "radar-ct",
+    "name": "RADAR CT",
+    "url": "https://corollary-labs.com/tools/radar-ct",
+    "summary": "Generalist vision-language model that segments 36 anatomical structures and scores 145 findings on abdominal CT."
+  },
+  {
+    "id": "mitomimics",
+    "name": "MitoMimics",
+    "url": "https://corollary-labs.com/tools/mitomimics",
+    "summary": "Simulates mitochondrial movement, fission and fusion in a cell and renders it as synthetic widefield microscopy timelapses with ground-truth masks and tracks."
+  },
+  {
+    "id": "glycodash",
+    "name": "GlycoDash",
+    "url": "https://corollary-labs.com/tools/glycodash",
+    "summary": "Curates LaCyTools, Skyline and SweetSuite glycopeptide data: spectra and analyte curation, total-area normalisation per glycosylation site, derived glycosylation traits and repeatability, exported as xlsx."
+  },
+  {
+    "id": "glycomics-r-pipeline",
+    "name": "Glycomics R Processing Pipeline",
+    "url": "https://corollary-labs.com/tools/glycomics-r-pipeline",
+    "summary": "Curates MALDI-TOF released-glycan data from a MassyTools summary: blank check, spectra and analyte quality cut-offs, per-group pass lists and a renormalised curated workbook with QC figures."
+  },
+  {
+    "id": "ggir",
+    "name": "GGIR",
+    "url": "https://corollary-labs.com/tools/ggir",
+    "summary": "Processes raw wrist and hip accelerometer data into physical activity, sleep, and circadian metrics."
+  },
+  {
+    "id": "rectangle",
+    "name": "Rectangle",
+    "url": "https://corollary-labs.com/tools/rectangle",
+    "summary": "Estimates cell-type proportions in bulk and spatial transcriptomic data using single-cell RNA sequencing references."
+  },
+  {
+    "id": "samtools",
+    "name": "samtools",
+    "url": "https://corollary-labs.com/tools/samtools",
+    "summary": "A command-line toolsuite for reading, writing, sorting, indexing, and viewing SAM, BAM, and CRAM alignment files."
+  },
+  {
+    "id": "bcftools",
+    "name": "bcftools",
+    "url": "https://corollary-labs.com/tools/bcftools",
+    "summary": "A toolkit to call, filter, merge, query, and summarise genetic variants in VCF, gVCF, and BCF2 files."
+  },
+  {
+    "id": "bowtie2",
+    "name": "Bowtie 2",
+    "url": "https://corollary-labs.com/tools/bowtie2",
+    "summary": "Aligns sequencing reads to long reference genomes using memory-efficient FM indexing."
+  },
+  {
+    "id": "bwa",
+    "name": "BWA",
+    "url": "https://corollary-labs.com/tools/bwa",
+    "summary": "A sequence alignment package that maps DNA sequencing reads against large reference genomes using FM-indexing."
+  },
+  {
+    "id": "bedtools",
+    "name": "bedtools",
+    "url": "https://corollary-labs.com/tools/bedtools",
+    "summary": "A command-line suite for intersecting, merging, and analysing genomic intervals across standard bioinformatics formats."
+  },
+  {
+    "id": "macs3",
+    "name": "MACS3",
+    "url": "https://corollary-labs.com/tools/macs3",
+    "summary": "A peak caller identifying enriched genomic regions from bulk and single-cell ChIP-seq, ATAC-seq, and DNA assays."
+  },
+  {
+    "id": "homer",
+    "name": "HOMER",
+    "url": "https://corollary-labs.com/tools/homer",
+    "summary": "Discovers sequence motifs and analyses functional genomics sequencing data such as ChIP-seq and RNA-seq."
+  },
+  {
+    "id": "fastp",
+    "name": "fastp",
+    "url": "https://corollary-labs.com/tools/fastp",
+    "summary": "Quality control and preprocessing software that trims, filters and profiles short-read FASTQ sequencing data in one pass."
+  },
+  {
+    "id": "trimmomatic",
+    "name": "Trimmomatic",
+    "url": "https://corollary-labs.com/tools/trimmomatic",
+    "summary": "A Java tool for trimming sequencing adapters and low-quality bases from single-end and paired-end Illumina NGS reads."
+  },
+  {
+    "id": "featurecounts",
+    "name": "featureCounts",
+    "url": "https://corollary-labs.com/tools/featurecounts",
+    "summary": "Assigns mapped sequencing reads to genomic features such as genes, exons, and promoters for expression analysis."
+  },
+  {
+    "id": "seqkit",
+    "name": "SeqKit",
+    "url": "https://corollary-labs.com/tools/seqkit",
+    "summary": "A cross-platform toolkit for fast inspection, filtering, conversion, and analysis of FASTA and FASTQ files."
+  },
+  {
+    "id": "blast",
+    "name": "BLAST+",
+    "url": "https://corollary-labs.com/tools/blast",
+    "summary": "Finds regions of local similarity and calculates statistical significance across nucleotide and protein sequences."
+  },
+  {
+    "id": "diamond",
+    "name": "DIAMOND",
+    "url": "https://corollary-labs.com/tools/diamond",
+    "summary": "Accelerated sequence aligner for comparing protein and translated DNA sequences against protein databases."
+  },
+  {
+    "id": "mmseqs2",
+    "name": "MMseqs2",
+    "url": "https://corollary-labs.com/tools/mmseqs2",
+    "summary": "Search and cluster massive protein and nucleotide sequence sets across CPUs and GPUs."
+  },
+  {
+    "id": "cd-hit",
+    "name": "CD-HIT",
+    "url": "https://corollary-labs.com/tools/cd-hit",
+    "summary": "Clusters protein and nucleotide sequences by sequence identity to eliminate redundancy."
+  },
+  {
+    "id": "mafft",
+    "name": "MAFFT",
+    "url": "https://corollary-labs.com/tools/mafft",
+    "summary": "A multiple sequence alignment program for amino acid or nucleotide sequences."
+  },
+  {
+    "id": "muscle",
+    "name": "MUSCLE",
+    "url": "https://corollary-labs.com/tools/muscle",
+    "summary": "Generates multiple sequence alignments for proteins and nucleotides, alongside protein structure alignments."
+  },
+  {
+    "id": "fasttree",
+    "name": "FastTree",
+    "url": "https://corollary-labs.com/tools/fasttree",
+    "summary": "Infers approximately-maximum-likelihood phylogenetic trees from large alignments."
+  },
+  {
+    "id": "iqtree",
+    "name": "IQ-TREE",
+    "url": "https://corollary-labs.com/tools/iqtree",
+    "summary": "Infers maximum-likelihood phylogenetic trees with automated model selection and ultrafast branch support."
+  },
+  {
+    "id": "prodigal",
+    "name": "Prodigal",
+    "url": "https://corollary-labs.com/tools/prodigal",
+    "summary": "Protein-coding gene prediction software for bacterial, archaeal, and metagenomic DNA sequences."
+  },
+  {
+    "id": "viennarna",
+    "name": "ViennaRNA (RNAfold)",
+    "url": "https://corollary-labs.com/tools/viennarna",
+    "summary": "Predicts and compares RNA secondary structures and their thermodynamics for computational and molecular biologists."
+  },
+  {
+    "id": "eternafold",
+    "name": "EternaFold",
+    "url": "https://corollary-labs.com/tools/eternafold",
+    "summary": "Predicts RNA secondary structure and base-pair probabilities with parameters fitted to Eterna cloud-lab data."
+  },
+  {
+    "id": "foldseek",
+    "name": "Foldseek",
+    "url": "https://corollary-labs.com/tools/foldseek",
+    "summary": "Finds proteins with a similar 3D structure by searching a chain against a snapshot of the PDB kept on the machine."
+  },
+  {
+    "id": "posebusters",
+    "name": "PoseBusters",
+    "url": "https://corollary-labs.com/tools/posebusters",
+    "summary": "Checks that a docked or generated ligand pose is physically plausible: bond lengths, clashes with the protein, stereochemistry and volume overlap."
+  },
+  {
+    "id": "fpocket",
+    "name": "fpocket",
+    "url": "https://corollary-labs.com/tools/fpocket",
+    "summary": "Finds the pockets of a protein structure where a ligand could bind and scores each one, before any docking."
+  },
+  {
+    "id": "plink",
+    "name": "PLINK",
+    "url": "https://corollary-labs.com/tools/plink",
+    "summary": "A statistical genetics toolset for whole-genome association studies and large-scale population genetic analyses."
+  },
+  {
+    "id": "gcta",
+    "name": "GCTA",
+    "url": "https://corollary-labs.com/tools/gcta",
+    "summary": "Tool for estimating heritability, genetic correlation, and running association tests from genome-wide data."
+  },
+  {
+    "id": "mageck",
+    "name": "MAGeCK",
+    "url": "https://corollary-labs.com/tools/mageck",
+    "summary": "Identifies functionally important genes from genome-scale CRISPR-Cas9 knockout screens using sgRNA read counts."
+  }
+]

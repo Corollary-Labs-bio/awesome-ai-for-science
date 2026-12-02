@@ -1,0 +1,698 @@
+[
+  {
+    "id": "reactome",
+    "name": "Reactome",
+    "url": "https://corollary-labs.com/databases/reactome",
+    "summary": "A curated, peer-reviewed knowledgebase of human biological pathways and molecular reactions for life scientists."
+  },
+  {
+    "id": "dataverse",
+    "name": "Harvard Dataverse",
+    "url": "https://corollary-labs.com/databases/dataverse",
+    "summary": "A multidisciplinary data repository for sharing, preserving, and citing research data regardless of affiliation."
+  },
+  {
+    "id": "zenodo",
+    "name": "Zenodo",
+    "url": "https://corollary-labs.com/databases/zenodo",
+    "summary": "A general-purpose open repository operated by CERN for sharing and preserving research datasets, software and papers."
+  },
+  {
+    "id": "figshare",
+    "name": "Figshare",
+    "url": "https://corollary-labs.com/databases/figshare",
+    "summary": "A research repository hosting institutional deposits, publisher records, and supplementary data behind figures."
+  },
+  {
+    "id": "geo",
+    "name": "Gene Expression Omnibus",
+    "url": "https://corollary-labs.com/databases/geo",
+    "summary": "A public functional genomics archive for gene expression and DNA methylation profiling datasets."
+  },
+  {
+    "id": "dandi",
+    "name": "DANDI Archive",
+    "url": "https://corollary-labs.com/databases/dandi",
+    "summary": "A repository of BRAIN Initiative neurophysiology and neuroimaging data standardised in NWB and BIDS formats."
+  },
+  {
+    "id": "icpsr",
+    "name": "ICPSR",
+    "url": "https://corollary-labs.com/databases/icpsr",
+    "summary": "A repository of social and behavioural science studies, including specialised topical archives."
+  },
+  {
+    "id": "nacda",
+    "name": "NACDA",
+    "url": "https://corollary-labs.com/databases/nacda",
+    "summary": "A repository of longitudinal research data focusing on ageing, retirement, and late-life health."
+  },
+  {
+    "id": "uniprot",
+    "name": "UniProtKB",
+    "url": "https://corollary-labs.com/databases/uniprot",
+    "summary": "A reference database providing curated protein sequences and functional annotations for biological research."
+  },
+  {
+    "id": "pdb",
+    "name": "PDB (RCSB)",
+    "url": "https://corollary-labs.com/databases/pdb",
+    "summary": "A repository of experimentally determined 3D macromolecular structures with tools for search, analysis, and visualization."
+  },
+  {
+    "id": "alphafolddb",
+    "name": "AlphaFold DB",
+    "url": "https://corollary-labs.com/databases/alphafolddb",
+    "summary": "A database by Google DeepMind and EMBL-EBI providing over 200 million pre-computed protein structure predictions."
+  },
+  {
+    "id": "chembl",
+    "name": "ChEMBL",
+    "url": "https://corollary-labs.com/databases/chembl",
+    "summary": "A curated database of bioactive molecules and protein targets for drug discovery and chemogenomics research."
+  },
+  {
+    "id": "europepmc",
+    "name": "Europe PMC",
+    "url": "https://corollary-labs.com/databases/europepmc",
+    "summary": "A life sciences literature repository providing access to millions of full-text articles, citations and preprints."
+  },
+  {
+    "id": "uniref",
+    "name": "UniRef90 / UniRef50",
+    "url": "https://corollary-labs.com/databases/uniref",
+    "summary": "Clustered UniProt protein sequences at 90% and 50% identity, supporting MSA-based folding. (catalogued, not queried live)"
+  },
+  {
+    "id": "esmatlas",
+    "name": "ESM Atlas",
+    "url": "https://corollary-labs.com/databases/esmatlas",
+    "summary": "A database of 59.7 million metagenomic protein structure predictions covering proteins absent from AlphaFold DB."
+  },
+  {
+    "id": "string",
+    "name": "STRING",
+    "url": "https://corollary-labs.com/databases/string",
+    "summary": "Database of known and predicted protein-protein interactions and functional association networks across organisms."
+  },
+  {
+    "id": "cath",
+    "name": "CATH",
+    "url": "https://corollary-labs.com/databases/cath",
+    "summary": "A structural hierarchy classifying protein domains and their evolutionary relationships. (catalogued, not queried live)"
+  },
+  {
+    "id": "pfam",
+    "name": "Pfam",
+    "url": "https://corollary-labs.com/databases/pfam",
+    "summary": "A database of protein families, domains and functional annotations built using profile hidden Markov models. (catalogued, not queried live)"
+  },
+  {
+    "id": "interpro",
+    "name": "InterPro",
+    "url": "https://corollary-labs.com/databases/interpro",
+    "summary": "Integrates predictive signatures from 13 databases to classify protein sequences into families, domains and sites."
+  },
+  {
+    "id": "pdb-ccd",
+    "name": "PDB-CCD",
+    "url": "https://corollary-labs.com/databases/pdb-ccd",
+    "summary": "Reference dictionary defining all residues and small molecule components observed in Protein Data Bank structures. (catalogued, not queried live)"
+  },
+  {
+    "id": "iedb",
+    "name": "IEDB",
+    "url": "https://corollary-labs.com/databases/iedb",
+    "summary": "A database and prediction resource containing 7.45 million B-cell and T-cell immune epitopes for immunology workflows. (catalogued, not queried live)"
+  },
+  {
+    "id": "skempi2",
+    "name": "SKEMPI 2",
+    "url": "https://corollary-labs.com/databases/skempi2",
+    "summary": "A database of protein–protein binding free energy and kinetic changes upon mutation for solved complexes. (catalogued, not queried live)"
+  },
+  {
+    "id": "go",
+    "name": "Gene Ontology",
+    "url": "https://corollary-labs.com/databases/go",
+    "summary": "A standardised functional genomics ontology classifying gene and gene product attributes across species. (catalogued, not queried live)"
+  },
+  {
+    "id": "fireprotdb",
+    "name": "FireProtDB",
+    "url": "https://corollary-labs.com/databases/fireprotdb",
+    "summary": "A curated database of protein stability measurements for single-point mutants to train and test stability models. (catalogued, not queried live)"
+  },
+  {
+    "id": "cellxgene",
+    "name": "CZ CELLxGENE",
+    "url": "https://corollary-labs.com/databases/cellxgene",
+    "summary": "A single-cell platform to explore, download, and analyse standardised human and mouse transcriptomic atlases."
+  },
+  {
+    "id": "bindingdb",
+    "name": "BindingDB",
+    "url": "https://corollary-labs.com/databases/bindingdb",
+    "summary": "A public database of experimentally measured binding affinities between proteins and drug-like small molecules."
+  },
+  {
+    "id": "mgnify-human-gut",
+    "name": "MGnify Human Gut (UHGG)",
+    "url": "https://corollary-labs.com/databases/mgnify-human-gut",
+    "summary": "Metagenome-assembled and isolate genomes from the human gastrointestinal tract, clustered into species representatives with a matching protein catalogue."
+  },
+  {
+    "id": "kegg",
+    "name": "KEGG",
+    "url": "https://corollary-labs.com/databases/kegg",
+    "summary": "Reference pathway maps, modules and orthology groups tying genes to metabolism, signalling and disease."
+  },
+  {
+    "id": "metaboanalyst",
+    "name": "MetaboAnalyst",
+    "url": "https://corollary-labs.com/databases/metaboanalyst",
+    "summary": "A web platform and compound dictionary for metabolomics data processing, statistical analysis, and pathway annotation."
+  },
+  {
+    "id": "metacyc",
+    "name": "MetaCyc",
+    "url": "https://corollary-labs.com/databases/metacyc",
+    "summary": "Curated database of experimentally elucidated metabolic pathways, reactions, and enzymes across all domains of life. (catalogued, not queried live)"
+  },
+  {
+    "id": "eggnog",
+    "name": "eggNOG",
+    "url": "https://corollary-labs.com/databases/eggnog",
+    "summary": "A database providing hierarchical orthologous groups and functional annotations for comparative genomics."
+  },
+  {
+    "id": "niagads",
+    "name": "NIAGADS Open Access",
+    "url": "https://corollary-labs.com/databases/niagads",
+    "summary": "Open-access Alzheimer's disease genetics, variant annotations, and GWAS summary statistics for researchers."
+  },
+  {
+    "id": "flywire",
+    "name": "FlyWire",
+    "url": "https://corollary-labs.com/databases/flywire",
+    "summary": "A whole-brain connectome resource providing proofread neurons, synapses, and annotations for adult Drosophila."
+  },
+  {
+    "id": "adni",
+    "name": "ADNI",
+    "url": "https://corollary-labs.com/databases/adni",
+    "summary": "A longitudinal repository of neuroimaging, biomarker, and clinical data across Alzheimer's disease progression. (catalogued, not queried live)"
+  },
+  {
+    "id": "ensembl",
+    "name": "Ensembl",
+    "url": "https://corollary-labs.com/databases/ensembl",
+    "summary": "A centralised genome browser and database providing automated annotation for human and other vertebrate genomes."
+  },
+  {
+    "id": "ucsc",
+    "name": "UCSC Genome Browser",
+    "url": "https://corollary-labs.com/databases/ucsc",
+    "summary": "A web-based graphical viewer and tool suite for exploring reference genomes and aligned biological annotation tracks."
+  },
+  {
+    "id": "clinvar",
+    "name": "ClinVar",
+    "url": "https://corollary-labs.com/databases/clinvar",
+    "summary": "A public archive of human genomic variants and their clinical significance assertions across diseases and drug responses."
+  },
+  {
+    "id": "dbsnp",
+    "name": "dbSNP",
+    "url": "https://corollary-labs.com/databases/dbsnp",
+    "summary": "A public repository of human single nucleotide variations and short genetic variants for biomedical research."
+  },
+  {
+    "id": "gnomad",
+    "name": "gnomAD",
+    "url": "https://corollary-labs.com/databases/gnomad",
+    "summary": "Population allele frequencies and gene constraint scores derived from exomes and genomes."
+  },
+  {
+    "id": "gwas-catalog",
+    "name": "GWAS Catalog",
+    "url": "https://corollary-labs.com/databases/gwas-catalog",
+    "summary": "A curated database of human genome-wide association studies and variant–trait associations for biomedical research."
+  },
+  {
+    "id": "opentargets",
+    "name": "Open Targets Platform",
+    "url": "https://corollary-labs.com/databases/opentargets",
+    "summary": "A genomics database providing target–disease association evidence, drug mechanisms, and fine-mapped credible sets."
+  },
+  {
+    "id": "gtex",
+    "name": "GTEx",
+    "url": "https://corollary-labs.com/databases/gtex",
+    "summary": "A genomics database providing gene expression data and single-tissue eQTLs across 54 human tissues."
+  },
+  {
+    "id": "encode",
+    "name": "ENCODE",
+    "url": "https://corollary-labs.com/databases/encode",
+    "summary": "A functional genomics database cataloguing regulatory elements, transcription and chromatin states in human and mouse."
+  },
+  {
+    "id": "regulomedb",
+    "name": "RegulomeDB",
+    "url": "https://corollary-labs.com/databases/regulomedb",
+    "summary": "A genomics resource providing regulatory evidence and prioritisation scores for non-coding variants."
+  },
+  {
+    "id": "jaspar",
+    "name": "JASPAR",
+    "url": "https://corollary-labs.com/databases/jaspar",
+    "summary": "A curated database of non-redundant transcription factor binding profiles across eukaryotic taxa."
+  },
+  {
+    "id": "remap",
+    "name": "ReMap 2022",
+    "url": "https://corollary-labs.com/databases/remap",
+    "summary": "A catalogue of regulatory regions derived from integrated public ChIP-seq data across four model organisms."
+  },
+  {
+    "id": "cbioportal",
+    "name": "cBioPortal",
+    "url": "https://corollary-labs.com/databases/cbioportal",
+    "summary": "A cancer genomics database providing mutation, copy number, expression, and clinical data from public studies."
+  },
+  {
+    "id": "emdb",
+    "name": "EMDB",
+    "url": "https://corollary-labs.com/databases/emdb",
+    "summary": "A public repository of cryo-EM density maps and tomograms of macromolecular complexes and subcellular structures."
+  },
+  {
+    "id": "pride",
+    "name": "PRIDE Archive",
+    "url": "https://corollary-labs.com/databases/pride",
+    "summary": "A repository of mass-spectrometry proteomics projects and their associated files."
+  },
+  {
+    "id": "metabolights",
+    "name": "MetaboLights",
+    "url": "https://corollary-labs.com/databases/metabolights",
+    "summary": "A repository and reference database for cross-species, cross-platform metabolomics experiments and metabolite data."
+  },
+  {
+    "id": "hpa",
+    "name": "Human Protein Atlas",
+    "url": "https://corollary-labs.com/databases/hpa",
+    "summary": "A Swedish open-access resource mapping spatial protein and RNA expression across human tissues, cells, and organs."
+  },
+  {
+    "id": "gprofiler",
+    "name": "g:Profiler",
+    "url": "https://corollary-labs.com/databases/gprofiler",
+    "summary": "A web server for functional enrichment analysis and gene identifier conversion across biological databases."
+  },
+  {
+    "id": "gtopdb",
+    "name": "Guide to PHARMACOLOGY",
+    "url": "https://corollary-labs.com/databases/gtopdb",
+    "summary": "An expert-curated database of pharmacological targets, ligands, and their quantitative interactions."
+  },
+  {
+    "id": "mpd",
+    "name": "Mouse Phenome Database",
+    "url": "https://corollary-labs.com/databases/mpd",
+    "summary": "A database of strain-level phenotype and genotype measurements across diverse laboratory mouse populations."
+  },
+  {
+    "id": "pbdb",
+    "name": "Paleobiology Database",
+    "url": "https://corollary-labs.com/databases/pbdb",
+    "summary": "A scientific database of fossil occurrences, taxa, and collections with geographic and stratigraphic context."
+  },
+  {
+    "id": "worms",
+    "name": "WoRMS",
+    "url": "https://corollary-labs.com/databases/worms",
+    "summary": "Authoritative register and classification of marine species names, synonyms, and distributions."
+  },
+  {
+    "id": "blast",
+    "name": "NCBI BLAST",
+    "url": "https://corollary-labs.com/databases/blast",
+    "summary": "NCBI BLAST finds regions of local similarity between biological sequences to infer functional and evolutionary links."
+  },
+  {
+    "id": "ncbi",
+    "name": "NCBI (E-utilities and Datasets)",
+    "url": "https://corollary-labs.com/databases/ncbi",
+    "summary": "Programmatic access to NCBI biomedical, genomic, sequence, and literature databases via APIs."
+  },
+  {
+    "id": "ena",
+    "name": "European Nucleotide Archive",
+    "url": "https://corollary-labs.com/databases/ena",
+    "summary": "EMBL-EBI's repository of raw sequencing reads, genome assemblies, and annotated nucleotide sequences."
+  },
+  {
+    "id": "arrayexpress",
+    "name": "ArrayExpress",
+    "url": "https://corollary-labs.com/databases/arrayexpress",
+    "summary": "A repository of functional genomics experiments, including microarray and sequencing studies, hosted by EMBL-EBI."
+  },
+  {
+    "id": "civic",
+    "name": "CIViC",
+    "url": "https://corollary-labs.com/databases/civic",
+    "summary": "An open, community-curated knowledgebase documenting the clinical relevance of cancer variants."
+  },
+  {
+    "id": "openfda",
+    "name": "openFDA",
+    "url": "https://corollary-labs.com/databases/openfda",
+    "summary": "An open-access platform providing indexed US Food and Drug Administration datasets and APIs for researchers."
+  },
+  {
+    "id": "pgs-catalog",
+    "name": "PGS Catalog",
+    "url": "https://corollary-labs.com/databases/pgs-catalog",
+    "summary": "An open database of published polygenic scores and evaluation metadata for genomic research."
+  },
+  {
+    "id": "sigcom-lincs",
+    "name": "SigCom LINCS",
+    "url": "https://corollary-labs.com/databases/sigcom-lincs",
+    "summary": "A search platform for LINCS L1000 gene-expression signatures of chemical and genetic perturbations."
+  },
+  {
+    "id": "chebi",
+    "name": "ChEBI",
+    "url": "https://corollary-labs.com/databases/chebi",
+    "summary": "Chemical Entities of Biological Interest: EMBL-EBI's curated dictionary of small molecules, with structures, roles and an ontology of chemical classes."
+  },
+  {
+    "id": "unichem",
+    "name": "UniChem",
+    "url": "https://corollary-labs.com/databases/unichem",
+    "summary": "EMBL-EBI's cross-reference service for chemical structures: one compound's identifiers across ChEMBL, PubChem, DrugBank, SureChEMBL patents and dozens of other sources."
+  },
+  {
+    "id": "quickgo",
+    "name": "QuickGO",
+    "url": "https://corollary-labs.com/databases/quickgo",
+    "summary": "EMBL-EBI's browser and API for the Gene Ontology and its annotations: which biological processes, functions and locations each gene product is annotated with, and on what evidence."
+  },
+  {
+    "id": "monarch",
+    "name": "Monarch Initiative",
+    "url": "https://corollary-labs.com/databases/monarch",
+    "summary": "A knowledge graph linking genes, diseases and phenotypes across species, built from HPO annotations, ClinGen, Orphanet, model-organism databases and more."
+  },
+  {
+    "id": "orphanet",
+    "name": "Orphanet",
+    "url": "https://corollary-labs.com/databases/orphanet",
+    "summary": "The European reference resource on rare diseases: ORPHAcodes, cross-references to OMIM, ICD and MONDO, phenotypes with frequencies and epidemiology, served through Orphadata."
+  },
+  {
+    "id": "clingen",
+    "name": "ClinGen",
+    "url": "https://corollary-labs.com/databases/clingen",
+    "summary": "The Clinical Genome Resource: expert-panel curation of gene–disease validity, dosage sensitivity and clinical actionability."
+  },
+  {
+    "id": "medlineplus",
+    "name": "MedlinePlus Genetics",
+    "url": "https://corollary-labs.com/databases/medlineplus",
+    "summary": "The U.S. National Library of Medicine's plain-language summaries of genes, chromosomes and genetic conditions."
+  },
+  {
+    "id": "clinpgx",
+    "name": "ClinPGx (PharmGKB)",
+    "url": "https://corollary-labs.com/databases/clinpgx",
+    "summary": "The pharmacogenomics knowledgebase formerly called PharmGKB: how genetic variation affects drug response, with clinical annotations, drug-label annotations and dosing guidelines."
+  },
+  {
+    "id": "cpic",
+    "name": "CPIC",
+    "url": "https://corollary-labs.com/databases/cpic",
+    "summary": "The Clinical Pharmacogenetics Implementation Consortium's gene–drug guidelines, with their evidence levels and phenotype-specific recommendations."
+  },
+  {
+    "id": "dailymed",
+    "name": "DailyMed",
+    "url": "https://corollary-labs.com/databases/dailymed",
+    "summary": "The U.S. National Library of Medicine's archive of FDA drug labels in structured product labelling format, with their version history."
+  },
+  {
+    "id": "rxnorm",
+    "name": "RxNorm (RxNav)",
+    "url": "https://corollary-labs.com/databases/rxnorm",
+    "summary": "The National Library of Medicine's normalised names and codes for clinical drugs, linking ingredients, strengths, dose forms and brands, with drug classes."
+  },
+  {
+    "id": "hgnc",
+    "name": "HGNC",
+    "url": "https://corollary-labs.com/databases/hgnc",
+    "summary": "The HUGO Gene Nomenclature Committee's approved human gene symbols and names, with previous symbols, aliases and cross-references."
+  },
+  {
+    "id": "mygene",
+    "name": "MyGene.info",
+    "url": "https://corollary-labs.com/databases/mygene",
+    "summary": "A gene annotation service that aggregates NCBI, Ensembl, UniProt, Reactome and other sources behind one query interface."
+  },
+  {
+    "id": "myvariant",
+    "name": "MyVariant.info",
+    "url": "https://corollary-labs.com/databases/myvariant",
+    "summary": "A variant annotation service that aggregates dbSNP, ClinVar, gnomAD, CIViC, snpEff and other sources by HGVS identifier."
+  },
+  {
+    "id": "rnacentral",
+    "name": "RNAcentral",
+    "url": "https://corollary-labs.com/databases/rnacentral",
+    "summary": "A unified catalogue of non-coding RNA sequences — microRNAs, lncRNAs, rRNAs, tRNAs and more — integrating expert databases under one identifier."
+  },
+  {
+    "id": "gdc",
+    "name": "NCI Genomic Data Commons",
+    "url": "https://corollary-labs.com/databases/gdc",
+    "summary": "The U.S. National Cancer Institute's cancer genomics repository — TCGA, TARGET, CPTAC and other programmes — with harmonised mutations, expression and clinical data; the open-access tier."
+  },
+  {
+    "id": "idc",
+    "name": "NCI Imaging Data Commons",
+    "url": "https://corollary-labs.com/databases/idc",
+    "summary": "The National Cancer Institute's collections of public cancer imaging — radiology and digital pathology in DICOM — with per-series licences."
+  },
+  {
+    "id": "human-cell-atlas",
+    "name": "Human Cell Atlas",
+    "url": "https://corollary-labs.com/databases/human-cell-atlas",
+    "summary": "The Human Cell Atlas data portal: single-cell projects with their donors, specimens, protocols and files."
+  },
+  {
+    "id": "mgi",
+    "name": "Mouse Genome Informatics (MouseMine)",
+    "url": "https://corollary-labs.com/databases/mgi",
+    "summary": "The Jackson Laboratory's mouse genome resource — genes, alleles, strains, phenotypes and disease models — queried through MouseMine."
+  },
+  {
+    "id": "rummageo",
+    "name": "RummaGEO",
+    "url": "https://corollary-labs.com/databases/rummageo",
+    "summary": "Gene signatures computed from the sample-group contrasts of public GEO RNA-seq studies, searchable by term and by enrichment of a gene list."
+  },
+  {
+    "id": "lapis",
+    "name": "LAPIS (open SARS-CoV-2 data)",
+    "url": "https://corollary-labs.com/databases/lapis",
+    "summary": "Aggregated queries over SARS-CoV-2 genome sequences and metadata from open INSDC data: lineages by place and time, mutations and counts."
+  },
+  {
+    "id": "open-food-facts",
+    "name": "Open Food Facts",
+    "url": "https://corollary-labs.com/databases/open-food-facts",
+    "summary": "A collaborative database of packaged food products: ingredients, nutrition facts, additives, allergens and processing level."
+  },
+  {
+    "id": "gbif",
+    "name": "GBIF",
+    "url": "https://corollary-labs.com/databases/gbif",
+    "summary": "The Global Biodiversity Information Facility: species names and occurrence records published by institutions and citizen-science networks worldwide."
+  },
+  {
+    "id": "idigbio",
+    "name": "iDigBio",
+    "url": "https://corollary-labs.com/databases/idigbio",
+    "summary": "Digitised natural-history specimen records from museum and herbarium collections."
+  },
+  {
+    "id": "itis",
+    "name": "ITIS",
+    "url": "https://corollary-labs.com/databases/itis",
+    "summary": "The Integrated Taxonomic Information System: authoritative scientific names, common names and classification for plants, animals, fungi and microbes."
+  },
+  {
+    "id": "biorxiv",
+    "name": "bioRxiv and medRxiv",
+    "url": "https://corollary-labs.com/databases/biorxiv",
+    "summary": "The life-science and health-science preprint servers: metadata, versions, licences and which preprints went on to journal publication."
+  },
+  {
+    "id": "opencitations",
+    "name": "OpenCitations",
+    "url": "https://corollary-labs.com/databases/opencitations",
+    "summary": "An open index of citations between scholarly works, with bibliographic metadata, identified by DOI."
+  },
+  {
+    "id": "doaj",
+    "name": "Directory of Open Access Journals",
+    "url": "https://corollary-labs.com/databases/doaj",
+    "summary": "A curated index of open-access journals and their articles, recording each journal's licence, fees and review process."
+  },
+  {
+    "id": "nih-reporter",
+    "name": "NIH RePORTER",
+    "url": "https://corollary-labs.com/databases/nih-reporter",
+    "summary": "The U.S. National Institutes of Health's database of funded research projects, their investigators, budgets and resulting publications."
+  },
+  {
+    "id": "inspire-hep",
+    "name": "INSPIRE-HEP",
+    "url": "https://corollary-labs.com/databases/inspire-hep",
+    "summary": "The high-energy physics literature database: papers, citations, authors, institutions and experiments."
+  },
+  {
+    "id": "bioregistry",
+    "name": "Bioregistry",
+    "url": "https://corollary-labs.com/databases/bioregistry",
+    "summary": "A registry of identifier prefixes in the life sciences: what each prefix means, its pattern, and where its identifiers resolve."
+  },
+  {
+    "id": "wikidata",
+    "name": "Wikidata",
+    "url": "https://corollary-labs.com/databases/wikidata",
+    "summary": "Wikimedia's open knowledge graph, queried with SPARQL — cross-domain facts and mappings between identifiers such as Entrez, Ensembl, UniProt, InChIKey and PubMed."
+  },
+  {
+    "id": "cod",
+    "name": "Crystallography Open Database",
+    "url": "https://corollary-labs.com/databases/cod",
+    "summary": "An open collection of crystal structures of organic, inorganic, metal-organic compounds and minerals, as CIF files."
+  },
+  {
+    "id": "nasa-exoplanet-archive",
+    "name": "NASA Exoplanet Archive",
+    "url": "https://corollary-labs.com/databases/nasa-exoplanet-archive",
+    "summary": "NASA's catalogue of confirmed exoplanets and their host stars, with published orbital and physical parameters, queried in ADQL."
+  },
+  {
+    "id": "jpl-ssd",
+    "name": "JPL Solar System Dynamics and Horizons",
+    "url": "https://corollary-labs.com/databases/jpl-ssd",
+    "summary": "NASA JPL's orbits, physical data, close approaches and ephemerides for planets, moons, asteroids and comets."
+  },
+  {
+    "id": "sdss",
+    "name": "Sloan Digital Sky Survey",
+    "url": "https://corollary-labs.com/databases/sdss",
+    "summary": "Imaging and spectroscopy of stars, galaxies and quasars from the Sloan Digital Sky Survey, queried in SQL through SkyServer."
+  },
+  {
+    "id": "pdg",
+    "name": "Particle Data Group",
+    "url": "https://corollary-labs.com/databases/pdg",
+    "summary": "The Review of Particle Physics in machine-readable form: masses, widths, lifetimes and decay properties of particles."
+  },
+  {
+    "id": "noaa-swpc",
+    "name": "NOAA Space Weather Prediction Center",
+    "url": "https://corollary-labs.com/databases/noaa-swpc",
+    "summary": "Real-time and recent space-weather data: the planetary K-index, solar X-ray flux and related products."
+  },
+  {
+    "id": "noaa-nws",
+    "name": "U.S. National Weather Service",
+    "url": "https://corollary-labs.com/databases/noaa-nws",
+    "summary": "Forecasts, station observations and active alerts for the United States."
+  },
+  {
+    "id": "noaa-ncei",
+    "name": "NOAA NCEI climate data",
+    "url": "https://corollary-labs.com/databases/noaa-ncei",
+    "summary": "NOAA's archive of station climate records, including the GHCN daily and monthly summaries of temperature and precipitation."
+  },
+  {
+    "id": "usgs-earthquakes",
+    "name": "USGS earthquake catalogue",
+    "url": "https://corollary-labs.com/databases/usgs-earthquakes",
+    "summary": "The U.S. Geological Survey's worldwide earthquake catalogue: origin times, locations, depths and magnitudes."
+  },
+  {
+    "id": "usgs-water",
+    "name": "USGS Water Data",
+    "url": "https://corollary-labs.com/databases/usgs-water",
+    "summary": "The U.S. Geological Survey's measurements of streamflow, gage height, groundwater and water temperature at monitoring locations across the United States."
+  },
+  {
+    "id": "water-quality-portal",
+    "name": "Water Quality Portal",
+    "url": "https://corollary-labs.com/databases/water-quality-portal",
+    "summary": "Water-quality samples and monitoring stations from USGS, EPA and hundreds of state, federal, tribal and local agencies."
+  },
+  {
+    "id": "openstreetmap",
+    "name": "OpenStreetMap",
+    "url": "https://corollary-labs.com/databases/openstreetmap",
+    "summary": "The open map of the world — roads, buildings, land use and points of interest — queried through the Overpass API."
+  },
+  {
+    "id": "world-bank",
+    "name": "World Bank Open Data",
+    "url": "https://corollary-labs.com/databases/world-bank",
+    "summary": "The World Bank's development indicators by country and year: population, health, education, economy and environment."
+  },
+  {
+    "id": "eurostat",
+    "name": "Eurostat",
+    "url": "https://corollary-labs.com/databases/eurostat",
+    "summary": "The statistical office of the European Union: demography, health, economy, environment and trade for EU countries and regions."
+  },
+  {
+    "id": "ecb",
+    "name": "European Central Bank Data Portal",
+    "url": "https://corollary-labs.com/databases/ecb",
+    "summary": "Euro-area monetary and financial statistics from the ECB: exchange rates, interest rates, money and banking."
+  },
+  {
+    "id": "oecd",
+    "name": "OECD Data Explorer",
+    "url": "https://corollary-labs.com/databases/oecd",
+    "summary": "The OECD's statistics on economies, labour, health, education and environment across member and partner countries."
+  },
+  {
+    "id": "treasury-fiscal-data",
+    "name": "U.S. Treasury Fiscal Data",
+    "url": "https://corollary-labs.com/databases/treasury-fiscal-data",
+    "summary": "The U.S. Treasury's data on federal debt, receipts, outlays, interest rates and exchange rates."
+  },
+  {
+    "id": "sec-edgar",
+    "name": "SEC EDGAR",
+    "url": "https://corollary-labs.com/databases/sec-edgar",
+    "summary": "The U.S. Securities and Exchange Commission's company filings and the XBRL financial data extracted from them."
+  },
+  {
+    "id": "our-world-in-data",
+    "name": "Our World in Data",
+    "url": "https://corollary-labs.com/databases/our-world-in-data",
+    "summary": "The data behind Our World in Data's charts on health, population, energy, environment and development, with sources for each."
+  },
+  {
+    "id": "dbnomics",
+    "name": "DBnomics",
+    "url": "https://corollary-labs.com/databases/dbnomics",
+    "summary": "An aggregator of economic series from national and international statistical providers — IMF, ILO, BIS, Eurostat, INSEE and more — in one API."
+  }
+]

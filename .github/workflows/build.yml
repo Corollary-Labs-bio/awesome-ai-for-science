@@ -1,0 +1,37 @@
+name: Rebuild the list
+
+on:
+  schedule:
+    - cron: "17 5 * * 1" # Mondays, 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/build.py
+      - name: Commit what changed
+        run: |
+          # The date line changes on every run; commit only when an entry did.
+          if git diff --quiet -- data; then
+            echo "Catalogue unchanged."
+            git checkout -- .
+            exit 0
+          fi
+          git config user.name "Corollary Agent"
+          git config user.email "agent@corollary-labs.com"
+          git add -A
+          git commit -m "Rebuild from the catalogue"
+          git push
