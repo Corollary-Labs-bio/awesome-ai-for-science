@@ -96,6 +96,18 @@
     "summary": "Generalist vision-language model that segments 36 anatomical structures and scores 145 findings on abdominal CT."
   },
   {
+    "id": "neurosynth",
+    "name": "Neurosynth with NiMARE",
+    "url": "https://corollary-labs.com/tools/neurosynth",
+    "summary": "Computes a brain map for a term, or the coactivation map of a brain location, from the peak coordinates of 14,371 published fMRI studies."
+  },
+  {
+    "id": "neuroquery",
+    "name": "NeuroQuery",
+    "url": "https://corollary-labs.com/tools/neuroquery",
+    "summary": "Predicts, from any text, where in the brain the fMRI literature reports activation, with the words and papers the prediction rests on."
+  },
+  {
     "id": "mitomimics",
     "name": "MitoMimics",
     "url": "https://corollary-labs.com/tools/mitomimics",

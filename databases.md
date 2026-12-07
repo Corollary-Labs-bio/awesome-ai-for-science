@@ -1,6 +1,6 @@
-# 116 scientific databases
+# 117 scientific databases
 
-Public scientific databases in the catalogue. Corollary's research agent queries 106 of them live, with no API key of your own; each page says what the database holds and whether it can be queried.
+Public scientific databases in the catalogue. Corollary's research agent queries 107 of them live, with no API key of your own; each page says what the database holds and whether it can be queried.
 
 | Database | What it is |
 |---|---|
@@ -37,6 +37,7 @@ Public scientific databases in the catalogue. Corollary's research agent queries
 | [**eggNOG**](https://corollary-labs.com/databases/eggnog) | A database providing hierarchical orthologous groups and functional annotations for comparative genomics. |
 | [**NIAGADS Open Access**](https://corollary-labs.com/databases/niagads) | Open-access Alzheimer's disease genetics, variant annotations, and GWAS summary statistics for researchers. |
 | [**FlyWire**](https://corollary-labs.com/databases/flywire) | A whole-brain connectome resource providing proofread neurons, synapses, and annotations for adult Drosophila. |
+| [**NeuroVault**](https://corollary-labs.com/databases/neurovault) | The statistical brain maps researchers uploaded with their papers, read by collection or map number and opened in the slice viewer. Public collections only, CC0. NeuroVault's API has no search, so the number comes from the paper's own link. |
 | [**ADNI**](https://corollary-labs.com/databases/adni) | A longitudinal repository of neuroimaging, biomarker, and clinical data across Alzheimer's disease progression. (catalogued, not queried live) |
 | [**Ensembl**](https://corollary-labs.com/databases/ensembl) | A centralised genome browser and database providing automated annotation for human and other vertebrate genomes. |
 | [**UCSC Genome Browser**](https://corollary-labs.com/databases/ucsc) | A web-based graphical viewer and tool suite for exploring reference genomes and aligned biological annotation tracks. |

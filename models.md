@@ -1,6 +1,6 @@
-# All 404 models, A–Z
+# All 409 models, A–Z
 
-Every open scientific AI model in the catalogue. ▶ marks the 215 that run online on Corollary, from the model's page or through the research agent, with no GPU and nothing to install. The same table as data: [`data/models.csv`](data/models.csv), [`data/models.json`](data/models.json).
+Every open scientific AI model in the catalogue. ▶ marks the 217 that run online on Corollary, from the model's page or through the research agent, with no GPU and nothing to install. The same table as data: [`data/models.csv`](data/models.csv), [`data/models.json`](data/models.json).
 
 | Model | By | What it does | Licence | Commercial use | Runs online |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@ Every open scientific AI model in the catalogue. ▶ marks the 215 that run onli
 | [**AIFS Single 1.0**](https://corollary-labs.com/models/ecmwf-aifs-single-1-0) | ECMWF | A data-driven weather forecasting model by ECMWF for deterministic global predictions. | CC BY 4.0 | ✅ Permitted | ▶ |
 | [**AIFS Single 1.1**](https://corollary-labs.com/models/ecmwf-aifs-single-1-1) | ECMWF | A data-driven medium-range weather forecasting model producing 6-hour interval atmospheric and surface predictions. | CC BY 4.0 | ✅ Permitted | ▶ |
 | [**AIFS Single 2.0**](https://corollary-labs.com/models/ecmwf-aifs-single-2-0) | ECMWF | A data-driven medium-range weather model by ECMWF providing deterministic 15-day global atmospheric and wave forecasts. | CC BY 4.0 | ✅ Permitted | ▶ |
+| [**aifs-subs-0.1**](https://corollary-labs.com/models/ecmwf/aifs-subs-0.1) | ecmwf | The AIFS is ECMWF's Artificial Intelligence Forecasting System. | — | — |  |
 | [**AIMNet2 (B97-3c, 2025)**](https://corollary-labs.com/models/isayevlab-aimnet2-2025) | isayevlab | A neural network interatomic potential calculating molecular energies, forces, and charges at the B97-3c level. | See model card | ⚠️ Check the licence | ▶ |
 | [**AIMNet2 ωB97M-D3**](https://corollary-labs.com/models/isayevlab-aimnet2-wb97m-d3) | isayevlab | Neural network interatomic potential trained at the ωB97M-D3 level of theory for fast molecular simulations. | See model card | ⚠️ Check the licence | ▶ |
 | [**AIMNet2-NSE**](https://corollary-labs.com/models/isayevlab-aimnet2-nse) | isayevlab | A neural network interatomic potential for open-shell chemistry, radicals and non-singlet molecular states. | See model card | ⚠️ Check the licence | ▶ |
@@ -107,6 +108,7 @@ Every open scientific AI model in the catalogue. ▶ marks the 215 that run onli
 | [**DoctoModernBERT-fr-base**](https://corollary-labs.com/models/doctolib-lab-doctomodernbert-fr-base) | doctolib-lab | A 149M-parameter French biomedical encoder with an 8,192-token context window for clinical NLP and token classification. | See model card | ⚠️ Check the licence | ▶ |
 | [**DoctorAgent-RL**](https://corollary-labs.com/models/Jarvis1111/DoctorAgent-RL) | Jarvis1111 | A reinforcement-learning multi-agent model for research on simulated doctor and patient dialogue. | — | — |  |
 | [**DPLM-2**](https://corollary-labs.com/models/dplm-2) | Nanjing University / ByteDance | Generates protein sequences and structures simultaneously using a unified diffusion process. | Apache-2.0 | ✅ Permitted |  |
+| [**DynaCell**](https://corollary-labs.com/models/biohub/DynaCell) | biohub | DynaCell combines AI models, evaluations, and analysis pipelines for phenotyping living cells and tissues at single-cell resolution. Its distinguishing objective is temporal consistency of predictions across live-cell images. | — | — |  |
 | [**Enformer**](https://corollary-labs.com/models/enformer) | DeepMind | Predicts gene expression and regulatory tracks across long genomic windows to assess variant effects. | Apache-2.0 | ✅ Permitted | ▶ |
 | [**Equiformer v3**](https://corollary-labs.com/models/mirror-physics/equiformer_v3) | mirror-physics | An SE(3)-equivariant graph transformer predicting energies and forces for molecules and crystalline materials. | — | — |  |
 | [**ESM-IF1**](https://corollary-labs.com/models/esm-if1) | Meta FAIR | Generates protein sequences for specified backbone structures using ESM2 language model representations. | MIT | ✅ Permitted | ▶ |
@@ -126,6 +128,8 @@ Every open scientific AI model in the catalogue. ▶ marks the 215 that run onli
 | [**ESMFold2-Experimental**](https://corollary-labs.com/models/biohub-esmfold2-experimental) | biohub | Predicts all-atom protein structures and confidence metrics from sequences for experimental evaluation. | See model card | ⚠️ Check the licence | ▶ |
 | [**ESMFold2-Experimental-Fast**](https://corollary-labs.com/models/biohub-esmfold2-experimental-fast) | biohub | A fast, experimental protein structure prediction model generating all-atom coordinates from amino acid sequences. | See model card | ⚠️ Check the licence | ▶ |
 | [**ESMFold2-Fast**](https://corollary-labs.com/models/biohub-esmfold2-fast) | biohub | Predicts all-atom 3D protein structures rapidly from single amino acid sequences for high-throughput screening. | See model card | ⚠️ Check the licence | ▶ |
+| [**ESMFold2.1**](https://corollary-labs.com/models/esmfold2-1) | Biohub | Fold a protein from its sequence, with confidence scores retrained to stop overrating disordered regions. | MIT | ✅ Permitted | ▶ |
+| [**ESMFold2.1-Fast**](https://corollary-labs.com/models/esmfold2-1-fast) | Biohub | The speed-tuned, single-sequence ESMFold2.1: fold a protein from its sequence, with the retrained confidence scores. | MIT | ✅ Permitted | ▶ |
 | [**ether0**](https://corollary-labs.com/models/futurehouse-ether0) | futurehouse | A 24-billion parameter language model that reasons in English to design and modify molecular structures as SMILES. | See model card | ⚠️ Check the licence | ▶ |
 | [**eva-rna**](https://corollary-labs.com/models/ScientaLab/eva-rna) | ScientaLab | A transformer foundation model generating sample- and gene-level embeddings from human and mouse transcriptomic profiles. | — | — |  |
 | [**Evo 2**](https://corollary-labs.com/models/evo2) | Arc Institute / Stanford | A genome-scale foundation model for nucleotide sequence generation, variant effect scoring, and genome modelling. | Apache-2.0 | ⚠️ Check the licence | ▶ |
@@ -152,6 +156,7 @@ Every open scientific AI model in the catalogue. ▶ marks the 215 that run onli
 | [**gpt-oss-120b-Guardpoint**](https://corollary-labs.com/models/ValiantLabs/gpt-oss-120b-Guardpoint) | ValiantLabs | A language model adapted to medical text, published by ValiantLabs for research. | — | — |  |
 | [**gpt-oss-20b-Guardpoint**](https://corollary-labs.com/models/ValiantLabs/gpt-oss-20b-Guardpoint) | ValiantLabs | A 20-billion parameter language model fine-tuned for structured clinical and medical reasoning. | — | — |  |
 | [**gpt2 zinc 87m**](https://corollary-labs.com/models/entropy-gpt2-zinc-87m) | entropy | An 87-million-parameter autoregressive language model for generating druglike SMILES strings and molecular embeddings. | MIT | ✅ Permitted | ▶ |
+| [**granite-chem**](https://corollary-labs.com/models/ibm-research/granite-chem) | ibm-research | GraniteChem is an 8B chemistry language model post-trained from ibm-granite/granite-3.3-8b-base. | — | — |  |
 | [**GROMACS**](https://corollary-labs.com/models/gromacs) | GROMACS consortium | Performs molecular dynamics simulations of large biomolecular systems and membrane proteins. | LGPL-2.1 | ✅ Permitted |  |
 | [**GROVER**](https://corollary-labs.com/models/grover) | Tsinghua University | A molecular graph transformer predicting ADMET endpoints from small-molecule SMILES strings. | MIT | ✅ Permitted |  |
 | [**HEST Tissue Segmentation**](https://corollary-labs.com/models/MahmoodLab/hest-tissue-seg) | MahmoodLab | Segments tissue from background in H&E and IHC histology images for spatial transcriptomics and slide processing. | — | — |  |

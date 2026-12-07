@@ -4,7 +4,7 @@ Open AI models for biology, chemistry and the physical sciences: what each one d
 
 This is the public catalogue behind [Corollary](https://corollary-labs.com/?utm_source=github&utm_medium=awesome-list), an AI research agent for scientific discovery, as a list you can read, search and fork. It is rebuilt from the catalogue every week, so it does not drift.
 
-**404** models (215 run online) · **49** bioinformatics programs · **116** databases (106 queried live) · **143** nf-core pipelines · **255** datasets · updated 2026-12-03
+**409** models (217 run online) · **51** bioinformatics programs · **117** databases (107 queried live) · **143** nf-core pipelines · **255** datasets · updated 2026-12-07
 
 ## How to read it
 
@@ -36,10 +36,10 @@ This is the public catalogue behind [Corollary](https://corollary-labs.com/?utm_
 
 **The full lists**
 
-- [All 404 models, A–Z](models.md), including the ones listed for reference
+- [All 409 models, A–Z](models.md), including the ones listed for reference
 - [Which models allow commercial use?](commercial-use.md)
-- [49 bioinformatics programs](programs.md)
-- [116 scientific databases](databases.md)
+- [51 bioinformatics programs](programs.md)
+- [117 scientific databases](databases.md)
 - [143 nf-core pipelines](pipelines.md)
 - [255 datasets](datasets.md)
 - [The same thing as data](#as-data): CSV and JSON
@@ -48,7 +48,7 @@ This is the public catalogue behind [Corollary](https://corollary-labs.com/?utm_
 
 ### Protein structure prediction
 
-12 run online; 11 more are listed for reference on the comparison page.
+14 run online; 11 more are listed for reference on the comparison page.
 
 | Model | By | What it does | Licence | Commercial use |
 |---|---|---|---|---|
@@ -61,11 +61,13 @@ This is the public catalogue behind [Corollary](https://corollary-labs.com/?utm_
 | [**ESMFold2-Experimental**](https://corollary-labs.com/models/biohub-esmfold2-experimental) | biohub | Predicts all-atom protein structures and confidence metrics from sequences for experimental evaluation. | See model card | ⚠️ Check the licence |
 | [**ESMFold2-Experimental-Fast**](https://corollary-labs.com/models/biohub-esmfold2-experimental-fast) | biohub | A fast, experimental protein structure prediction model generating all-atom coordinates from amino acid sequences. | See model card | ⚠️ Check the licence |
 | [**ESMFold2-Fast**](https://corollary-labs.com/models/biohub-esmfold2-fast) | biohub | Predicts all-atom 3D protein structures rapidly from single amino acid sequences for high-throughput screening. | See model card | ⚠️ Check the licence |
+| [**ESMFold2.1**](https://corollary-labs.com/models/esmfold2-1) | Biohub | Fold a protein from its sequence, with confidence scores retrained to stop overrating disordered regions. | MIT | ✅ Permitted |
+| [**ESMFold2.1-Fast**](https://corollary-labs.com/models/esmfold2-1-fast) | Biohub | The speed-tuned, single-sequence ESMFold2.1: fold a protein from its sequence, with the retrained confidence scores. | MIT | ✅ Permitted |
 | [**ImmuneBuilder**](https://corollary-labs.com/models/immunebuilder) | Oxford Protein Informatics Group | Fast structure prediction for antibodies, nanobodies, and T-cell receptors across full repertoires. | BSD-3-Clause | ✅ Permitted |
 | [**La-Ribo**](https://corollary-labs.com/models/la-ribo) | GENTEL Lab, Shanghai Jiao Tong University | Generates de novo RNA sequences and heavy-atom 3D structures jointly from a specified sequence length. | MIT | ✅ Permitted |
 | [**OpenDDE (v1)**](https://corollary-labs.com/models/opendde) | Aureka | An all-atom biomolecular foundation model using co-folding for structure prediction and drug discovery. | Apache-2.0 (v1 weights and code) | ✅ Permitted |
 
-[Compare all 23 and how to choose between them →](https://corollary-labs.com/run/protein-structure-prediction)
+[Compare all 25 and how to choose between them →](https://corollary-labs.com/run/protein-structure-prediction)
 
 ### Protein design
 
@@ -163,7 +165,7 @@ This is the public catalogue behind [Corollary](https://corollary-labs.com/?utm_
 
 ### Single-cell foundation models
 
-5 run online; 16 more are listed for reference on the comparison page.
+5 run online; 17 more are listed for reference on the comparison page.
 
 | Model | By | What it does | Licence | Commercial use |
 |---|---|---|---|---|
@@ -173,11 +175,11 @@ This is the public catalogue behind [Corollary](https://corollary-labs.com/?utm_
 | [**C2S-Scale-Pythia-1b-pt**](https://corollary-labs.com/models/vandijklab-c2s-scale-pythia-1b-pt) | vandijklab | A 1-billion-parameter language model for single-cell transcriptomics using Cell2Sentence representations. | CC BY 4.0 | ✅ Permitted |
 | [**CellGemma (E4B)**](https://corollary-labs.com/models/cellgemma) | Google DeepMind, with the University of Pennsylvania | Predict which genes go up or down, and by how much, when a cell is treated with a drug or has a gene knocked down. | Apache-2.0 | ✅ Permitted |
 
-[Compare all 21 and how to choose between them →](https://corollary-labs.com/run/single-cell-models)
+[Compare all 22 and how to choose between them →](https://corollary-labs.com/run/single-cell-models)
 
 ### Chemistry and ADMET prediction
 
-17 run online; 23 more are listed for reference on the comparison page.
+17 run online; 24 more are listed for reference on the comparison page.
 
 | Model | By | What it does | Licence | Commercial use |
 |---|---|---|---|---|
@@ -199,7 +201,7 @@ This is the public catalogue behind [Corollary](https://corollary-labs.com/?utm_
 | [**RetroChimera**](https://corollary-labs.com/models/retrochimera) | Microsoft Research AI for Science | Proposes ranked one-step retrosynthetic disconnections for target molecules using an ensemble of two distinct models. | MIT code / MIT weights | ✅ Permitted |
 | [**ShEPhERD-2**](https://corollary-labs.com/models/shepherd-2) | Coley Research Group, MIT | A 3D diffusion model that designs bioisosteric small molecules from surface interaction profiles. | MIT code / MIT weights | ✅ Permitted |
 
-[Compare all 40 and how to choose between them →](https://corollary-labs.com/run/chemistry-admet)
+[Compare all 41 and how to choose between them →](https://corollary-labs.com/run/chemistry-admet)
 
 ### Molecular simulation and materials
 

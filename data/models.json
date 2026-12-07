@@ -853,6 +853,32 @@
     "tasks": []
   },
   {
+    "id": "esmfold2-1",
+    "name": "ESMFold2.1",
+    "url": "https://corollary-labs.com/models/esmfold2-1",
+    "summary": "Fold a protein from its sequence, with confidence scores retrained to stop overrating disordered regions.",
+    "developer": "Biohub",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
+    "id": "esmfold2-1-fast",
+    "name": "ESMFold2.1-Fast",
+    "url": "https://corollary-labs.com/models/esmfold2-1-fast",
+    "summary": "The speed-tuned, single-sequence ESMFold2.1: fold a protein from its sequence, with the retrained confidence scores.",
+    "developer": "Biohub",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Protein structure prediction"
+    ]
+  },
+  {
     "id": "ecmwf-aifs-single-2-0",
     "name": "AIFS Single 2.0",
     "url": "https://corollary-labs.com/models/ecmwf-aifs-single-2-0",
@@ -4340,6 +4366,19 @@
     ]
   },
   {
+    "id": "biohub/DynaCell",
+    "name": "DynaCell",
+    "url": "https://corollary-labs.com/models/biohub/DynaCell",
+    "summary": "DynaCell combines AI models, evaluations, and analysis pipelines for phenotyping living cells and tissues at single-cell resolution. Its distinguishing objective is temporal consistency of predictions across live-cell images.",
+    "developer": "biohub",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Single-cell foundation models"
+    ]
+  },
+  {
     "id": "BioMistral/BioMistral-7B-SLERP",
     "name": "BioMistral-7B-SLERP",
     "url": "https://corollary-labs.com/models/BioMistral/BioMistral-7B-SLERP",
@@ -4414,6 +4453,17 @@
     "tasks": [
       "Biomedical language models"
     ]
+  },
+  {
+    "id": "ecmwf/aifs-subs-0.1",
+    "name": "aifs-subs-0.1",
+    "url": "https://corollary-labs.com/models/ecmwf/aifs-subs-0.1",
+    "summary": "The AIFS is ECMWF's Artificial Intelligence Forecasting System.",
+    "developer": "ecmwf",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
   },
   {
     "id": "fairydance/molexar-1-10m-it",
@@ -4531,6 +4581,19 @@
     "runs_online": false,
     "tasks": [
       "Biomedical language models"
+    ]
+  },
+  {
+    "id": "ibm-research/granite-chem",
+    "name": "granite-chem",
+    "url": "https://corollary-labs.com/models/ibm-research/granite-chem",
+    "summary": "GraniteChem is an 8B chemistry language model post-trained from ibm-granite/granite-3.3-8b-base.",
+    "developer": "ibm-research",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": [
+      "Chemistry and ADMET prediction"
     ]
   },
   {

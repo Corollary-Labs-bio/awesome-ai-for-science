@@ -1,10 +1,10 @@
 # Which open scientific AI models allow commercial use?
 
-Of the 404 models in the catalogue, 129 carry a licence that permits commercial use, 112 need the licence read first (custom terms, mixed code and weight licences, or a gate), 4 are non-commercial only, and 159 have no licence note yet.
+Of the 409 models in the catalogue, 131 carry a licence that permits commercial use, 112 need the licence read first (custom terms, mixed code and weight licences, or a gate), 4 are non-commercial only, and 162 have no licence note yet.
 
 > This is a reading aid, not legal advice. A licence can differ between a model's code, its weights and the data it was trained on. Read the model's own licence, linked from its page, before you rely on it.
 
-## Commercial use permitted (129)
+## Commercial use permitted (131)
 
 The ones that run online come first.
 
@@ -57,6 +57,8 @@ The ones that run online come first.
 | [**ESM2-3B**](https://corollary-labs.com/models/esm2-3b) | Meta FAIR | A 3-billion-parameter protein language model generating 1,280-dimensional sequence embeddings. | MIT | ✅ Permitted | ▶ |
 | [**ESM2-650M**](https://corollary-labs.com/models/esm2-650m) | Meta FAIR | Generates 1,280-dimensional embeddings and masked residue predictions from protein sequences. | MIT | ✅ Permitted | ▶ |
 | [**ESMFold**](https://corollary-labs.com/models/esmfold2) | Meta AI (FAIR) | Predicts all-atom 3D protein structures directly from single amino acid sequences without alignments in seconds. | MIT | ✅ Permitted | ▶ |
+| [**ESMFold2.1**](https://corollary-labs.com/models/esmfold2-1) | Biohub | Fold a protein from its sequence, with confidence scores retrained to stop overrating disordered regions. | MIT | ✅ Permitted | ▶ |
+| [**ESMFold2.1-Fast**](https://corollary-labs.com/models/esmfold2-1-fast) | Biohub | The speed-tuned, single-sequence ESMFold2.1: fold a protein from its sequence, with the retrained confidence scores. | MIT | ✅ Permitted | ▶ |
 | [**FineMedLM-o1**](https://corollary-labs.com/models/hongzhouyu-finemedlm-o1) | hongzhouyu | A medical language model designed for multi-step reasoning and reflective problem-solving. | Llama 3.1 Community License (repository tag: mit) | ✅ Permitted | ▶ |
 | [**GlucoMind-8B-Think**](https://corollary-labs.com/models/adreampen-glucomind-8b-think) | ADreamPen | A language model for research on analysing summaries of continuous glucose monitoring data, published by ADreamPen. | Apache-2.0 | ✅ Permitted | ▶ |
 | [**gpt2 zinc 87m**](https://corollary-labs.com/models/entropy-gpt2-zinc-87m) | entropy | An 87-million-parameter autoregressive language model for generating druglike SMILES strings and molecular embeddings. | MIT | ✅ Permitted | ▶ |

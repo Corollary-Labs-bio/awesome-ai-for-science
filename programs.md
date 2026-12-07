@@ -1,4 +1,4 @@
-# 49 bioinformatics programs
+# 51 bioinformatics programs
 
 Installed and run for you by Corollary's research agent: ask in plain language and it runs the program on a machine of its own. Each page says what the program does and how it is used.
 
@@ -20,6 +20,8 @@ Installed and run for you by Corollary's research agent: ask in plain language a
 | [**DeepCRISPR**](https://corollary-labs.com/tools/deepcrispr) | Predicts SpCas9 sgRNA on-target knockout efficacy and off-target cleavage profiles in human genomic sequences. |
 | [**Nextflow**](https://corollary-labs.com/tools/nextflow) | A workflow system for creating scalable, portable, and reproducible scientific data-analysis pipelines. |
 | [**RADAR CT**](https://corollary-labs.com/tools/radar-ct) | Generalist vision-language model that segments 36 anatomical structures and scores 145 findings on abdominal CT. |
+| [**Neurosynth with NiMARE**](https://corollary-labs.com/tools/neurosynth) | Computes a brain map for a term, or the coactivation map of a brain location, from the peak coordinates of 14,371 published fMRI studies. |
+| [**NeuroQuery**](https://corollary-labs.com/tools/neuroquery) | Predicts, from any text, where in the brain the fMRI literature reports activation, with the words and papers the prediction rests on. |
 | [**MitoMimics**](https://corollary-labs.com/tools/mitomimics) | Simulates mitochondrial movement, fission and fusion in a cell and renders it as synthetic widefield microscopy timelapses with ground-truth masks and tracks. |
 | [**GlycoDash**](https://corollary-labs.com/tools/glycodash) | Curates LaCyTools, Skyline and SweetSuite glycopeptide data: spectra and analyte curation, total-area normalisation per glycosylation site, derived glycosylation traits and repeatability, exported as xlsx. |
 | [**Glycomics R Processing Pipeline**](https://corollary-labs.com/tools/glycomics-r-pipeline) | Curates MALDI-TOF released-glycan data from a MassyTools summary: blank check, spectra and analyte quality cut-offs, per-group pass lists and a renormalised curated workbook with QC figures. |
