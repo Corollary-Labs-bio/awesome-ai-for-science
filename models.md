@@ -1,6 +1,6 @@
-# All 409 models, A–Z
+# All 420 models, A–Z
 
-Every open scientific AI model in the catalogue. ▶ marks the 217 that run online on Corollary, from the model's page or through the research agent, with no GPU and nothing to install. The same table as data: [`data/models.csv`](data/models.csv), [`data/models.json`](data/models.json).
+Every open scientific AI model in the catalogue. ▶ marks the 218 that run online on Corollary, from the model's page or through the research agent, with no GPU and nothing to install. The same table as data: [`data/models.csv`](data/models.csv), [`data/models.json`](data/models.json).
 
 | Model | By | What it does | Licence | Commercial use | Runs online |
 |---|---|---|---|---|---|
@@ -9,6 +9,7 @@ Every open scientific AI model in the catalogue. ▶ marks the 217 that run onli
 | [**ABMIL (UNI features, pc108-24k)**](https://corollary-labs.com/models/MahmoodLab/abmil.base.uni.pc108-24k) | MahmoodLab | Slide-level attention-based classifier aggregating UNI patch features across pan-cancer histology images. | — | — |  |
 | [**ABMIL (UNI2 features, pc108-24k)**](https://corollary-labs.com/models/MahmoodLab/abmil.base.uni_v2.pc108-24k) | MahmoodLab | Attention-based multiple-instance learning classifier for whole-slide histology inference using UNI2 patch features. | — | — |  |
 | [**ACE2-ERA5**](https://corollary-labs.com/models/allenai/ACE2-ERA5) | allenai | A global atmospheric emulator for subseasonal to decadal climate variability and multi-year projections. | — | — |  |
+| [**ACE2.5-ERA5**](https://corollary-labs.com/models/allenai/ACE2.5-ERA5) | allenai | ACE2.5-ERA5 is a stochastic successor to ACE2-ERA5 trained on the ERA5 dataset. | — | — |  |
 | [**ADMET-AI**](https://corollary-labs.com/models/admetlab3) | Swanson et al., Stanford | Predicts 52 small-molecule ADMET endpoints simultaneously using Chemprop D-MPNN ensembles. | MIT | ✅ Permitted | ▶ |
 | [**AIFS ENS 1.0**](https://corollary-labs.com/models/ecmwf-aifs-ens-1-0) | ECMWF | A probabilistic data-driven weather forecasting model for upper-air, surface variables and cyclone tracks. | CC BY 4.0 | ✅ Permitted | ▶ |
 | [**AIFS ENS 2.0**](https://corollary-labs.com/models/ecmwf-aifs-ens-2-0) | ECMWF | A data-driven medium-range probabilistic weather forecasting model generating global ensemble forecasts. | CC BY 4.0 | ✅ Permitted | ▶ |
@@ -131,6 +132,12 @@ Every open scientific AI model in the catalogue. ▶ marks the 217 that run onli
 | [**ESMFold2.1**](https://corollary-labs.com/models/esmfold2-1) | Biohub | Fold a protein from its sequence, with confidence scores retrained to stop overrating disordered regions. | MIT | ✅ Permitted | ▶ |
 | [**ESMFold2.1-Fast**](https://corollary-labs.com/models/esmfold2-1-fast) | Biohub | The speed-tuned, single-sequence ESMFold2.1: fold a protein from its sequence, with the retrained confidence scores. | MIT | ✅ Permitted | ▶ |
 | [**ether0**](https://corollary-labs.com/models/futurehouse-ether0) | futurehouse | A 24-billion parameter language model that reasons in English to design and modify molecular structures as SMILES. | See model card | ⚠️ Check the licence | ▶ |
+| [**EVA**](https://corollary-labs.com/models/GENTEL-Lab/EVA) | GENTEL-Lab | EVA is a long-context generative foundation model for universal RNA modeling and design, trained on OpenRNA v1 — a curated atlas of 114 million full-length RNA sequences spanning all domains of life. | — | — |  |
+| [**EVA-1.4B-CLM**](https://corollary-labs.com/models/GENTEL-Lab/EVA-1.4B-CLM) | GENTEL-Lab | 1.4B-parameter MoE EVA checkpoint trained exclusively with the Causal LM (CLM) objective for zero-shot fitness scoring and autoregressive RNA design. | — | — |  |
+| [**EVA-1.4B-GLM**](https://corollary-labs.com/models/GENTEL-Lab/EVA-1.4B-GLM) | GENTEL-Lab | Flagship 1.4B-parameter MoE EVA checkpoint trained with both CLM and GLM objectives for conditional RNA generation and masked infilling. | — | — |  |
+| [**EVA-145M**](https://corollary-labs.com/models/GENTEL-Lab/EVA-145M) | GENTEL-Lab | Compact 145M-parameter dense EVA checkpoint supporting both CLM and GLM objectives. | — | — |  |
+| [**EVA-21M**](https://corollary-labs.com/models/GENTEL-Lab/EVA-21M) | GENTEL-Lab | Lightweight 21M-parameter dense EVA checkpoint, ideal for fast prototyping, CPU/Colab smoke tests, and fine-tuning baselines. | — | — |  |
+| [**EVA-437M**](https://corollary-labs.com/models/GENTEL-Lab/EVA-437M) | GENTEL-Lab | Mid-scale 437M-parameter dense EVA checkpoint supporting both CLM and GLM objectives. | — | — |  |
 | [**eva-rna**](https://corollary-labs.com/models/ScientaLab/eva-rna) | ScientaLab | A transformer foundation model generating sample- and gene-level embeddings from human and mouse transcriptomic profiles. | — | — |  |
 | [**Evo 2**](https://corollary-labs.com/models/evo2) | Arc Institute / Stanford | A genome-scale foundation model for nucleotide sequence generation, variant effect scoring, and genome modelling. | Apache-2.0 | ⚠️ Check the licence | ▶ |
 | [**EVOLVEpro**](https://corollary-labs.com/models/evolvepro) | Harvard / Broad Institute | Active learning model for directed evolution that proposes mutant sequences from small experimental batches. | MIT | ✅ Permitted |  |
@@ -257,6 +264,8 @@ Every open scientific AI model in the catalogue. ▶ marks the 217 that run onli
 | [**MIST 28M · Tox21**](https://corollary-labs.com/models/mist-models-mist-28m-kw4ks27p-tox21) | mist-models | A 28-million parameter transformer predicting 12 toxicity endpoints from molecular SMILES strings. | See model card | ⚠️ Check the licence | ▶ |
 | [**MIST 28M · ToxCast**](https://corollary-labs.com/models/mist-models-mist-28m-ttqcvt6fs-toxcast) | mist-models | A 28-million parameter transformer predicting 617 toxicity assay endpoints directly from chemical SMILES strings. | See model card | ⚠️ Check the licence | ▶ |
 | [**MIST mixtures**](https://corollary-labs.com/models/mist-models-mist-mixtures-zffffbex) | mist-models | Predicts thermodynamic excess properties and mixing behaviour of binary chemical mixtures from molecular SMILES. | See model card | ⚠️ Check the licence | ▶ |
+| [**mist-1.8B-g53ib4q2-tmQM**](https://corollary-labs.com/models/mist-models/mist-1.8B-g53ib4q2-tmQM) | mist-models | MIST is a family of molecular foundation models for molecular property prediction. | — | — |  |
+| [**mist-26.9M-kkgx0omx-qm9**](https://corollary-labs.com/models/mist-models/mist-26.9M-kkgx0omx-qm9) | mist-models | MIST is a family of molecular foundation models for molecular property prediction. | — | — |  |
 | [**Mistral-Chem-v1-417M**](https://corollary-labs.com/models/raphaelmourad-mistral-chem-v1-417m) | RaphaelMourad | A 417-million-parameter generative language model pretrained on PubChem SMILES strings for molecular chemistry. | Apache-2.0 | ✅ Permitted | ▶ |
 | [**Mistral-DNA-v1-138M-bacteria**](https://corollary-labs.com/models/RaphaelMourad/Mistral-DNA-v1-138M-bacteria) | RaphaelMourad | A pretrained mixture-of-experts generative DNA language model trained on bacterial genomes. | — | — |  |
 | [**Mistral-DNA-v1-138M-yeast**](https://corollary-labs.com/models/RaphaelMourad/Mistral-DNA-v1-138M-yeast) | RaphaelMourad | A pretrained mixture-of-experts DNA language model trained on approximately 1,000 yeast genomes. | — | — |  |
@@ -326,6 +335,7 @@ Every open scientific AI model in the catalogue. ▶ marks the 217 that run onli
 | [**OpenMed-PII-SuperClinical-Small-44M-v1**](https://corollary-labs.com/models/openmed-openmed-pii-superclinical-small-44m-v1) | OpenMed | A 44M-parameter DeBERTa-v3 model fine-tuned to detect 54 types of personally identifiable information in English text. | Apache-2.0 | ✅ Permitted | ▶ |
 | [**OpenMed-PII-SuperMedical-Large-355M-v1**](https://corollary-labs.com/models/openmed-openmed-pii-supermedical-large-355m-v1) | OpenMed | A 355M-parameter RoBERTa model for detecting personally identifiable information and medical identifiers in text. | Apache-2.0 | ✅ Permitted | ▶ |
 | [**OpenMM**](https://corollary-labs.com/models/openmm) | Chodera Lab / Stanford | GPU-native molecular dynamics simulation engine with a scriptable Python API for biomolecular systems. | MIT | ✅ Permitted | ▶ |
+| [**OpenMM polymer chain MD**](https://corollary-labs.com/models/openmm-polymer) | Open Force Field Initiative, with OpenMM | Single-chain molecular dynamics of a synthetic polymer, built from its repeat unit. | MIT | ✅ Permitted | ▶ |
 | [**OpenPhenom**](https://corollary-labs.com/models/recursionpharma-openphenom) | recursionpharma | Generates phenomic embeddings from multichannel cell microscopy images for drug discovery and perturbation analysis. | See model card | ⚠️ Check the licence | ▶ |
 | [**OrbMol**](https://corollary-labs.com/models/Orbital-Materials/OrbMol) | Orbital-Materials | A molecular foundation-model interatomic potential predicting energies, forces, and properties across chemical systems. | — | — |  |
 | [**p-IgGen**](https://corollary-labs.com/models/opig-p-iggen) | opig | An autoregressive protein language model for designing diverse paired antibody heavy and light chain sequences. | See model card | ⚠️ Check the licence | ▶ |
@@ -334,6 +344,7 @@ Every open scientific AI model in the catalogue. ▶ marks the 217 that run onli
 | [**Path Foundation**](https://corollary-labs.com/models/google/path-foundation) | google | Vision transformer developed by Google to extract feature embeddings from histopathology image patches. | — | — |  |
 | [**PDB Structure Fetch**](https://corollary-labs.com/models/pdb-fetch) | RCSB Protein Data Bank | Retrieves experimentally determined protein coordinates and metadata for any PDB entry. | CC0 | ✅ Permitted | ▶ |
 | [**PeptiVerse**](https://corollary-labs.com/models/ChatterjeeLab/PeptiVerse) | ChatterjeeLab | A suite of machine learning models predicting biophysical and therapeutic properties of natural and modified peptides. | — | — |  |
+| [**PhaseFlow**](https://corollary-labs.com/models/GENTEL-Lab/PhaseFlow) | GENTEL-Lab | Weights are split cleanly by component so you can load only what you need. | — | — |  |
 | [**PhenoSeq**](https://corollary-labs.com/models/Sentinal4D/PhenoSeq) | Sentinal4D | Predicts single-cell scGPT RNA-seq embeddings from multi-channel fluorescence microscopy imaging features. | — | — |  |
 | [**PolymerGenerationPretrainedModel**](https://corollary-labs.com/models/hkqiu-polymergenerationpretrainedmodel) | hkqiu | A pretrained language model that generates polymer structures from fifteen specified chemical properties. | Apache-2.0 | ✅ Permitted | ▶ |
 | [**ProGen2**](https://corollary-labs.com/models/progen2) | Salesforce Research | Generates protein and antibody sequences conditionally using autoregressive language modelling. | BSD-3-Clause | ✅ Permitted | ▶ |

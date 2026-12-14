@@ -66,6 +66,12 @@
     "summary": "A database by Google DeepMind and EMBL-EBI providing over 200 million pre-computed protein structure predictions."
   },
   {
+    "id": "alphafold-kinome",
+    "name": "AlphaFold Kinome",
+    "url": "https://corollary-labs.com/databases/alphafold-kinome",
+    "summary": "Predicted kinase–substrate pairs from Google DeepMind's AlphaFold Kinome, served by AlphaFold DB: for each catalogued serine or threonine phosphosite, every kinase of the species ranked with a calibrated probability, and a trust tier for the site. Human, mouse, fruit fly, nematode, budding and fission yeast. Predictions, not measurements; tyrosine kinases are not covered. CC BY-NC 4.0: not for commercial use."
+  },
+  {
     "id": "chembl",
     "name": "ChEMBL",
     "url": "https://corollary-labs.com/databases/chembl",

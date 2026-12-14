@@ -1,6 +1,6 @@
-# 117 scientific databases
+# 118 scientific databases
 
-Public scientific databases in the catalogue. Corollary's research agent queries 107 of them live, with no API key of your own; each page says what the database holds and whether it can be queried.
+Public scientific databases in the catalogue. Corollary's research agent queries 108 of them live, with no API key of your own; each page says what the database holds and whether it can be queried.
 
 | Database | What it is |
 |---|---|
@@ -15,6 +15,7 @@ Public scientific databases in the catalogue. Corollary's research agent queries
 | [**UniProtKB**](https://corollary-labs.com/databases/uniprot) | A reference database providing curated protein sequences and functional annotations for biological research. |
 | [**PDB (RCSB)**](https://corollary-labs.com/databases/pdb) | A repository of experimentally determined 3D macromolecular structures with tools for search, analysis, and visualization. |
 | [**AlphaFold DB**](https://corollary-labs.com/databases/alphafolddb) | A database by Google DeepMind and EMBL-EBI providing over 200 million pre-computed protein structure predictions. |
+| [**AlphaFold Kinome**](https://corollary-labs.com/databases/alphafold-kinome) | Predicted kinase–substrate pairs from Google DeepMind's AlphaFold Kinome, served by AlphaFold DB: for each catalogued serine or threonine phosphosite, every kinase of the species ranked with a calibrated probability, and a trust tier for the site. Human, mouse, fruit fly, nematode, budding and fission yeast. Predictions, not measurements; tyrosine kinases are not covered. CC BY-NC 4.0: not for commercial use. |
 | [**ChEMBL**](https://corollary-labs.com/databases/chembl) | A curated database of bioactive molecules and protein targets for drug discovery and chemogenomics research. |
 | [**Europe PMC**](https://corollary-labs.com/databases/europepmc) | A life sciences literature repository providing access to millions of full-text articles, citations and preprints. |
 | [**UniRef90 / UniRef50**](https://corollary-labs.com/databases/uniref) | Clustered UniProt protein sequences at 90% and 50% identity, supporting MSA-based folding. (catalogued, not queried live) |

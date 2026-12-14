@@ -4,7 +4,7 @@ Open AI models for biology, chemistry and the physical sciences: what each one d
 
 This is the public catalogue behind [Corollary](https://corollary-labs.com/?utm_source=github&utm_medium=awesome-list), an AI research agent for scientific discovery, as a list you can read, search and fork. It is rebuilt from the catalogue every week, so it does not drift.
 
-**409** models (217 run online) · **51** bioinformatics programs · **117** databases (107 queried live) · **143** nf-core pipelines · **255** datasets · updated 2026-12-07
+**420** models (218 run online) · **51** bioinformatics programs · **118** databases (108 queried live) · **143** nf-core pipelines · **257** datasets · updated 2026-12-14
 
 ## How to read it
 
@@ -36,12 +36,12 @@ This is the public catalogue behind [Corollary](https://corollary-labs.com/?utm_
 
 **The full lists**
 
-- [All 409 models, A–Z](models.md), including the ones listed for reference
+- [All 420 models, A–Z](models.md), including the ones listed for reference
 - [Which models allow commercial use?](commercial-use.md)
 - [51 bioinformatics programs](programs.md)
-- [117 scientific databases](databases.md)
+- [118 scientific databases](databases.md)
 - [143 nf-core pipelines](pipelines.md)
-- [255 datasets](datasets.md)
+- [257 datasets](datasets.md)
 - [The same thing as data](#as-data): CSV and JSON
 
 ## Models that run online, by task
@@ -205,7 +205,7 @@ This is the public catalogue behind [Corollary](https://corollary-labs.com/?utm_
 
 ### Molecular simulation and materials
 
-9 run online; 20 more are listed for reference on the comparison page.
+10 run online; 20 more are listed for reference on the comparison page.
 
 | Model | By | What it does | Licence | Commercial use |
 |---|---|---|---|---|
@@ -217,9 +217,10 @@ This is the public catalogue behind [Corollary](https://corollary-labs.com/?utm_
 | [**MACE-MP-0**](https://corollary-labs.com/models/mace-foundations-mace-mp-0) | mace-foundations | An equivariant message-passing potential trained on the Materials Project for inorganic crystal simulation. | See model card | ⚠️ Check the licence |
 | [**MACE-MPA-0**](https://corollary-labs.com/models/mace-foundations-mace-mpa-0) | mace-foundations | MACE foundation model predicting energy, forces, and charges for inorganic materials and molecules. | See model card | ⚠️ Check the licence |
 | [**OpenMM**](https://corollary-labs.com/models/openmm) | Chodera Lab / Stanford | GPU-native molecular dynamics simulation engine with a scriptable Python API for biomolecular systems. | MIT | ✅ Permitted |
+| [**OpenMM polymer chain MD**](https://corollary-labs.com/models/openmm-polymer) | Open Force Field Initiative, with OpenMM | Single-chain molecular dynamics of a synthetic polymer, built from its repeat unit. | MIT | ✅ Permitted |
 | [**Zatom-2**](https://corollary-labs.com/models/zatom-2) | Berkeley Lab, Cambridge and collaborators | Unified atomistic model generating 3D molecules, materials, and proteins with energy and force predictions. | BSD-3-Clause code / MIT weights | ✅ Permitted |
 
-[Compare all 29 and how to choose between them →](https://corollary-labs.com/run/molecular-simulation)
+[Compare all 30 and how to choose between them →](https://corollary-labs.com/run/molecular-simulation)
 
 ### Pathology and medical imaging
 

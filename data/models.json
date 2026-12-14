@@ -790,6 +790,19 @@
     ]
   },
   {
+    "id": "openmm-polymer",
+    "name": "OpenMM polymer chain MD",
+    "url": "https://corollary-labs.com/models/openmm-polymer",
+    "summary": "Single-chain molecular dynamics of a synthetic polymer, built from its repeat unit.",
+    "developer": "Open Force Field Initiative, with OpenMM",
+    "licence": "MIT",
+    "commercial_use": "permitted",
+    "runs_online": true,
+    "tasks": [
+      "Molecular simulation and materials"
+    ]
+  },
+  {
     "id": "gromacs",
     "name": "GROMACS",
     "url": "https://corollary-labs.com/models/gromacs",
@@ -4277,6 +4290,17 @@
     ]
   },
   {
+    "id": "allenai/ACE2.5-ERA5",
+    "name": "ACE2.5-ERA5",
+    "url": "https://corollary-labs.com/models/allenai/ACE2.5-ERA5",
+    "summary": "ACE2.5-ERA5 is a stochastic successor to ACE2-ERA5 trained on the ERA5 dataset.",
+    "developer": "allenai",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
     "id": "allenai/HiRO-ACEv2",
     "name": "HiRO-ACEv2",
     "url": "https://corollary-labs.com/models/allenai/HiRO-ACEv2",
@@ -4545,6 +4569,83 @@
     "tasks": [
       "Biomedical language models"
     ]
+  },
+  {
+    "id": "GENTEL-Lab/EVA",
+    "name": "EVA",
+    "url": "https://corollary-labs.com/models/GENTEL-Lab/EVA",
+    "summary": "EVA is a long-context generative foundation model for universal RNA modeling and design, trained on OpenRNA v1 — a curated atlas of 114 million full-length RNA sequences spanning all domains of life.",
+    "developer": "GENTEL-Lab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "GENTEL-Lab/EVA-1.4B-CLM",
+    "name": "EVA-1.4B-CLM",
+    "url": "https://corollary-labs.com/models/GENTEL-Lab/EVA-1.4B-CLM",
+    "summary": "1.4B-parameter MoE EVA checkpoint trained exclusively with the Causal LM (CLM) objective for zero-shot fitness scoring and autoregressive RNA design.",
+    "developer": "GENTEL-Lab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "GENTEL-Lab/EVA-1.4B-GLM",
+    "name": "EVA-1.4B-GLM",
+    "url": "https://corollary-labs.com/models/GENTEL-Lab/EVA-1.4B-GLM",
+    "summary": "Flagship 1.4B-parameter MoE EVA checkpoint trained with both CLM and GLM objectives for conditional RNA generation and masked infilling.",
+    "developer": "GENTEL-Lab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "GENTEL-Lab/EVA-145M",
+    "name": "EVA-145M",
+    "url": "https://corollary-labs.com/models/GENTEL-Lab/EVA-145M",
+    "summary": "Compact 145M-parameter dense EVA checkpoint supporting both CLM and GLM objectives.",
+    "developer": "GENTEL-Lab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "GENTEL-Lab/EVA-21M",
+    "name": "EVA-21M",
+    "url": "https://corollary-labs.com/models/GENTEL-Lab/EVA-21M",
+    "summary": "Lightweight 21M-parameter dense EVA checkpoint, ideal for fast prototyping, CPU/Colab smoke tests, and fine-tuning baselines.",
+    "developer": "GENTEL-Lab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "GENTEL-Lab/EVA-437M",
+    "name": "EVA-437M",
+    "url": "https://corollary-labs.com/models/GENTEL-Lab/EVA-437M",
+    "summary": "Mid-scale 437M-parameter dense EVA checkpoint supporting both CLM and GLM objectives.",
+    "developer": "GENTEL-Lab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "GENTEL-Lab/PhaseFlow",
+    "name": "PhaseFlow",
+    "url": "https://corollary-labs.com/models/GENTEL-Lab/PhaseFlow",
+    "summary": "Weights are split cleanly by component so you can load only what you need.",
+    "developer": "GENTEL-Lab",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
   },
   {
     "id": "gevaertlab/MANTA-27B",
@@ -4851,6 +4952,28 @@
     "tasks": [
       "Single-cell foundation models"
     ]
+  },
+  {
+    "id": "mist-models/mist-1.8B-g53ib4q2-tmQM",
+    "name": "mist-1.8B-g53ib4q2-tmQM",
+    "url": "https://corollary-labs.com/models/mist-models/mist-1.8B-g53ib4q2-tmQM",
+    "summary": "MIST is a family of molecular foundation models for molecular property prediction.",
+    "developer": "mist-models",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
+  },
+  {
+    "id": "mist-models/mist-26.9M-kkgx0omx-qm9",
+    "name": "mist-26.9M-kkgx0omx-qm9",
+    "url": "https://corollary-labs.com/models/mist-models/mist-26.9M-kkgx0omx-qm9",
+    "summary": "MIST is a family of molecular foundation models for molecular property prediction.",
+    "developer": "mist-models",
+    "licence": null,
+    "commercial_use": "unstated",
+    "runs_online": false,
+    "tasks": []
   },
   {
     "id": "officialmobai/Rostam-S1-4B",

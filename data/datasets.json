@@ -1528,5 +1528,17 @@
     "name": "MOSES",
     "url": "https://corollary-labs.com/datasets/moses",
     "summary": "The standard benchmark for molecular generation: fixed splits, baseline models and distribution metrics."
+  },
+  {
+    "id": "eltontraits",
+    "name": "EltonTraits 1.0",
+    "url": "https://corollary-labs.com/datasets/eltontraits",
+    "summary": "Diet, foraging stratum, activity time and body mass for all 9,993 bird and 5,400 mammal species."
+  },
+  {
+    "id": "combine-mammal-traits",
+    "name": "COMBINE",
+    "url": "https://corollary-labs.com/datasets/combine-mammal-traits",
+    "summary": "Body size, life history, diet, behaviour and island traits for every extant and recently extinct mammal, on one taxonomy."
   }
 ]

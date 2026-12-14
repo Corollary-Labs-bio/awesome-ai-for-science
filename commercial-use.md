@@ -1,10 +1,10 @@
 # Which open scientific AI models allow commercial use?
 
-Of the 409 models in the catalogue, 131 carry a licence that permits commercial use, 112 need the licence read first (custom terms, mixed code and weight licences, or a gate), 4 are non-commercial only, and 162 have no licence note yet.
+Of the 420 models in the catalogue, 132 carry a licence that permits commercial use, 112 need the licence read first (custom terms, mixed code and weight licences, or a gate), 4 are non-commercial only, and 172 have no licence note yet.
 
 > This is a reading aid, not legal advice. A licence can differ between a model's code, its weights and the data it was trained on. Read the model's own licence, linked from its page, before you rely on it.
 
-## Commercial use permitted (131)
+## Commercial use permitted (132)
 
 The ones that run online come first.
 
@@ -94,6 +94,7 @@ The ones that run online come first.
 | [**OpenMed-PII-SuperClinical-Small-44M-v1**](https://corollary-labs.com/models/openmed-openmed-pii-superclinical-small-44m-v1) | OpenMed | A 44M-parameter DeBERTa-v3 model fine-tuned to detect 54 types of personally identifiable information in English text. | Apache-2.0 | ✅ Permitted | ▶ |
 | [**OpenMed-PII-SuperMedical-Large-355M-v1**](https://corollary-labs.com/models/openmed-openmed-pii-supermedical-large-355m-v1) | OpenMed | A 355M-parameter RoBERTa model for detecting personally identifiable information and medical identifiers in text. | Apache-2.0 | ✅ Permitted | ▶ |
 | [**OpenMM**](https://corollary-labs.com/models/openmm) | Chodera Lab / Stanford | GPU-native molecular dynamics simulation engine with a scriptable Python API for biomolecular systems. | MIT | ✅ Permitted | ▶ |
+| [**OpenMM polymer chain MD**](https://corollary-labs.com/models/openmm-polymer) | Open Force Field Initiative, with OpenMM | Single-chain molecular dynamics of a synthetic polymer, built from its repeat unit. | MIT | ✅ Permitted | ▶ |
 | [**PaperQA2 (Crow)**](https://corollary-labs.com/models/paperqa2) | FutureHouse | Grounded retrieval-augmented generation agent that answers scientific queries using cited literature. | Apache-2.0 | ✅ Permitted | ▶ |
 | [**PDB Structure Fetch**](https://corollary-labs.com/models/pdb-fetch) | RCSB Protein Data Bank | Retrieves experimentally determined protein coordinates and metadata for any PDB entry. | CC0 | ✅ Permitted | ▶ |
 | [**PolymerGenerationPretrainedModel**](https://corollary-labs.com/models/hkqiu-polymergenerationpretrainedmodel) | hkqiu | A pretrained language model that generates polymer structures from fifteen specified chemical properties. | Apache-2.0 | ✅ Permitted | ▶ |

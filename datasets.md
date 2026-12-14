@@ -1,4 +1,4 @@
-# 255 scientific datasets
+# 257 scientific datasets
 
 Open datasets whose rows, schema and statistics you can browse in the browser.
 
@@ -259,6 +259,8 @@ Open datasets whose rows, schema and statistics you can browse in the browser.
 | [**DIPS**](https://corollary-labs.com/datasets/dips) | Tens of thousands of binary protein complexes, for learning which residues form an interface. |
 | [**ProteinGLUE**](https://corollary-labs.com/datasets/proteinglue) | Seven per-residue and per-protein tasks for evaluating protein representation models on one footing. |
 | [**MOSES**](https://corollary-labs.com/datasets/moses) | The standard benchmark for molecular generation: fixed splits, baseline models and distribution metrics. |
+| [**EltonTraits 1.0**](https://corollary-labs.com/datasets/eltontraits) | Diet, foraging stratum, activity time and body mass for all 9,993 bird and 5,400 mammal species. |
+| [**COMBINE**](https://corollary-labs.com/datasets/combine-mammal-traits) | Body size, life history, diet, behaviour and island traits for every extant and recently extinct mammal, on one taxonomy. |
 
 ---
 
